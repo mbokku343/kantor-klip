@@ -53,23 +53,18 @@
     ]
   },
   "tren": {
-    "status": {
-      "aktivitas": "kerja",
-      "label": "lembur riset tren…",
-      "sampai": "2026-11-29T19:32:41Z"
-    },
-    "ringkasan": "Topik gaming trending: roblox, minecraft, yuta, sakura.",
-    "diperbarui": "2026-11-29T19:02:41Z",
+    "ringkasan": "GTA VI (rilis 19 Nov) menguasai streaming: Windah #3 dunia di YouTube, dan TheBurntPeanut, streamer GTA VI paling banyak ditonton, kini dipantau Bayu.",
+    "diperbarui": "2026-11-29T19:06:51Z",
     "angka": [
       {
-        "label": "Calon streamer",
-        "nilai": "8 channel"
+        "label": "Streamer baru",
+        "nilai": "1 channel"
       }
     ],
     "menunggu": [
-      "Tambahkan FEBY KURNIAWAN? (1x trending, Gaming)",
-      "Tambahkan Parrot? (1x trending, Gaming)",
-      "Tambahkan T2F JELLY95? (1x trending, Gaming)"
+      "Ditambahkan ke Bayu: TheBurntPeanut",
+      "Cek manual handle MiawAug (live GTA VI) sebelum ditambahkan",
+      "Siapkan klip The Game Awards 11 Des WIB"
     ]
   }
 }
