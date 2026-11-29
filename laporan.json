@@ -3,18 +3,21 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-11-29T17:08:48Z"
+      "sampai": "2026-11-29T17:44:26Z"
     },
-    "ringkasan": "Cek 3 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-11-29T16:56:48Z",
+    "ringkasan": "4 VOD baru dari DeanKT.",
+    "diperbarui": "2026-11-29T17:32:26Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "3 VOD"
+        "nilai": "7 VOD"
       }
     ],
     "menunggu": [
-      "3 VOD menunggu: buka Colab → Kerjakan antrean"
+      "7 VOD menunggu: buka Colab → Kerjakan antrean"
+    ],
+    "mendesak": [
+      "RayAsianBoy: HTTP Error 404: Not Found"
     ]
   },
   "klip": {
