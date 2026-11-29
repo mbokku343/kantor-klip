@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-11-29T22:09:02Z"
+      "sampai": "2026-11-29T23:08:19Z"
     },
-    "ringkasan": "1 VOD baru dari Ade Setiawan.",
-    "diperbarui": "2026-11-29T21:57:02Z",
+    "ringkasan": "1 VOD baru dari Agent 00.",
+    "diperbarui": "2026-11-29T22:56:19Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "32 VOD"
+        "nilai": "33 VOD"
       }
     ],
     "menunggu": [
-      "32 VOD menunggu: buka Colab → Kerjakan antrean"
+      "33 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {

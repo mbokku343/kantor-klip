@@ -423,6 +423,17 @@
       "terbit": "2026-11-29T21:22:17+00:00",
       "ditemukan": "2026-11-29T21:57:01Z",
       "status": "baru"
+    },
+    {
+      "id": "IoukQQO4LJE",
+      "streamer": "Agent 00",
+      "judul": "Reacting To The Craziest GTA 6 Clips",
+      "url": "https://www.youtube.com/watch?v=IoukQQO4LJE",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-11-29T22:43:00+00:00",
+      "ditemukan": "2026-11-29T22:56:18Z",
+      "status": "baru"
     }
   ],
   "terlihat": {
@@ -734,6 +745,7 @@
     "k1a9C11imZ8": "2026-11-29T20:25:53+00:00",
     "qQJOO56kds0": "2026-11-29T21:22:17+00:00",
     "M4zv8gyNZXs": "2026-11-29T21:45:11+00:00",
-    "pEtkQRhvsZM": "2026-11-29T21:00:20+00:00"
+    "pEtkQRhvsZM": "2026-11-29T21:00:20+00:00",
+    "IoukQQO4LJE": "2026-11-29T22:43:00+00:00"
   }
 }
