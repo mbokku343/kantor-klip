@@ -18,13 +18,17 @@
     ]
   },
   "klip": {
-    "ringkasan": "Belum ada klip. Jalankan notebook Colab.",
-    "status": {
-      "aktivitas": "kerja",
-      "label": "merender klip 9:16…",
-      "sampai": "2026-11-29T19:14:07Z"
-    },
-    "diperbarui": "2026-11-29T16:14:07Z"
+    "ringkasan": "2 klip jadi dari Windah Basudara.",
+    "diperbarui": "2026-11-29T16:19:23Z",
+    "angka": [
+      {
+        "label": "Klip jadi",
+        "nilai": "2 klip"
+      }
+    ],
+    "menunggu": [
+      "Cek & upload 2 klip di Google Drive"
+    ]
   },
   "subindo": {
     "ringkasan": "Menunggu klip pertama untuk diterjemahkan.",
