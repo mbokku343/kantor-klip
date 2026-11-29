@@ -18,22 +18,21 @@
     ]
   },
   "klip": {
-    "ringkasan": "5 klip jadi dari Windah Basudara.",
-    "diperbarui": "2026-11-29T17:27:18Z",
+    "ringkasan": "7 klip terupload ke YouTube (privat).",
+    "diperbarui": "2026-11-29T17:27:33Z",
     "angka": [
       {
-        "label": "Klip jadi",
-        "nilai": "5 klip"
+        "label": "Terupload",
+        "nilai": "7 klip"
+      },
+      {
+        "label": "Belum upload",
+        "nilai": "0 klip"
       }
     ],
     "menunggu": [
-      "Cek & upload 5 klip di Google Drive"
-    ],
-    "status": {
-      "aktivitas": "kerja",
-      "label": "upload ke YouTube…",
-      "sampai": "2026-11-29T18:27:17Z"
-    }
+      "Buka YouTube Studio: ubah 7 klip privat jadi Publik/Terjadwal"
+    ]
   },
   "subindo": {
     "ringkasan": "Caption & judul 5 klip sudah sub Indo.",
