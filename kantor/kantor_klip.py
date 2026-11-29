@@ -308,11 +308,11 @@ NAMA = {"queued": "Antre", "fetch": "Download video", "transcribe": "Transkrip",
         "detect": "AI memilih momen", "render": "Render klip", "done": "Selesai"}
 
 
-def run_one(url=None, file=None, fmt=None, label=""):
+def run_one(url=None, file=None, fmt=None, label="", fokus=None):
     params = {
         "url": url, "file_path": file, "format": fmt or args.format, "clip_count": args.clips,
         "clip_duration": args.duration, "resolution": args.resolution, "caption_style_id": args.style,
-        "prompt": args.prompt, "hook_clip_on": args.hook, "title_overlay": args.title_overlay,
+        "prompt": fokus or args.prompt, "hook_clip_on": args.hook, "title_overlay": args.title_overlay,
         "subtitle_on": True, "provider": "groq", "transcribe_mode": "online",
         "output_dir": str(Path(args.output).resolve()),
     }
@@ -363,7 +363,8 @@ if args.antrean:
                     y["diproses"] = _iso()
             return d
         gh_ubah("antrean.json", lambda d: tandai(d, "proses"), f"Antrean: proses {x['id']}")
-        hasil = run_one(url=x["url"], fmt=x.get("format"), label=f"{x.get('streamer', '')}: {x.get('judul', '')}")
+        hasil = run_one(url=x["url"], fmt=x.get("format"), label=f"{x.get('streamer', '')}: {x.get('judul', '')}",
+                        fokus=(x.get("paket") or {}).get("fokus"))
         gh_ubah("antrean.json", lambda d: tandai(d, "selesai" if hasil["ok"] else "gagal"), f"Antrean: {x['id']}")
         if hasil["ok"]:
             total_klip += len(hasil["jadi"])

@@ -15,6 +15,15 @@ Semua agen menulis laporan ke `laporan.json`. Kantor 3D membacanya tiap menit.
 - **Kantor 3D:** https://mbokku343.github.io/kantor-klip/ (Safari → Bagikan → *Tambahkan ke Layar Utama*)
 - **Notebook Colab:** https://colab.research.google.com/github/mbokku343/kantor-klip/blob/main/kantor/Kantor_Klip.ipynb
 
+## Buka kantor (pakai kuota Claude)
+
+Jalankan tugas terjadwal **Buka Kantor Klip** di Claude (atau bilang "buka kantor" ke Claude). Claude akan:
+1. membangunkan Bayu untuk cek VOD terbaru,
+2. menyiapkan paket upload tiap VOD di antrean (3 opsi judul, caption, hashtag, kategori rasa, dan fokus momen untuk Klipku) → `PAKET.md`,
+3. memperbarui laporan sehingga kantor 3D ikut bergerak.
+
+Lalu buka Colab → **Langkah 2** untuk memotong. Klipku otomatis memakai "fokus momen" dari paket.
+
 ## Pengaturan sekali saja
 
 1. **Nyalakan GitHub Pages:** Settings → Pages → *Source: Deploy from a branch* → Branch `main`, folder `/ (root)` → Save.
