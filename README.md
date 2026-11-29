@@ -44,6 +44,7 @@ Edit `streamer.json` langsung di GitHub (ikon pensil):
 
 - `handle` = nama setelah `@` di link channel YouTube.
 - `format`: `face916` (IRL/ngobrol) atau `gaming916` (main game).
+- `bahasa`: `id` kalau streamer-nya ngomong bahasa Indonesia (tidak diterjemahkan), `en` kalau bahasa Inggris (diterjemahkan ke sub Indo).
 - Opsional: `"kata_kunci": ["live", "stream"]` supaya hanya video berjudul itu yang diambil; `"aktif": false` untuk menonaktifkan.
 
 Kalau Bayu menulis "channel tidak ditemukan" di Mission Board, berarti `handle`-nya salah.

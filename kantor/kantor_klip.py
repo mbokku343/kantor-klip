@@ -127,6 +127,9 @@ def clip_ranges(c) -> list[tuple[float, float]]:
     return [(float(c["start_s"]), float(c["end_s"]))]
 
 
+DITERJEMAHKAN = {"klip": 0}
+
+
 def translate_session(sid: str):
     s = db.one("SELECT * FROM sessions WHERE id=?", (sid,))
     lang = (s.get("language") or "").lower()
@@ -171,6 +174,7 @@ def translate_session(sid: str):
     db.exec_("UPDATE transcripts SET words=? WHERE session_id=?",
              (json.dumps(merged, ensure_ascii=False), sid))
 
+    DITERJEMAHKAN["klip"] += len(clips)
     titles = [c["hook_title"] or "" for c in clips]
     if any(titles):
         print("Menerjemahkan judul hook...")
@@ -308,13 +312,14 @@ NAMA = {"queued": "Antre", "fetch": "Download video", "transcribe": "Transkrip",
         "detect": "AI memilih momen", "render": "Render klip", "done": "Selesai"}
 
 
-def run_one(url=None, file=None, fmt=None, label="", fokus=None):
+def run_one(url=None, file=None, fmt=None, label="", fokus=None, bahasa=None):
     params = {
         "url": url, "file_path": file, "format": fmt or args.format, "clip_count": args.clips,
         "clip_duration": args.duration, "resolution": args.resolution, "caption_style_id": args.style,
         "prompt": fokus or args.prompt, "hook_clip_on": args.hook, "title_overlay": args.title_overlay,
         "subtitle_on": True, "provider": "groq", "transcribe_mode": "online",
         "output_dir": str(Path(args.output).resolve()),
+        "language": bahasa if bahasa in ("id", "en") else None,
     }
     lapor_status("klip", f"memotong {label or 'video'}…"[:60], menit=180)
     sess = pipeline.create_session(params)
@@ -352,6 +357,10 @@ if args.antrean:
         sys.exit("Mode antrean butuh GITHUB_TOKEN dan --repo.")
     data = gh_baca("antrean.json") or {}
     tugas = [x for x in data.get("antrean", []) if x.get("status") == "baru"][: args.maks]
+    try:
+        bahasa_streamer = {s.get("nama"): s.get("bahasa") for s in (gh_baca("streamer.json") or [])}
+    except Exception:  # noqa: BLE001
+        bahasa_streamer = {}
     if not tugas:
         print("Antrean kosong. Bayu belum menemukan VOD baru.")
         lapor("klip", ringkasan="Antrean kosong, tidak ada VOD untuk dipotong.", status=None)
@@ -364,7 +373,8 @@ if args.antrean:
             return d
         gh_ubah("antrean.json", lambda d: tandai(d, "proses"), f"Antrean: proses {x['id']}")
         hasil = run_one(url=x["url"], fmt=x.get("format"), label=f"{x.get('streamer', '')}: {x.get('judul', '')}",
-                        fokus=(x.get("paket") or {}).get("fokus"))
+                        fokus=(x.get("paket") or {}).get("fokus"),
+                        bahasa=x.get("bahasa") or bahasa_streamer.get(x.get("streamer")))
         gh_ubah("antrean.json", lambda d: tandai(d, "selesai" if hasil["ok"] else "gagal"), f"Antrean: {x['id']}")
         if hasil["ok"]:
             total_klip += len(hasil["jadi"])
@@ -386,7 +396,11 @@ if sumber or gagal:
           angka=[{"label": "Klip jadi", "nilai": f"{total_klip} klip"}],
           menunggu=([f"Cek & upload {total_klip} klip di Google Drive"] if total_klip else None),
           mendesak=(gagal[:3] or None))
-    if args.sub_indo and total_klip:
-        lapor("subindo", status=None, ringkasan=f"Caption & judul {total_klip} klip sudah sub Indo.",
-              angka=[{"label": "Sub Indo", "nilai": f"{total_klip} klip"}],
+    n_tr = DITERJEMAHKAN["klip"]
+    if args.sub_indo and n_tr:
+        lapor("subindo", status=None, ringkasan=f"Caption & judul {n_tr} klip sudah sub Indo.",
+              angka=[{"label": "Sub Indo", "nilai": f"{n_tr} klip"}],
               menunggu=["Cek judul sebelum upload"])
+    elif args.sub_indo and total_klip:
+        lapor("subindo", status=None, ringkasan="Klip terakhir sudah berbahasa Indonesia, tidak perlu diterjemahkan.",
+              menunggu=None, angka=None)

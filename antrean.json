@@ -9,7 +9,8 @@
       "terbit": "2026-11-29T12:43:55+00:00",
       "ditemukan": "2026-11-29T15:33:40Z",
       "status": "selesai",
-      "diproses": "2026-11-29T16:19:21Z"
+      "diproses": "2026-11-29T16:19:21Z",
+      "bahasa": "id"
     },
     {
       "id": "jfGKJvbM_b4",
@@ -20,7 +21,8 @@
       "terbit": "2026-11-29T10:25:19+00:00",
       "ditemukan": "2026-11-29T15:33:40Z",
       "status": "selesai",
-      "diproses": "2026-11-29T16:52:29Z"
+      "diproses": "2026-11-29T16:52:29Z",
+      "bahasa": "id"
     },
     {
       "id": "JxBIAOU6ylM",
@@ -30,7 +32,8 @@
       "format": "gaming916",
       "terbit": "2026-11-29T07:53:46+00:00",
       "ditemukan": "2026-11-29T15:33:40Z",
-      "status": "baru"
+      "status": "baru",
+      "bahasa": "id"
     },
     {
       "id": "QZQAyvjYiJc",
@@ -40,7 +43,8 @@
       "format": "gaming916",
       "terbit": "2026-11-28T17:34:16+00:00",
       "ditemukan": "2026-11-29T15:33:40Z",
-      "status": "baru"
+      "status": "baru",
+      "bahasa": "id"
     },
     {
       "id": "Qi_ySF2S3ms",
@@ -50,7 +54,8 @@
       "format": "gaming916",
       "terbit": "2026-11-27T18:50:48+00:00",
       "ditemukan": "2026-11-29T15:33:40Z",
-      "status": "baru"
+      "status": "baru",
+      "bahasa": "id"
     }
   ],
   "terlihat": {

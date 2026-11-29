@@ -117,7 +117,7 @@ def main():
                 if terbit < batas or not cocok(v["judul"], s):
                     continue
                 item = {"id": v["id"], "streamer": nama, "judul": v["judul"], "url": v["url"],
-                        "format": s.get("format", "face916"), "terbit": v["terbit"],
+                        "format": s.get("format", "face916"), "bahasa": s.get("bahasa"), "terbit": v["terbit"],
                         "ditemukan": iso(now()), "status": "baru"}
                 data["antrean"].append(item)
                 baru.append(item)
