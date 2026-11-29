@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-11-29T18:31:53Z"
+      "sampai": "2026-11-29T18:39:34Z"
     },
-    "ringkasan": "5 VOD baru dari Ade Setiawan, Luthfi Halimawan.",
-    "diperbarui": "2026-11-29T18:19:53Z",
+    "ringkasan": "2 VOD baru dari Agent 00, Rakai.",
+    "diperbarui": "2026-11-29T18:27:34Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "26 VOD"
+        "nilai": "28 VOD"
       }
     ],
     "menunggu": [
-      "26 VOD menunggu: buka Colab → Kerjakan antrean"
+      "28 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {

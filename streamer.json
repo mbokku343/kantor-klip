@@ -83,24 +83,28 @@
     "nama": "Agent 00",
     "handle": "agent00",
     "format": "face916",
-    "bahasa": "en"
+    "bahasa": "en",
+    "channel_id": "UCh2aTKSbIyxpnOsbHsmV-ig"
   },
   {
     "nama": "Fanum",
     "handle": "fanumlive",
     "format": "face916",
-    "bahasa": "en"
+    "bahasa": "en",
+    "channel_id": "UCP45EebTGl1ISj2DX33A2Rg"
   },
   {
     "nama": "Rakai",
     "handle": "rakailive",
     "format": "face916",
-    "bahasa": "en"
+    "bahasa": "en",
+    "channel_id": "UCb9iyrxkhvfG2mLUuI_1eUQ"
   },
   {
     "nama": "Tylil",
     "handle": "thetylilshowlivee",
     "format": "face916",
-    "bahasa": "en"
+    "bahasa": "en",
+    "channel_id": "UCQ8j5XPi8X1NYIW9zf6pS_g"
   }
 ]
