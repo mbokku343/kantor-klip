@@ -1,77 +1,93 @@
 {
-  "diperbarui": "2026-11-29T18:51:18Z",
+  "diperbarui": "2026-11-29T23:03:59Z",
   "calon_streamer": [
-    {
-      "nama": "FEBY KURNIAWAN",
-      "channel_id": "UCesp-Zwwcb3LacLbNYUH9qw",
-      "jumlah": 1,
-      "views": 8003666,
-      "kategori": "Gaming",
-      "contoh": "jalan - jalan di jalur extreme",
-      "streamer": true
-    },
     {
       "nama": "Parrot",
       "channel_id": "UCPLMPHT-d8GZOqL_AHJFdQQ",
       "jumlah": 1,
-      "views": 6438850,
+      "views": 6995064,
       "kategori": "Gaming",
       "contoh": "50,000 Player Minecraft War: Nether VS Overworld",
-      "streamer": true
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "en"
     },
     {
       "nama": "T2F JELLY95",
       "channel_id": "UCtp_gZUmgQfceEjuDOw-vZQ",
       "jumlah": 1,
-      "views": 2771755,
+      "views": 2771785,
       "kategori": "Gaming",
       "contoh": "EPISODE BARU UPIN&IPIN KETEMU 4 ANOMALI CIKGU MELATI",
-      "streamer": true
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
     },
     {
       "nama": "Dagar",
       "channel_id": "UCEs5MQjXJq27-X2vgdwtYDw",
       "jumlah": 1,
-      "views": 1994450,
+      "views": 2102479,
       "kategori": "Gaming",
       "contoh": "Me Convertí en GATO REALISTA para Trollear a Mis Amigos en Minecraft!",
-      "streamer": true
-    },
-    {
-      "nama": "Yurika Roblox",
-      "channel_id": "UCqouGYJQR1y-zqidVDqEywQ",
-      "jumlah": 1,
-      "views": 1865261,
-      "kategori": "Gaming",
-      "contoh": "live main bareng tamatin semua map horror roblox bantu tamatin ya guys #roblox #shorts  #horror",
-      "streamer": true
-    },
-    {
-      "nama": "FF Esports ID",
-      "channel_id": "UCdSYreAjNBPNLowdTShVFtA",
-      "jumlah": 1,
-      "views": 1816344,
-      "kategori": "Gaming",
-      "contoh": "[ID] FFWS Global Finals 2026 -  Grand Finals",
-      "streamer": true
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "es"
     },
     {
       "nama": "Nacho",
       "channel_id": "UC8EkcHOycB94lHDkbAPSnQA",
       "jumlah": 1,
-      "views": 1810008,
+      "views": 2008161,
       "kategori": "Gaming",
       "contoh": "BEBÉS vs AMIGAS NIÑERAS en Minecraft!",
-      "streamer": true
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "es"
     },
     {
-      "nama": "arled city",
-      "channel_id": "UCc7J32to6dDMI2jJcHYH2DA",
+      "nama": "FF Esports ID",
+      "channel_id": "UCdSYreAjNBPNLowdTShVFtA",
       "jumlah": 1,
-      "views": 1555595,
+      "views": 1818154,
       "kategori": "Gaming",
-      "contoh": "Taiga nekat stream horor lagi sampai dikejar2 makhluk ini!! SAKURA SCHOOL SIMULATOR",
-      "streamer": true
+      "contoh": "[ID] FFWS Global Finals 2026 -  Grand Finals",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "NAFIL DOBELPRO",
+      "channel_id": "UCh0kyiALRjfQfAfVHTU0Myw",
+      "jumlah": 1,
+      "views": 1469806,
+      "kategori": "Gaming",
+      "contoh": "SAKURA SIMULATOR 7",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "cherry",
+      "channel_id": "UC0cw-zZ5oO4QQzcFlsLPo6A",
+      "jumlah": 1,
+      "views": 1412801,
+      "kategori": "Gaming",
+      "contoh": "MAU JADI OPAH LAGI | ROBLOX",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Ghifamus NFX",
+      "channel_id": "UCeNbIU7iZCtzCnpIrDR1VzQ",
+      "jumlah": 1,
+      "views": 1238258,
+      "kategori": "Gaming",
+      "contoh": "🔴 LIVE | PALING SEREM DI ROBLOX KATANYA?!!😭 #robloxindonesia #ghifamusnfx #shorts",
+      "streamer": true,
+      "ada_live": true,
+      "bahasa": "id"
     }
   ],
   "kreator_hiburan_trending": [
@@ -79,82 +95,98 @@
       "nama": "Jett and Lyra",
       "channel_id": "UC_SxfRItIRLqUzxbbKtlQQg",
       "jumlah": 2,
-      "views": 217934076,
+      "views": 221586936,
       "kategori": "Hiburan",
       "contoh": "He Fell Into the COUCH… and Found a SECRET WORLD! 😱",
-      "streamer": false
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "en"
     },
     {
       "nama": "Excited Bro",
       "channel_id": "UCmBcV0lRSo0wkvowPSF9eJQ",
       "jumlah": 2,
-      "views": 189551596,
+      "views": 192217036,
       "kategori": "Hiburan",
       "contoh": "Big Brother Fell Into a GIANT Pit… Then His Twins Joined Him! 🤣😳",
-      "streamer": false
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "en"
     },
     {
       "nama": "Sahrul Endut",
       "channel_id": "UC30xF6GR4eQb9Dt_-7SxZQw",
       "jumlah": 2,
-      "views": 51919954,
+      "views": 51931474,
       "kategori": "Hiburan",
       "contoh": "Sahrul Jadi Kurus Gara-Gara Diusir Mamahnya Terus!\" #comedy #shortvideo #shorts",
-      "streamer": false
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
     },
     {
       "nama": "Adam Hidayat",
       "channel_id": "UCy9vIXQKi6VvvUWg4icClnA",
       "jumlah": 2,
-      "views": 36531756,
+      "views": 36549964,
       "kategori": "Hiburan",
       "contoh": "MOA AKHIRNYA SAMPERIN AZKA BUAT MINTA KENALAN❗️TAPI AZKANYA NOLAK MOA😱",
-      "streamer": false
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
     },
     {
       "nama": "Azza01",
       "channel_id": "UCFX9chNJqHCUMr7SJTysZGw",
       "jumlah": 2,
-      "views": 35981004,
+      "views": 35988662,
       "kategori": "Hiburan",
       "contoh": "Kali ini si ocil nantangin juara 1 karate",
-      "streamer": false
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
     },
     {
       "nama": "Misha Levia Family",
       "channel_id": "UC5TuZ2jLMo6EwcTQ5SqpLIw",
       "jumlah": 2,
-      "views": 33496067,
+      "views": 33607086,
       "kategori": "Hiburan",
       "contoh": "Levia baru dibelikan handphone📱 #youtubeshorts #viralshort #animasilucu #motivasi",
-      "streamer": false
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
     },
     {
       "nama": "By Alan S",
       "channel_id": "UCSmg4PgB6jwumu0T7TwaKmg",
       "jumlah": 2,
-      "views": 29248320,
+      "views": 29265326,
       "kategori": "Hiburan",
       "contoh": "Anak Ini Merasa Dirinya Pemerani❗🤣 #shorts",
-      "streamer": false
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
     },
     {
       "nama": "omped_visual",
       "channel_id": "UCVKlLRHMg7jOof8Nf5VZZcg",
       "jumlah": 2,
-      "views": 26653692,
+      "views": 26667964,
       "kategori": "Hiburan",
       "contoh": "Kalian ada ga temen yang kalo udah mandi gamau di ajak ujan ujanan #shorts #lucu #kocak",
-      "streamer": false
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
     }
   ],
   "topik_gaming": [
     "roblox",
     "minecraft",
     "yuta",
-    "sakura",
+    "tapi",
     "mio",
-    "paling"
+    "sakura"
   ],
   "jumlah_video": 150,
   "teratas": [
@@ -165,7 +197,8 @@
       "channel_id": "UC_SxfRItIRLqUzxbbKtlQQg",
       "kategori": "Hiburan",
       "live": false,
-      "views": 108967038
+      "bahasa": "en",
+      "views": 110793468
     },
     {
       "id": "Gpn3lwE3rJo",
@@ -174,7 +207,8 @@
       "channel_id": "UC_SxfRItIRLqUzxbbKtlQQg",
       "kategori": "Komedi",
       "live": false,
-      "views": 108967038
+      "bahasa": "en",
+      "views": 110793468
     },
     {
       "id": "jU6cUtK_hGk",
@@ -183,7 +217,8 @@
       "channel_id": "UCGvGMmyEWp9hxDqmfLJbpkQ",
       "kategori": "Komedi",
       "live": false,
-      "views": 96610611
+      "bahasa": "en",
+      "views": 96744578
     },
     {
       "id": "5Cqz6GZrAzA",
@@ -192,7 +227,8 @@
       "channel_id": "UCmBcV0lRSo0wkvowPSF9eJQ",
       "kategori": "Hiburan",
       "live": false,
-      "views": 94775798
+      "bahasa": "en",
+      "views": 96108518
     },
     {
       "id": "5Cqz6GZrAzA",
@@ -201,7 +237,8 @@
       "channel_id": "UCmBcV0lRSo0wkvowPSF9eJQ",
       "kategori": "Komedi",
       "live": false,
-      "views": 94775798
+      "bahasa": "en",
+      "views": 96108518
     },
     {
       "id": "JenBR_gaQSs",
@@ -210,7 +247,8 @@
       "channel_id": "UCfPCy3MJzo4sIhtATB5irvA",
       "kategori": "Hiburan",
       "live": false,
-      "views": 63769242
+      "bahasa": "zh",
+      "views": 63904841
     },
     {
       "id": "wVoFILpY8CY",
@@ -219,7 +257,8 @@
       "channel_id": "UCfbDIaI7UB07Rx6dHUUYuRQ",
       "kategori": "Hiburan",
       "live": false,
-      "views": 52852603
+      "bahasa": "en",
+      "views": 53668476
     },
     {
       "id": "yqR1JxNPTWg",
@@ -228,7 +267,8 @@
       "channel_id": "UCZgQl6BKdSbUuJTn5zqKWCQ",
       "kategori": "Hiburan",
       "live": false,
-      "views": 45805070
+      "bahasa": "en",
+      "views": 47217988
     },
     {
       "id": "_fRea2tiDc8",
@@ -237,7 +277,8 @@
       "channel_id": "UCtshgOe0MjPlwOk6xQPObhg",
       "kategori": "Hiburan",
       "live": false,
-      "views": 42694026
+      "bahasa": "id",
+      "views": 44173297
     },
     {
       "id": "N1zD__r85zc",
@@ -246,7 +287,8 @@
       "channel_id": "UCtPBZ9oxCavHAme97wXAh3w",
       "kategori": "Komedi",
       "live": false,
-      "views": 34615934
+      "bahasa": "id",
+      "views": 34733996
     }
   ]
 }
