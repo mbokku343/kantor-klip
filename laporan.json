@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-11-29T23:08:19Z"
+      "sampai": "2026-11-30T00:01:41Z"
     },
-    "ringkasan": "1 VOD baru dari Agent 00.",
-    "diperbarui": "2026-11-29T22:56:19Z",
+    "ringkasan": "4 VOD baru dari Ghifamus NFX, MiawAug.",
+    "diperbarui": "2026-11-29T23:49:41Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "33 VOD"
+        "nilai": "36 VOD"
       }
     ],
     "menunggu": [
-      "33 VOD menunggu: buka Colab → Kerjakan antrean"
+      "36 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
