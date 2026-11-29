@@ -29,7 +29,7 @@ jobs:
         run: |
           git config user.name "Rani (Pencari Tren)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add laporan.json
+          git add laporan.json streamer.json
           [ -f tren.json ] && git add tren.json
           git diff --cached --quiet && exit 0
           git commit -m "Rani: update tren"

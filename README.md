@@ -5,7 +5,7 @@ Kantor AI untuk channel **Momen Streamer Sub Indo**. Tiga agen bekerja, dan kerj
 | Agen | Tugas | Jalan di |
 |---|---|---|
 | **Bayu** (Radar) | Cek VOD baru dari `streamer.json` tiap jam, masukkan ke `antrean.json` | GitHub Actions (otomatis) |
-| **Rani** (Radar) | Scan video Trending YouTube Indonesia tiap pagi: calon streamer baru & topik gaming yang naik → `tren.json` | GitHub Actions (otomatis) |
+| **Rani** (Radar) | Scan video Trending YouTube Indonesia tiap pagi: topik gaming yang naik, dan **otomatis menambah** streamer trending ke `streamer.json` (maks 2/hari, 15 total; tanpa channel esports/resmi/klip, hanya bahasa Indonesia/Inggris; ditandai `"sumber": "rani"`) | GitHub Actions (otomatis) |
 | **Klara** (Ruang Klip) | Pilih momen, potong, caption 9:16 pakai mesin [Klipku](https://github.com/creative273/klipku) | Google Colab (tekan ▶️) |
 | **Sinta** (Sub Indo) | Terjemahkan caption & judul ke bahasa Indonesia | Google Colab |
 | **Uploader** | Upload klip dari Drive ke YouTube sebagai **privat** (judul, caption, hashtag, sumber) | Google Colab (Langkah 4) |

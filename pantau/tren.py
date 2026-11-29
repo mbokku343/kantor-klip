@@ -47,6 +47,35 @@ def iso(d):
     return d.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+# Rani boleh menambah streamer sendiri (izin pengguna), dengan saringan pengaman.
+BLOK = re.compile(r"esport|official|resmi|\btv\b|clip|klip|highlight|news|berita|music|musik|kids|anak|upin|ipin|cartoon|kartun|trailer", re.I)
+MAKS_PER_HARI = 2
+MAKS_TOTAL_OTOMATIS = 15
+
+
+def tambah_otomatis(calon, now):
+    daftar = load(STREAMER, [])
+    otomatis = [s for s in daftar if s.get("sumber") == "rani"]
+    ditambah = []
+    for c in calon:
+        if len(ditambah) >= MAKS_PER_HARI or len(otomatis) + len(ditambah) >= MAKS_TOTAL_OTOMATIS:
+            break
+        if BLOK.search(c["nama"]) or BLOK.search(c.get("contoh", "")):
+            continue
+        if not (c["jumlah"] >= 2 or c.get("ada_live")):
+            continue
+        bahasa = c.get("bahasa")
+        if bahasa not in ("id", "en", ""):
+            continue  # selain Indonesia/Inggris tidak cocok untuk channel sub Indo
+        daftar.append({"nama": c["nama"], "channel_id": c["channel_id"], "format": "blurbg916",
+                       **({"bahasa": bahasa} if bahasa else {}), "sumber": "rani",
+                       "ditambahkan": now.strftime("%Y-%m-%d")})
+        ditambah.append(c["nama"])
+    if ditambah:
+        save(STREAMER, daftar)
+    return ditambah
+
+
 def main():
     now = datetime.now(timezone.utc)
     lap = load(LAPORAN, {})
@@ -71,6 +100,7 @@ def main():
             videos.append({"id": v["id"], "judul": sn.get("title", ""), "channel": sn.get("channelTitle", ""),
                            "channel_id": sn.get("channelId"), "kategori": nama,
                            "live": sn.get("liveBroadcastContent") != "none" or "live" in sn.get("title", "").lower(),
+                           "bahasa": (sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "")[:2].lower(),
                            "views": int(v.get("statistics", {}).get("viewCount", 0))})
 
     # channel yang sering trending tapi belum dipantau
@@ -80,6 +110,8 @@ def main():
                                                 "jumlah": 0, "views": 0, "kategori": Counter(), "contoh": v["judul"]})
         c["jumlah"] += 1
         c["streamer"] = c.get("streamer", False) or v["kategori"] == "Gaming" or v["live"]
+        c["ada_live"] = c.get("ada_live", False) or v["live"]
+        c["bahasa"] = c.get("bahasa") or v["bahasa"]
         c["views"] += v["views"]
         c["kategori"][v["kategori"]] += 1
     belum = [c for cid, c in per_ch.items() if cid not in dipantau]
@@ -101,6 +133,8 @@ def main():
                 kata[w] += 1
     topik = [w for w, n in kata.most_common(12) if n >= 2][:6]
 
+    ditambah = tambah_otomatis(calon, now)
+
     tren = {"diperbarui": iso(now), "calon_streamer": calon, "kreator_hiburan_trending": lainnya, "topik_gaming": topik,
             "jumlah_video": len(videos),
             "teratas": sorted(videos, key=lambda v: v["views"], reverse=True)[:10]}
@@ -112,8 +146,9 @@ def main():
         "diperbarui": iso(now),
         "angka": [{"label": "Calon streamer", "nilai": f"{len(calon)} channel"}],
     }
-    if calon:
-        p["menunggu"] = [f"Tambahkan {c['nama']}? ({c['jumlah']}x trending, {c['kategori']})" for c in calon[:3]]
+    if ditambah:
+        p["menunggu"] = [f"Ditambahkan ke Bayu: {', '.join(ditambah)} (cek klipnya di YouTube Studio)"]
+        p["ringkasan"] += f" {len(ditambah)} streamer baru masuk pantauan."
     lap["tren"] = p
     save(LAPORAN, lap)
     print(p["ringkasan"])
