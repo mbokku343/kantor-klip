@@ -1,13 +1,88 @@
 {
-  "diperbarui": "2026-11-29T18:49:55Z",
+  "diperbarui": "2026-11-29T18:51:18Z",
   "calon_streamer": [
+    {
+      "nama": "FEBY KURNIAWAN",
+      "channel_id": "UCesp-Zwwcb3LacLbNYUH9qw",
+      "jumlah": 1,
+      "views": 8003666,
+      "kategori": "Gaming",
+      "contoh": "jalan - jalan di jalur extreme",
+      "streamer": true
+    },
+    {
+      "nama": "Parrot",
+      "channel_id": "UCPLMPHT-d8GZOqL_AHJFdQQ",
+      "jumlah": 1,
+      "views": 6438850,
+      "kategori": "Gaming",
+      "contoh": "50,000 Player Minecraft War: Nether VS Overworld",
+      "streamer": true
+    },
+    {
+      "nama": "T2F JELLY95",
+      "channel_id": "UCtp_gZUmgQfceEjuDOw-vZQ",
+      "jumlah": 1,
+      "views": 2771755,
+      "kategori": "Gaming",
+      "contoh": "EPISODE BARU UPIN&IPIN KETEMU 4 ANOMALI CIKGU MELATI",
+      "streamer": true
+    },
+    {
+      "nama": "Dagar",
+      "channel_id": "UCEs5MQjXJq27-X2vgdwtYDw",
+      "jumlah": 1,
+      "views": 1994450,
+      "kategori": "Gaming",
+      "contoh": "Me Convertí en GATO REALISTA para Trollear a Mis Amigos en Minecraft!",
+      "streamer": true
+    },
+    {
+      "nama": "Yurika Roblox",
+      "channel_id": "UCqouGYJQR1y-zqidVDqEywQ",
+      "jumlah": 1,
+      "views": 1865261,
+      "kategori": "Gaming",
+      "contoh": "live main bareng tamatin semua map horror roblox bantu tamatin ya guys #roblox #shorts  #horror",
+      "streamer": true
+    },
+    {
+      "nama": "FF Esports ID",
+      "channel_id": "UCdSYreAjNBPNLowdTShVFtA",
+      "jumlah": 1,
+      "views": 1816344,
+      "kategori": "Gaming",
+      "contoh": "[ID] FFWS Global Finals 2026 -  Grand Finals",
+      "streamer": true
+    },
+    {
+      "nama": "Nacho",
+      "channel_id": "UC8EkcHOycB94lHDkbAPSnQA",
+      "jumlah": 1,
+      "views": 1810008,
+      "kategori": "Gaming",
+      "contoh": "BEBÉS vs AMIGAS NIÑERAS en Minecraft!",
+      "streamer": true
+    },
+    {
+      "nama": "arled city",
+      "channel_id": "UCc7J32to6dDMI2jJcHYH2DA",
+      "jumlah": 1,
+      "views": 1555595,
+      "kategori": "Gaming",
+      "contoh": "Taiga nekat stream horor lagi sampai dikejar2 makhluk ini!! SAKURA SCHOOL SIMULATOR",
+      "streamer": true
+    }
+  ],
+  "kreator_hiburan_trending": [
     {
       "nama": "Jett and Lyra",
       "channel_id": "UC_SxfRItIRLqUzxbbKtlQQg",
       "jumlah": 2,
-      "views": 217934070,
+      "views": 217934076,
       "kategori": "Hiburan",
-      "contoh": "He Fell Into the COUCH… and Found a SECRET WORLD! 😱"
+      "contoh": "He Fell Into the COUCH… and Found a SECRET WORLD! 😱",
+      "streamer": false
     },
     {
       "nama": "Excited Bro",
@@ -15,7 +90,8 @@
       "jumlah": 2,
       "views": 189551596,
       "kategori": "Hiburan",
-      "contoh": "Big Brother Fell Into a GIANT Pit… Then His Twins Joined Him! 🤣😳"
+      "contoh": "Big Brother Fell Into a GIANT Pit… Then His Twins Joined Him! 🤣😳",
+      "streamer": false
     },
     {
       "nama": "Sahrul Endut",
@@ -23,7 +99,8 @@
       "jumlah": 2,
       "views": 51919954,
       "kategori": "Hiburan",
-      "contoh": "Sahrul Jadi Kurus Gara-Gara Diusir Mamahnya Terus!\" #comedy #shortvideo #shorts"
+      "contoh": "Sahrul Jadi Kurus Gara-Gara Diusir Mamahnya Terus!\" #comedy #shortvideo #shorts",
+      "streamer": false
     },
     {
       "nama": "Adam Hidayat",
@@ -31,7 +108,8 @@
       "jumlah": 2,
       "views": 36531756,
       "kategori": "Hiburan",
-      "contoh": "MOA AKHIRNYA SAMPERIN AZKA BUAT MINTA KENALAN❗️TAPI AZKANYA NOLAK MOA😱"
+      "contoh": "MOA AKHIRNYA SAMPERIN AZKA BUAT MINTA KENALAN❗️TAPI AZKANYA NOLAK MOA😱",
+      "streamer": false
     },
     {
       "nama": "Azza01",
@@ -39,15 +117,17 @@
       "jumlah": 2,
       "views": 35981004,
       "kategori": "Hiburan",
-      "contoh": "Kali ini si ocil nantangin juara 1 karate"
+      "contoh": "Kali ini si ocil nantangin juara 1 karate",
+      "streamer": false
     },
     {
       "nama": "Misha Levia Family",
       "channel_id": "UC5TuZ2jLMo6EwcTQ5SqpLIw",
       "jumlah": 2,
-      "views": 33493972,
+      "views": 33496067,
       "kategori": "Hiburan",
-      "contoh": "Levia baru dibelikan handphone📱 #youtubeshorts #viralshort #animasilucu #motivasi"
+      "contoh": "Levia baru dibelikan handphone📱 #youtubeshorts #viralshort #animasilucu #motivasi",
+      "streamer": false
     },
     {
       "nama": "By Alan S",
@@ -55,24 +135,26 @@
       "jumlah": 2,
       "views": 29248320,
       "kategori": "Hiburan",
-      "contoh": "Anak Ini Merasa Dirinya Pemerani❗🤣 #shorts"
+      "contoh": "Anak Ini Merasa Dirinya Pemerani❗🤣 #shorts",
+      "streamer": false
     },
     {
       "nama": "omped_visual",
       "channel_id": "UCVKlLRHMg7jOof8Nf5VZZcg",
       "jumlah": 2,
-      "views": 26653080,
+      "views": 26653692,
       "kategori": "Hiburan",
-      "contoh": "Kalian ada ga temen yang kalo udah mandi gamau di ajak ujan ujanan #shorts #lucu #kocak"
+      "contoh": "Kalian ada ga temen yang kalo udah mandi gamau di ajak ujan ujanan #shorts #lucu #kocak",
+      "streamer": false
     }
   ],
   "topik_gaming": [
-    "minecraft",
     "roblox",
+    "minecraft",
     "yuta",
     "sakura",
     "mio",
-    "ndonesia"
+    "paling"
   ],
   "jumlah_video": 150,
   "teratas": [
@@ -83,7 +165,7 @@
       "channel_id": "UC_SxfRItIRLqUzxbbKtlQQg",
       "kategori": "Hiburan",
       "live": false,
-      "views": 108967035
+      "views": 108967038
     },
     {
       "id": "Gpn3lwE3rJo",
@@ -92,7 +174,7 @@
       "channel_id": "UC_SxfRItIRLqUzxbbKtlQQg",
       "kategori": "Komedi",
       "live": false,
-      "views": 108967035
+      "views": 108967038
     },
     {
       "id": "jU6cUtK_hGk",
@@ -101,7 +183,7 @@
       "channel_id": "UCGvGMmyEWp9hxDqmfLJbpkQ",
       "kategori": "Komedi",
       "live": false,
-      "views": 96608304
+      "views": 96610611
     },
     {
       "id": "5Cqz6GZrAzA",
@@ -128,7 +210,7 @@
       "channel_id": "UCfPCy3MJzo4sIhtATB5irvA",
       "kategori": "Hiburan",
       "live": false,
-      "views": 63769240
+      "views": 63769242
     },
     {
       "id": "wVoFILpY8CY",
@@ -146,7 +228,7 @@
       "channel_id": "UCZgQl6BKdSbUuJTn5zqKWCQ",
       "kategori": "Hiburan",
       "live": false,
-      "views": 45803685
+      "views": 45805070
     },
     {
       "id": "_fRea2tiDc8",
@@ -155,7 +237,7 @@
       "channel_id": "UCtshgOe0MjPlwOk6xQPObhg",
       "kategori": "Hiburan",
       "live": false,
-      "views": 42693175
+      "views": 42694026
     },
     {
       "id": "N1zD__r85zc",
