@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-11-29T18:29:42Z"
+      "sampai": "2026-11-29T18:31:53Z"
     },
-    "ringkasan": "5 VOD baru dari Tara Arts Game Indonesia.",
-    "diperbarui": "2026-11-29T18:17:42Z",
+    "ringkasan": "5 VOD baru dari Ade Setiawan, Luthfi Halimawan.",
+    "diperbarui": "2026-11-29T18:19:53Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "21 VOD"
+        "nilai": "26 VOD"
       }
     ],
     "menunggu": [
-      "21 VOD menunggu: buka Colab → Kerjakan antrean"
+      "26 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
