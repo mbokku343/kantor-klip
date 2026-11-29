@@ -21,7 +21,7 @@ UA = "Mozilla/5.0 (KantorKlip pemantau)"
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
       "media": "http://search.yahoo.com/mrss/"}
 BARU_JAM = 48          # video lebih tua dari ini diabaikan saat pertama kali melihat channel
-MAKS_ANTREAN = 30      # antrean dibatasi supaya tidak menumpuk
+MAKS_ANTREAN = 40      # antrean dibatasi supaya tidak menumpuk
 MAKS_TERLIHAT = 400
 
 
@@ -125,7 +125,8 @@ def main():
             gagal.append(f"{nama}: {str(e)[:120]}")
 
     # rapikan: yang selesai/gagal disimpan 20 terakhir, antrean baru maksimal MAKS_ANTREAN
-    tunggu = [x for x in data["antrean"] if x.get("status") == "baru"][-MAKS_ANTREAN:]
+    tunggu = sorted([x for x in data["antrean"] if x.get("status") == "baru"],
+                    key=lambda x: x.get("terbit") or "")[-MAKS_ANTREAN:]  # simpan yang paling baru terbit
     lain = [x for x in data["antrean"] if x.get("status") != "baru"][-20:]
     data["antrean"] = lain + tunggu
     if len(data["terlihat"]) > MAKS_TERLIHAT:
