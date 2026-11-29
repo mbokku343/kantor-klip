@@ -37,7 +37,7 @@
   },
   "subindo": {
     "ringkasan": "Caption & judul 2 klip sudah sub Indo.",
-    "diperbarui": "2026-11-29T16:24:03Z",
+    "diperbarui": "2026-11-29T16:24:04Z",
     "angka": [
       {
         "label": "Sub Indo",
@@ -46,11 +46,6 @@
     ],
     "menunggu": [
       "Cek judul sebelum upload"
-    ],
-    "status": {
-      "aktivitas": "kerja",
-      "label": "menerjemahkan sub Indo…",
-      "sampai": "2026-11-29T17:04:02Z"
-    }
+    ]
   }
 }
