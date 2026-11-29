@@ -79,25 +79,29 @@ def main():
         c = per_ch.setdefault(v["channel_id"], {"nama": v["channel"], "channel_id": v["channel_id"],
                                                 "jumlah": 0, "views": 0, "kategori": Counter(), "contoh": v["judul"]})
         c["jumlah"] += 1
+        c["streamer"] = c.get("streamer", False) or v["kategori"] == "Gaming" or v["live"]
         c["views"] += v["views"]
         c["kategori"][v["kategori"]] += 1
-    calon = sorted((c for cid, c in per_ch.items() if cid not in dipantau),
-                   key=lambda c: (c["jumlah"], c["views"]), reverse=True)[:8]
-    for c in calon:
+    belum = [c for cid, c in per_ch.items() if cid not in dipantau]
+    for c in belum:
         c["kategori"] = c["kategori"].most_common(1)[0][0]
+    urut = lambda xs: sorted(xs, key=lambda c: (c["jumlah"], c["views"]), reverse=True)
+    # calon streamer: channel gaming atau yang videonya live; kreator hiburan lain dicatat terpisah
+    calon = urut([c for c in belum if c["streamer"]])[:8]
+    lainnya = urut([c for c in belum if not c["streamer"]])[:8]
 
     # kata/topik yang sering muncul di judul gaming
     kata = Counter()
     for v in videos:
         if v["kategori"] != "Gaming":
             continue
-        for w in set(re.findall(r"[a-z0-9]+(?:\s?[ivx0-9]+)?", v["judul"].lower())):
+        for w in set(re.findall(r"[a-z0-9]+(?:\s(?:[ivx]{1,3}|\d{1,2})\b)?", v["judul"].lower())):
             w = w.strip()
-            if len(w) > 2 and w not in STOP:
+            if len(w) > 2 and w.split()[0] not in STOP:
                 kata[w] += 1
     topik = [w for w, n in kata.most_common(12) if n >= 2][:6]
 
-    tren = {"diperbarui": iso(now), "calon_streamer": calon, "topik_gaming": topik,
+    tren = {"diperbarui": iso(now), "calon_streamer": calon, "kreator_hiburan_trending": lainnya, "topik_gaming": topik,
             "jumlah_video": len(videos),
             "teratas": sorted(videos, key=lambda v: v["views"], reverse=True)[:10]}
     save(TREN, tren)
