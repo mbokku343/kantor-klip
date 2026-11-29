@@ -48,6 +48,10 @@
     ]
   },
   "tren": {
-    "ringkasan": "Menunggu scan trending pertama. Pasang secret YT_API_KEY."
+    "ringkasan": "Belum bisa kerja: API key YouTube belum dipasang.",
+    "mendesak": [
+      "Pasang secret YT_API_KEY di GitHub (lihat README)"
+    ],
+    "diperbarui": "2026-11-29T18:35:37Z"
   }
 }
