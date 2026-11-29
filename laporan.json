@@ -18,7 +18,13 @@
     ]
   },
   "klip": {
-    "ringkasan": "Belum ada klip. Jalankan notebook Colab."
+    "ringkasan": "Belum ada klip. Jalankan notebook Colab.",
+    "status": {
+      "aktivitas": "kerja",
+      "label": "memotong Windah Basudara: APA YANG TERJADI TERHADAP JASON DA",
+      "sampai": "2026-11-29T19:11:55Z"
+    },
+    "diperbarui": "2026-11-29T16:11:55Z"
   },
   "subindo": {
     "ringkasan": "Menunggu klip pertama untuk diterjemahkan."
