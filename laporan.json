@@ -19,7 +19,7 @@
   },
   "klip": {
     "ringkasan": "7 klip terupload ke YouTube (privat).",
-    "diperbarui": "2026-11-29T17:27:33Z",
+    "diperbarui": "2026-11-29T19:04:55Z",
     "angka": [
       {
         "label": "Terupload",
@@ -32,7 +32,12 @@
     ],
     "menunggu": [
       "Buka YouTube Studio: ubah 7 klip privat jadi Publik/Terjadwal"
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "memotong Ade Setiawan: HARI INI TAMAT, APAKAH TRUE ENDING AT",
+      "sampai": "2026-11-29T22:04:55Z"
+    }
   },
   "subindo": {
     "ringkasan": "Caption & judul 5 klip sudah sub Indo.",
