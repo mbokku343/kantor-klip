@@ -31,7 +31,16 @@
     ]
   },
   "subindo": {
-    "ringkasan": "Menunggu klip pertama untuk diterjemahkan.",
-    "diperbarui": "2026-11-29T16:14:06Z"
+    "ringkasan": "Caption & judul 2 klip sudah sub Indo.",
+    "diperbarui": "2026-11-29T16:19:24Z",
+    "angka": [
+      {
+        "label": "Sub Indo",
+        "nilai": "2 klip"
+      }
+    ],
+    "menunggu": [
+      "Cek judul sebelum upload"
+    ]
   }
 }
