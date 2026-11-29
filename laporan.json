@@ -19,7 +19,7 @@
   },
   "klip": {
     "ringkasan": "2 klip jadi dari Windah Basudara.",
-    "diperbarui": "2026-11-29T16:19:23Z",
+    "diperbarui": "2026-11-29T16:19:28Z",
     "angka": [
       {
         "label": "Klip jadi",
@@ -28,7 +28,12 @@
     ],
     "menunggu": [
       "Cek & upload 2 klip di Google Drive"
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "memotong Windah Basudara: SEHARUSNYA AKU TIDAK MENGINAP DI R",
+      "sampai": "2026-11-29T19:19:28Z"
+    }
   },
   "subindo": {
     "ringkasan": "Caption & judul 2 klip sudah sub Indo.",
