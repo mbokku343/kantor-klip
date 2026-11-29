@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-11-29T18:06:10Z"
+      "sampai": "2026-11-29T18:29:42Z"
     },
-    "ringkasan": "Cek 9 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-11-29T17:54:10Z",
+    "ringkasan": "5 VOD baru dari Tara Arts Game Indonesia.",
+    "diperbarui": "2026-11-29T18:17:42Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "16 VOD"
+        "nilai": "21 VOD"
       }
     ],
     "menunggu": [
-      "16 VOD menunggu: buka Colab → Kerjakan antrean"
+      "21 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
