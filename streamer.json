@@ -1,5 +1,20 @@
 [
-  { "nama": "Windah Basudara", "handle": "windahbasudara", "format": "gaming916" },
-  { "nama": "IShowSpeed", "handle": "IShowSpeed", "format": "face916" },
-  { "nama": "Kai Cenat", "handle": "KaiCenat", "format": "face916" }
+  {
+    "nama": "Windah Basudara",
+    "handle": "windahbasudara",
+    "format": "gaming916",
+    "channel_id": "UCoIiiHof6BJ85PLuLkuxuhw"
+  },
+  {
+    "nama": "IShowSpeed",
+    "handle": "IShowSpeed",
+    "format": "face916",
+    "channel_id": "UCWsDFcIhY2DBi3GB5uykGXA"
+  },
+  {
+    "nama": "Kai Cenat",
+    "handle": "KaiCenat",
+    "format": "face916",
+    "channel_id": "UCoEmptob-eEGKk18c2VplJg"
+  }
 ]
