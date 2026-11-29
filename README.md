@@ -7,6 +7,7 @@ Kantor AI untuk channel **Momen Streamer Sub Indo**. Tiga agen bekerja, dan kerj
 | **Bayu** (Radar) | Cek VOD baru dari `streamer.json` tiap jam, masukkan ke `antrean.json` | GitHub Actions (otomatis) |
 | **Klara** (Ruang Klip) | Pilih momen, potong, caption 9:16 pakai mesin [Klipku](https://github.com/creative273/klipku) | Google Colab (tekan ▶️) |
 | **Sinta** (Sub Indo) | Terjemahkan caption & judul ke bahasa Indonesia | Google Colab |
+| **Uploader** | Upload klip dari Drive ke YouTube sebagai **privat** (judul, caption, hashtag, sumber) | Google Colab (Langkah 4) |
 
 Semua agen menulis laporan ke `laporan.json`. Kantor 3D membacanya tiap menit.
 
@@ -33,6 +34,11 @@ Lalu buka Colab → **Langkah 2** untuk memotong. Klipku otomatis memakai "fokus
    - Salin token, simpan di Colab Secrets sebagai `GITHUB_TOKEN`.
 3. **Colab Secrets:** `GROQ_API_KEY` dan `GITHUB_TOKEN`, nyalakan *Notebook access*.
 4. **Cek Bayu:** tab Actions → *Pemantau (Bayu)* → *Run workflow*. Setelah itu ia jalan sendiri tiap jam.
+
+## Upload YouTube (Langkah 4)
+
+Video yang diupload lewat API oleh proyek yang belum diaudit YouTube selalu **privat**. Ubah klip pilihanmu ke Publik/Terjadwal di YouTube Studio.
+Pengaturan sekali: proyek Google Cloud → aktifkan *YouTube Data API v3* → layar persetujuan OAuth (External, lalu Publish app) → buat OAuth client jenis *TVs and Limited Input devices* → simpan Client ID & secret di Colab Secrets sebagai `YT_CLIENT_ID` dan `YT_CLIENT_SECRET`. Login pertama lewat google.com/device; token tersimpan di Drive (`KantorKlip/.yt_token.json`, jangan dibagikan).
 
 ## Mengubah daftar streamer
 
