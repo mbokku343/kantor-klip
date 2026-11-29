@@ -178,7 +178,8 @@ def main():
     print(f"Channel: {items[0]['snippet']['title']}")
 
     catatan = load(CATATAN, {})
-    klip = sorted([p for p in FOLDER.glob("*/*.mp4") if not p.parent.name.startswith(".")],
+    klip = sorted([p for p in FOLDER.glob("*/*.mp4")
+                   if not p.parent.name.startswith(".") and not p.name.endswith(".part.mp4")],
                   key=lambda p: (p.parent.name, p.name))
     belum = [p for p in klip if str(p.relative_to(FOLDER)) not in catatan]
     print(f"{len(klip)} klip di Drive, {len(belum)} belum diupload.")

@@ -356,7 +356,14 @@ if args.antrean:
     if not (GH_TOKEN and REPO):
         sys.exit("Mode antrean butuh GITHUB_TOKEN dan --repo.")
     data = gh_baca("antrean.json") or {}
-    tugas = [x for x in data.get("antrean", []) if x.get("status") == "baru"][: args.maks]
+    def macet(x):  # dihentikan di tengah jalan (Colab putus/dihentikan): boleh diulang setelah 3 jam
+        try:
+            t = time.mktime(time.strptime(x.get("diproses", ""), "%Y-%m-%dT%H:%M:%SZ")) - time.timezone
+        except (ValueError, OverflowError):
+            return True
+        return time.time() - t > 3 * 3600
+    tugas = [x for x in data.get("antrean", [])
+             if x.get("status") == "baru" or (x.get("status") == "proses" and macet(x))][: args.maks]
     try:
         bahasa_streamer = {s.get("nama"): s.get("bahasa") for s in (gh_baca("streamer.json") or [])}
     except Exception:  # noqa: BLE001
