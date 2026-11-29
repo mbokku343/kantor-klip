@@ -3,21 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-11-29T17:44:26Z"
+      "sampai": "2026-11-29T18:04:06Z"
     },
-    "ringkasan": "4 VOD baru dari DeanKT.",
-    "diperbarui": "2026-11-29T17:32:26Z",
+    "ringkasan": "9 VOD baru dari Nastasia Deline, Slebew Gaming, Tota.",
+    "diperbarui": "2026-11-29T17:52:06Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "7 VOD"
+        "nilai": "16 VOD"
       }
     ],
     "menunggu": [
-      "7 VOD menunggu: buka Colab → Kerjakan antrean"
-    ],
-    "mendesak": [
-      "RayAsianBoy: HTTP Error 404: Not Found"
+      "16 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {

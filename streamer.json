@@ -17,38 +17,45 @@
     "nama": "Kai Cenat",
     "handle": "kaicenatlive",
     "format": "face916",
-    "bahasa": "en"
+    "bahasa": "en",
+    "channel_id": "UCvCfpQXRXdJdL07pzTIA6Cw"
   },
   {
     "nama": "RayAsianBoy",
     "handle": "rayliveee",
     "format": "face916",
-    "bahasa": "en"
+    "bahasa": "en",
+    "channel_id": "UCLHkMOoQseOPi3HptU3dq5g"
   },
   {
     "nama": "DeanKT",
     "handle": "deandeankt",
     "format": "gaming916",
-    "bahasa": "id"
+    "bahasa": "id",
+    "channel_id": "UC0KlWYEQIlR2KHS_dHfKJhA"
   },
   {
     "nama": "Slebew Gaming",
     "handle": "slebewgamingventra",
-    "format": "gaming916"
+    "format": "gaming916",
+    "channel_id": "UCribSuaJzqauCpc5VOWsN_A"
   },
   {
     "nama": "Nastasia Deline",
     "handle": "nastasiadeline",
-    "format": "face916"
+    "format": "face916",
+    "channel_id": "UCnOIlsipuTgM_d9PthwTKmw"
   },
   {
     "nama": "Tota",
     "handle": "tota_ofc",
-    "format": "face916"
+    "format": "face916",
+    "channel_id": "UCKWax6xpPK4FWPYcaCaiBBg"
   },
   {
     "nama": "Brando Chill Games",
     "handle": "brandochillgames",
-    "format": "gaming916"
+    "format": "gaming916",
+    "channel_id": "UCzjGSL8HMCRUi1sWH5VYGjQ"
   }
 ]
