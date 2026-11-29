@@ -19,7 +19,7 @@
   },
   "klip": {
     "ringkasan": "5 klip jadi dari Windah Basudara.",
-    "diperbarui": "2026-11-29T16:52:31Z",
+    "diperbarui": "2026-11-29T17:27:18Z",
     "angka": [
       {
         "label": "Klip jadi",
@@ -28,7 +28,12 @@
     ],
     "menunggu": [
       "Cek & upload 5 klip di Google Drive"
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "upload ke YouTube…",
+      "sampai": "2026-11-29T18:27:17Z"
+    }
   },
   "subindo": {
     "ringkasan": "Caption & judul 5 klip sudah sub Indo.",
