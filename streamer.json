@@ -78,5 +78,29 @@
     "format": "gaming916",
     "bahasa": "id",
     "channel_id": "UCTH2fnE15t_SDeaLGkcLZ3Q"
+  },
+  {
+    "nama": "Agent 00",
+    "handle": "agent00",
+    "format": "face916",
+    "bahasa": "en"
+  },
+  {
+    "nama": "Fanum",
+    "handle": "fanumlive",
+    "format": "face916",
+    "bahasa": "en"
+  },
+  {
+    "nama": "Rakai",
+    "handle": "rakailive",
+    "format": "face916",
+    "bahasa": "en"
+  },
+  {
+    "nama": "Tylil",
+    "handle": "thetylilshowlivee",
+    "format": "face916",
+    "bahasa": "en"
   }
 ]
