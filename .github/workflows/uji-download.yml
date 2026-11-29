@@ -1,0 +1,16 @@
+name: Uji download (sementara)
+on: workflow_dispatch
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: denoland/setup-deno@v2
+        with: { deno-version: v2.x }
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+      - run: pip install -q "yt-dlp[default]"
+      - name: Coba download 60 detik dari VOD Windah
+        run: |
+          yt-dlp -f "bv*[height<=720]+ba/b[height<=720]" --download-sections "*600-660" -o uji.mp4 "https://www.youtube.com/watch?v=FqsOxDalo6U" && ls -la uji.mp4
