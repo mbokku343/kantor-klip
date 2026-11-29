@@ -29,7 +29,8 @@ jobs:
         run: |
           git config user.name "Rani (Pencari Tren)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tren.json laporan.json
+          git add laporan.json
+          [ -f tren.json ] && git add tren.json
           git diff --cached --quiet && exit 0
           git commit -m "Rani: update tren"
           for i in 1 2 3; do
