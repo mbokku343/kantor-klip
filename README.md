@@ -1,0 +1,54 @@
+# Kantor Klip 🎬
+
+Kantor AI untuk channel **Momen Streamer Sub Indo**. Tiga agen bekerja, dan kerjanya terlihat sebagai karakter 3D.
+
+| Agen | Tugas | Jalan di |
+|---|---|---|
+| **Bayu** (Radar) | Cek VOD baru dari `streamer.json` tiap jam, masukkan ke `antrean.json` | GitHub Actions (otomatis) |
+| **Klara** (Ruang Klip) | Pilih momen, potong, caption 9:16 pakai mesin [Klipku](https://github.com/creative273/klipku) | Google Colab (tekan ▶️) |
+| **Sinta** (Sub Indo) | Terjemahkan caption & judul ke bahasa Indonesia | Google Colab |
+
+Semua agen menulis laporan ke `laporan.json`. Kantor 3D membacanya tiap menit.
+
+## Alamat
+
+- **Kantor 3D:** https://mbokku343.github.io/kantor-klip/ (Safari → Bagikan → *Tambahkan ke Layar Utama*)
+- **Notebook Colab:** https://colab.research.google.com/github/mbokku343/kantor-klip/blob/main/kantor/Kantor_Klip.ipynb
+
+## Pengaturan sekali saja
+
+1. **Nyalakan GitHub Pages:** Settings → Pages → *Source: Deploy from a branch* → Branch `main`, folder `/ (root)` → Save.
+2. **Token GitHub untuk Colab:** Settings akun (bukan repo) → Developer settings → Personal access tokens → *Fine-grained tokens* → Generate new token.
+   - Repository access: *Only select repositories* → `kantor-klip`
+   - Permissions → Repository → **Contents: Read and write**
+   - Salin token, simpan di Colab Secrets sebagai `GITHUB_TOKEN`.
+3. **Colab Secrets:** `GROQ_API_KEY` dan `GITHUB_TOKEN`, nyalakan *Notebook access*.
+4. **Cek Bayu:** tab Actions → *Pemantau (Bayu)* → *Run workflow*. Setelah itu ia jalan sendiri tiap jam.
+
+## Mengubah daftar streamer
+
+Edit `streamer.json` langsung di GitHub (ikon pensil):
+
+```json
+{ "nama": "IShowSpeed", "handle": "IShowSpeed", "format": "face916" }
+```
+
+- `handle` = nama setelah `@` di link channel YouTube.
+- `format`: `face916` (IRL/ngobrol) atau `gaming916` (main game).
+- Opsional: `"kata_kunci": ["live", "stream"]` supaya hanya video berjudul itu yang diambil; `"aktif": false` untuk menonaktifkan.
+
+Kalau Bayu menulis "channel tidak ditemukan" di Mission Board, berarti `handle`-nya salah.
+
+## Isi repo
+
+- `index.html`, `assets/`, ikon & `manifest.webmanifest`: kantor 3D hasil build (dari `kantor3d/`)
+- `laporan.json`: laporan agen (dibaca kantor 3D)
+- `antrean.json`: VOD yang ditemukan Bayu
+- `pantau/pantau.py` + `.github/workflows/pantau.yml`: agen Bayu
+- `kantor/kantor_klip.py`, `kantor/Kantor_Klip.ipynb`: mesin Klara & Sinta untuk Colab
+- `kantor3d/`: kode sumber kantor 3D (React + Three.js)
+
+## Kredit & lisensi
+
+Kantor 3D dibuat dari template oleh Maliki Saputra (@malikisaputra) — https://malikisaputra.biz.id, dengan Lisensi Nonkomersial Maliki Studio (lihat `kantor3d/LICENSE`): boleh untuk usaha sendiri, dilarang dijual, kredit wajib dipertahankan.
+Mesin pemotong memakai Klipku (creative273/klipku).

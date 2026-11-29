@@ -1,0 +1,38 @@
+{
+  "pantau": {
+    "ringkasan": "Contoh: 3 VOD baru ditemukan dari daftar streamer.",
+    "menunggu": [
+      "Pilih VOD mana yang di-clip duluan"
+    ],
+    "angka": [
+      {
+        "label": "VOD baru",
+        "nilai": "3 video"
+      }
+    ]
+  },
+  "klip": {
+    "ringkasan": "Contoh: 5 klip 9:16 selesai dirender dengan hook mode.",
+    "angka": [
+      {
+        "label": "Klip jadi",
+        "nilai": "5 klip"
+      }
+    ],
+    "menunggu": [
+      "Setujui klip sebelum diupload"
+    ]
+  },
+  "subindo": {
+    "ringkasan": "Contoh: caption & judul 5 klip sudah diterjemahkan.",
+    "menunggu": [
+      "Cek judul sebelum upload"
+    ],
+    "angka": [
+      {
+        "label": "Sub Indo",
+        "nilai": "5 klip"
+      }
+    ]
+  }
+}
