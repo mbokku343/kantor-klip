@@ -1,5 +1,14 @@
 {
-  "pantau": { "ringkasan": "Belum ada pantauan. Menunggu jadwal pertama." },
-  "klip": { "ringkasan": "Belum ada klip. Jalankan notebook Colab." },
-  "subindo": { "ringkasan": "Menunggu klip pertama untuk diterjemahkan." }
+  "pantau": {
+    "ringkasan": "Belum ada pantauan. Menunggu jadwal pertama."
+  },
+  "klip": {
+    "ringkasan": "Belum ada klip. Jalankan notebook Colab."
+  },
+  "subindo": {
+    "ringkasan": "Menunggu klip pertama untuk diterjemahkan."
+  },
+  "tren": {
+    "ringkasan": "Menunggu scan trending pertama."
+  }
 }

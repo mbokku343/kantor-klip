@@ -41,9 +41,10 @@ export interface Agen {
   z: number;
 }
 
-/** Tiga agen Kantor Klip. */
+/** Empat agen Kantor Klip. */
 export const AGEN: Agen[] = [
-  { key: 'pantau', nama: 'Bayu', tugas: 'Pantau VOD streamer', ruang: 'bizdev', warna: '#e4572e', x: -4.4, z: -0.2 },
+  { key: 'pantau', nama: 'Bayu', tugas: 'Pantau VOD streamer', ruang: 'bizdev', warna: '#e4572e', x: -5.2, z: -1.4 },
+  { key: 'tren', nama: 'Rani', tugas: 'Cari tren & streamer baru', ruang: 'bizdev', warna: '#8e6bd8', x: -3.2, z: 1.0 },
   { key: 'klip', nama: 'Klara', tugas: 'Potong & render (Klipku)', ruang: 'keuangan', warna: '#f2b134', x: 0.1, z: -0.2 },
   { key: 'subindo', nama: 'Sinta', tugas: 'Sub Indo & judul', ruang: 'studio', warna: '#3a86ff', x: 4.5, z: -0.2 },
 ];
@@ -55,6 +56,7 @@ export const JADWAL: { agen: string[] | '*'; mulai: string; menit: number; hari:
   { agen: ['pantau'], mulai: '06:32', menit: 30, hari: [1, 2, 3, 4, 5, 6, 7], aktivitas: 'kerja', label: 'cek VOD live semalam…' },
   { agen: ['klip'], mulai: '07:10', menit: 60, hari: [1, 2, 3, 4, 5, 6, 7], aktivitas: 'kerja', label: 'memotong momen terbaik…' },
   { agen: ['subindo'], mulai: '07:55', menit: 45, hari: [1, 2, 3, 4, 5, 6, 7], aktivitas: 'kerja', label: 'menerjemahkan sub Indo…' },
+  { agen: ['tren'], mulai: '05:23', menit: 30, hari: [1, 2, 3, 4, 5, 6, 7], aktivitas: 'kerja', label: 'scan trending YouTube…' },
   { agen: ['pantau'], mulai: '19:30', menit: 20, hari: [1, 2, 3, 4, 5, 6, 7], aktivitas: 'kerja', label: 'cek live Windah malam ini…' },
   { agen: '*', mulai: '11:30', menit: 25, hari: [1, 2, 3, 4, 5, 6, 7], aktivitas: 'laporan', label: 'menyusun laporan klip…' },
   { agen: '*', mulai: '20:00', menit: 120, hari: [1, 2, 3, 4, 5, 6, 7], aktivitas: 'belajar', label: 'belajar tren Shorts…' },

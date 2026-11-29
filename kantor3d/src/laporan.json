@@ -34,5 +34,11 @@
         "nilai": "5 klip"
       }
     ]
+  },
+  "tren": {
+    "ringkasan": "Contoh: GTA VI dan Roblox horor sedang trending.",
+    "menunggu": [
+      "Tambahkan streamer X? (3x trending)"
+    ]
   }
 }

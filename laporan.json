@@ -46,5 +46,8 @@
     "menunggu": [
       "Cek judul sebelum upload"
     ]
+  },
+  "tren": {
+    "ringkasan": "Menunggu scan trending pertama. Pasang secret YT_API_KEY."
   }
 }

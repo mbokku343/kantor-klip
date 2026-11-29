@@ -36,7 +36,7 @@ t('agen santai pergi dan kembali', () => {
 });
 t('meja dan Mission Board', () => {
   const desks = O.officeDesks(1, '10:00');
-  assert.equal(desks.length, 3);
+  assert.equal(desks.length, 4);
   assert.ok(desks.every((d) => d.bubble));
   assert.ok(O.missionBoard(desks).items.length >= 3);
 });

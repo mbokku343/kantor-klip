@@ -1,0 +1,121 @@
+"""Agen Pencari Tren (Rani): radar harian video Trending YouTube Indonesia.
+
+Jalan di GitHub Actions tiap hari. Pakai YouTube Data API (videos.list chart=mostPopular,
+1 unit kuota per panggilan) dengan API key biasa di secret YT_API_KEY.
+Menulis tren.json (detail) dan laporan Rani di laporan.json.
+"""
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+from collections import Counter
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+STREAMER = ROOT / "streamer.json"
+LAPORAN = ROOT / "laporan.json"
+TREN = ROOT / "tren.json"
+KEY = os.environ.get("YT_API_KEY", "").strip()
+KATEGORI = {"20": "Gaming", "24": "Hiburan", "23": "Komedi", "22": "Vlog"}
+STOP = set("""yang dan di ke dari ini itu aku kamu kita ini ada untuk dengan the a of to in is on
+for my me i you we it this that at be vs ft feat part episode eps live full official video
+gameplay indonesia indo new baru jadi sama lagi gak ga bisa apa kok sih nih dong udah sudah""".split())
+
+
+def load(p, d):
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return d
+
+
+def save(p, d):
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def api(path, **q):
+    q["key"] = KEY
+    url = f"https://www.googleapis.com/youtube/v3/{path}?{urllib.parse.urlencode(q)}"
+    with urllib.request.urlopen(url, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def iso(d):
+    return d.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def main():
+    now = datetime.now(timezone.utc)
+    lap = load(LAPORAN, {})
+    if not KEY:
+        lap["tren"] = {"ringkasan": "Belum bisa kerja: API key YouTube belum dipasang.",
+                       "mendesak": ["Pasang secret YT_API_KEY di GitHub (lihat README)"], "diperbarui": iso(now)}
+        save(LAPORAN, lap)
+        print("YT_API_KEY kosong", file=sys.stderr)
+        return
+
+    dipantau = {s.get("channel_id") for s in load(STREAMER, []) if s.get("channel_id")}
+    videos = []
+    for cat, nama in KATEGORI.items():
+        try:
+            d = api("videos", part="snippet,statistics", chart="mostPopular", regionCode="ID",
+                    videoCategoryId=cat, maxResults=50)
+        except Exception as e:  # noqa: BLE001  kategori tertentu bisa tidak tersedia
+            print(f"kategori {nama}: {e}", file=sys.stderr)
+            continue
+        for v in d.get("items", []):
+            sn = v["snippet"]
+            videos.append({"id": v["id"], "judul": sn.get("title", ""), "channel": sn.get("channelTitle", ""),
+                           "channel_id": sn.get("channelId"), "kategori": nama,
+                           "live": sn.get("liveBroadcastContent") != "none" or "live" in sn.get("title", "").lower(),
+                           "views": int(v.get("statistics", {}).get("viewCount", 0))})
+
+    # channel yang sering trending tapi belum dipantau
+    per_ch = {}
+    for v in videos:
+        c = per_ch.setdefault(v["channel_id"], {"nama": v["channel"], "channel_id": v["channel_id"],
+                                                "jumlah": 0, "views": 0, "kategori": Counter(), "contoh": v["judul"]})
+        c["jumlah"] += 1
+        c["views"] += v["views"]
+        c["kategori"][v["kategori"]] += 1
+    calon = sorted((c for cid, c in per_ch.items() if cid not in dipantau),
+                   key=lambda c: (c["jumlah"], c["views"]), reverse=True)[:8]
+    for c in calon:
+        c["kategori"] = c["kategori"].most_common(1)[0][0]
+
+    # kata/topik yang sering muncul di judul gaming
+    kata = Counter()
+    for v in videos:
+        if v["kategori"] != "Gaming":
+            continue
+        for w in set(re.findall(r"[a-z0-9]+(?:\s?[ivx0-9]+)?", v["judul"].lower())):
+            w = w.strip()
+            if len(w) > 2 and w not in STOP:
+                kata[w] += 1
+    topik = [w for w, n in kata.most_common(12) if n >= 2][:6]
+
+    tren = {"diperbarui": iso(now), "calon_streamer": calon, "topik_gaming": topik,
+            "jumlah_video": len(videos),
+            "teratas": sorted(videos, key=lambda v: v["views"], reverse=True)[:10]}
+    save(TREN, tren)
+
+    p = {
+        "status": {"aktivitas": "kerja", "label": "scan trending YouTube…", "sampai": iso(now + timedelta(minutes=12))},
+        "ringkasan": (f"Topik gaming trending: {', '.join(topik[:4])}." if topik else f"Scan {len(videos)} video trending."),
+        "diperbarui": iso(now),
+        "angka": [{"label": "Calon streamer", "nilai": f"{len(calon)} channel"}],
+    }
+    if calon:
+        p["menunggu"] = [f"Tambahkan {c['nama']}? ({c['jumlah']}x trending, {c['kategori']})" for c in calon[:3]]
+    lap["tren"] = p
+    save(LAPORAN, lap)
+    print(p["ringkasan"])
+    for c in calon:
+        print(f"  calon: {c['nama']} ({c['jumlah']}x, {c['kategori']})  https://www.youtube.com/channel/{c['channel_id']}")
+
+
+if __name__ == "__main__":
+    main()

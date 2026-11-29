@@ -5,6 +5,7 @@ Kantor AI untuk channel **Momen Streamer Sub Indo**. Tiga agen bekerja, dan kerj
 | Agen | Tugas | Jalan di |
 |---|---|---|
 | **Bayu** (Radar) | Cek VOD baru dari `streamer.json` tiap jam, masukkan ke `antrean.json` | GitHub Actions (otomatis) |
+| **Rani** (Radar) | Scan video Trending YouTube Indonesia tiap pagi: calon streamer baru & topik gaming yang naik → `tren.json` | GitHub Actions (otomatis) |
 | **Klara** (Ruang Klip) | Pilih momen, potong, caption 9:16 pakai mesin [Klipku](https://github.com/creative273/klipku) | Google Colab (tekan ▶️) |
 | **Sinta** (Sub Indo) | Terjemahkan caption & judul ke bahasa Indonesia | Google Colab |
 | **Uploader** | Upload klip dari Drive ke YouTube sebagai **privat** (judul, caption, hashtag, sumber) | Google Colab (Langkah 4) |
@@ -25,6 +26,10 @@ Jalankan tugas terjadwal **Buka Kantor Klip** di Claude (atau bilang "buka kanto
 
 Lalu buka Colab → **Langkah 2** untuk memotong. Klipku otomatis memakai "fokus momen" dari paket.
 
+## Buka Kantor Lembur (riset tren, pakai kuota Claude)
+
+Bilang **"Buka Kantor Lembur"** ke Claude (atau jalankan tugas terjadwal *Buka Kantor Lembur*). Rani riset web lebih dalam: streamer & momen viral, event/rilis game yang akan datang, niche yang belum banyak clipper-nya → `TREN.md` dan Mission Board.
+
 ## Pengaturan sekali saja
 
 1. **Nyalakan GitHub Pages:** Settings → Pages → *Source: Deploy from a branch* → Branch `main`, folder `/ (root)` → Save.
@@ -33,7 +38,8 @@ Lalu buka Colab → **Langkah 2** untuk memotong. Klipku otomatis memakai "fokus
    - Permissions → Repository → **Contents: Read and write**
    - Salin token, simpan di Colab Secrets sebagai `GITHUB_TOKEN`.
 3. **Colab Secrets:** `GROQ_API_KEY` dan `GITHUB_TOKEN`, nyalakan *Notebook access*.
-4. **Cek Bayu:** tab Actions → *Pemantau (Bayu)* → *Run workflow*. Setelah itu ia jalan sendiri tiap jam.
+4. **API key YouTube untuk Rani:** Google Cloud (proyek yang sama) → APIs & Services → Credentials → Create credentials → API key (batasi ke YouTube Data API v3). Simpan di repo GitHub: Settings → Secrets and variables → Actions → New repository secret, nama `YT_API_KEY`.
+5. **Cek Bayu:** tab Actions → *Pemantau (Bayu)* → *Run workflow*. Setelah itu ia jalan sendiri tiap jam.
 
 ## Upload YouTube (Langkah 4)
 
