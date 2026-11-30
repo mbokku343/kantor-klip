@@ -18,23 +18,25 @@
     ]
   },
   "klip": {
-    "ringkasan": "Pemotongan gagal, cek pesan error di Colab.",
-    "diperbarui": "2026-11-30T23:41:13Z",
+    "ringkasan": "6 klip terupload ke YouTube (privat).",
+    "diperbarui": "2026-11-30T23:41:31Z",
     "angka": [
       {
-        "label": "Klip jadi",
-        "nilai": "0 klip"
+        "label": "Terupload",
+        "nilai": "6 klip"
+      },
+      {
+        "label": "Belum upload",
+        "nilai": "11 klip"
       }
     ],
     "mendesak": [
       "Nastasia Deline: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/comple",
       "FEBY KURNIAWAN: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/comple"
     ],
-    "status": {
-      "aktivitas": "kerja",
-      "label": "upload ke YouTube…",
-      "sampai": "2026-12-01T00:41:13Z"
-    }
+    "menunggu": [
+      "Buka YouTube Studio: ubah 6 klip privat jadi Publik/Terjadwal"
+    ]
   },
   "subindo": {
     "ringkasan": "Klip terakhir sudah berbahasa Indonesia, tidak perlu diterjemahkan.",
