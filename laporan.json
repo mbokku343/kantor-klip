@@ -39,23 +39,18 @@
     "diperbarui": "2026-11-30T01:55:46Z"
   },
   "tren": {
-    "ringkasan": "GTA VI masih raja (Speed 162 juta views di YouTube, sering ngomong bahasa Indo); MiawAug masuk pantauan, siap-siap The Game Awards 11 Des & WEC26 di Indonesia 15–20 Des.",
-    "diperbarui": "2026-11-30T23:17:16Z",
+    "ringkasan": "Tidak ada streamer baru yang lolos syarat; momen besar berikutnya Ludwig Fast53 (5–7 Des WIB, ada speedrun GTA VI), The Game Awards 11 Des, dan WEC26 di Indonesia 15–20 Des.",
+    "diperbarui": "2026-11-30T23:18:28Z",
     "angka": [
       {
         "label": "Streamer baru",
-        "nilai": "1 channel"
+        "nilai": "0 channel"
       }
     ],
     "menunggu": [
-      "Ditambahkan ke Bayu: MiawAug (cek klipnya di YouTube Studio)",
-      "Siapkan klip cepat The Game Awards (11 Des WIB)",
-      "Cek manual handle channel gaming baru Kai Cenat & tanggal Ludwig Fast53"
-    ],
-    "status": {
-      "aktivitas": "kerja",
-      "label": "lembur riset tren…",
-      "sampai": "2026-11-30T23:47:16Z"
-    }
+      "Cek manual handle channel gaming baru Kai Cenat (rilis 26 Nov, ~100 ribu subs)",
+      "Cek klip pertama MiawAug di YouTube Studio",
+      "Siapkan template klip The Game Awards (11 Des WIB)"
+    ]
   }
 }
