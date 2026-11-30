@@ -19,7 +19,7 @@
   },
   "klip": {
     "ringkasan": "3 klip terupload ke YouTube (privat). 17 gagal.",
-    "diperbarui": "2026-11-30T01:55:59Z",
+    "diperbarui": "2026-11-30T23:23:22Z",
     "angka": [
       {
         "label": "Terupload",
@@ -32,7 +32,12 @@
     ],
     "menunggu": [
       "Buka YouTube Studio: ubah 3 klip privat jadi Publik/Terjadwal"
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "memotong Nastasia Deline: TAMATKEUNNNN - DAY 8 #GTAVI…",
+      "sampai": "2026-12-01T02:23:22Z"
+    }
   },
   "subindo": {
     "ringkasan": "Klip terakhir sudah berbahasa Indonesia, tidak perlu diterjemahkan.",
