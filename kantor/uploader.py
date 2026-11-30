@@ -209,12 +209,12 @@ def main():
         except Exception as e:  # noqa: BLE001
             gagal += 1
             print(f"X   {judul}: {e}")
-            if "quota" in str(e).lower():
-                print("Jatah upload harian habis, lanjut besok.")
+            if "uploadlimitexceeded" in str(e).lower() or "quota" in str(e).lower():
+                print("⏸️ Batas upload harian YouTube tercapai. Klip sisanya aman di Drive, coba lagi besok.")
                 break
     sisa = len(belum) - ok
     gh_lapor("klip", status=None,
-             ringkasan=f"{ok} klip terupload ke YouTube (privat)." + (f" {gagal} gagal." if gagal else ""),
+             ringkasan=f"{ok} klip terupload ke YouTube (privat)." + (" Batas upload harian tercapai, sisanya besok." if gagal else ""),
              menunggu=[f"Buka YouTube Studio: ubah {ok} klip privat jadi Publik/Terjadwal"] if ok else None,
              angka=[{"label": "Terupload", "nilai": f"{ok} klip"}, {"label": "Belum upload", "nilai": f"{sisa} klip"}])
     print(f"\nSelesai: {ok} terupload, {gagal} gagal, {sisa} belum. Cek YouTube Studio → Konten.")

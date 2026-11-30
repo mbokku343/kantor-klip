@@ -134,7 +134,8 @@ def translate_session(sid: str):
     s = db.one("SELECT * FROM sessions WHERE id=?", (sid,))
     lang = (s.get("language") or "").lower()
     if lang in INDO_LANGS:
-        print("Video sudah berbahasa Indonesia, tidak perlu diterjemahkan.")
+        print("Video sudah berbahasa Indonesia; caption tidak diterjemahkan, judul hook dirapikan.")
+        rapikan_judul(sid)
         return
     tr = db.one("SELECT words, segments FROM transcripts WHERE session_id=?", (sid,))
     words = json.loads(tr["words"])
@@ -175,12 +176,29 @@ def translate_session(sid: str):
              (json.dumps(merged, ensure_ascii=False), sid))
 
     DITERJEMAHKAN["klip"] += len(clips)
+    rapikan_judul(sid)
+
+
+SYSTEM_JUDUL = (
+    "Kamu editor judul YouTube Shorts berbahasa Indonesia untuk channel klip streamer. Untuk setiap judul: "
+    "tulis ulang dalam bahasa Indonesia santai yang bikin penasaran tapi jujur (maks 70 karakter); "
+    "kalau judul berisi dialog bahasa Inggris, terjemahkan; ganti kata kasar/umpatan (fuck, shit, damn, anjing, dll.) "
+    "dengan kata yang sopan atau sensor (mis. 'astaga', 'gila'); jangan pakai emoji; pertahankan nama orang dan nama game. "
+    "Jawab HANYA JSON dengan kunci yang sama persis seperti input."
+)
+
+
+def rapikan_judul(sid: str):
+    clips = db.all_("SELECT id, hook_title FROM clips WHERE session_id=? ORDER BY rank", (sid,))
     titles = [c["hook_title"] or "" for c in clips]
-    if any(titles):
-        print("Menerjemahkan judul hook...")
-        indo_titles = translate_lines(titles)
-        for c, t in zip(clips, indo_titles):
-            db.update("clips", c["id"], {"hook_title": t[:80]})
+    if not any(titles):
+        return
+    print("Merapikan judul hook (bahasa Indonesia, tanpa kata kasar)...")
+    hasil = groq_json({str(i + 1): t for i, t in enumerate(titles)}, SYSTEM_JUDUL)
+    for i, c in enumerate(clips):
+        t = hasil.get(str(i + 1))
+        if isinstance(t, str) and t.strip():
+            db.update("clips", c["id"], {"hook_title": t.strip()[:80]})
 
 
 _orig_render = pipeline._run_render
