@@ -18,22 +18,21 @@
     ]
   },
   "klip": {
-    "ringkasan": "20 klip jadi dari Tara Arts Game Indonesia.",
-    "diperbarui": "2026-11-30T01:55:50Z",
+    "ringkasan": "3 klip terupload ke YouTube (privat). 17 gagal.",
+    "diperbarui": "2026-11-30T01:55:59Z",
     "angka": [
       {
-        "label": "Klip jadi",
-        "nilai": "20 klip"
+        "label": "Terupload",
+        "nilai": "3 klip"
+      },
+      {
+        "label": "Belum upload",
+        "nilai": "17 klip"
       }
     ],
     "menunggu": [
-      "Cek & upload 20 klip di Google Drive"
-    ],
-    "status": {
-      "aktivitas": "kerja",
-      "label": "upload ke YouTube…",
-      "sampai": "2026-11-30T02:55:50Z"
-    }
+      "Buka YouTube Studio: ubah 3 klip privat jadi Publik/Terjadwal"
+    ]
   },
   "subindo": {
     "ringkasan": "Klip terakhir sudah berbahasa Indonesia, tidak perlu diterjemahkan.",
