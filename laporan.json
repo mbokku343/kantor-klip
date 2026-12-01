@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-01T04:23:05Z"
+      "sampai": "2026-12-01T06:42:32Z"
     },
-    "ringkasan": "Cek 21 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-01T04:11:05Z",
+    "ringkasan": "2 VOD baru dari Nastasia Deline, Rakai.",
+    "diperbarui": "2026-12-01T06:30:32Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "35 VOD"
+        "nilai": "37 VOD"
       }
     ],
     "menunggu": [
-      "35 VOD menunggu: buka Colab → Kerjakan antrean"
+      "37 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
