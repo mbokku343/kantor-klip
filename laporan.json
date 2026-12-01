@@ -14,7 +14,7 @@
   },
   "klip": {
     "ringkasan": "4 klip terupload ke YouTube (privat). Batas upload harian tercapai, sisanya besok.",
-    "diperbarui": "2026-12-01T03:57:01Z",
+    "diperbarui": "2026-12-01T04:00:38Z",
     "angka": [
       {
         "label": "Terupload",
@@ -32,7 +32,12 @@
     ],
     "menunggu": [
       "Buka YouTube Studio: ubah 4 klip privat jadi Publik/Terjadwal"
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "memotong Windah Basudara: AKU NYURI PESAWAT JET DI MARKAS MI",
+      "sampai": "2026-12-01T07:00:38Z"
+    }
   },
   "subindo": {
     "ringkasan": "Hari ini tuntaskan 4 VOD prioritas GTA 6 Windah yang tersisa (episode #6-#8 + curi jet), lalu tambah 4 klip variasi dari Ghifamus, Slebew, TheBurntPeanut, dan Feby.",
