@@ -84,7 +84,18 @@ def cocok(judul, s):
     return not kata or any(k in judul.lower() for k in kata)
 
 
+def cocok_kata(judul, kata):
+    """'gta' juga cocok dengan 'GTA VI' / 'GTA 6'; beberapa kata dipisah koma = salah satu."""
+    j = judul.lower()
+    return any(k.strip().lower() in j for k in kata.split(",") if k.strip())
+
+
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--prioritas", default="", help="nama streamer yang diprioritaskan (sebagian nama juga boleh)")
+    ap.add_argument("--kata", default="", help="kata kunci judul, mis. 'gta 6,gta vi'")
+    opt = ap.parse_args()
     streamers = load(STREAMER, [])
     data = load(ANTREAN, {"antrean": [], "terlihat": {}})
     data.setdefault("antrean", [])
@@ -104,7 +115,23 @@ def main():
             if s.get("channel_id") != cid:
                 s["channel_id"] = cid
                 berubah = True
+            prio = bool(opt.prioritas) and opt.prioritas.lower() in nama.lower()
             for v in feed(cid):
+                if prio and v["id"] and "/shorts/" not in v["url"] and cocok_kata(v["judul"], opt.kata or v["judul"]):
+                    lama = next((x for x in data["antrean"] if x.get("id") == v["id"]), None)
+                    if lama is None or lama.get("status") in ("gagal",):
+                        if lama is not None:
+                            data["antrean"].remove(lama)
+                        item = {"id": v["id"], "streamer": nama, "judul": v["judul"], "url": v["url"],
+                                "format": s.get("format", "face916"), "bahasa": s.get("bahasa"), "terbit": v["terbit"],
+                                "ditemukan": iso(now()), "status": "baru", "prioritas": True}
+                        data["antrean"].append(item)
+                        baru.append(item)
+                    elif lama.get("status") == "baru":
+                        lama["prioritas"] = True
+                        baru.append(lama)
+                    data["terlihat"][v["id"]] = v["terbit"] or iso(now())
+                    continue
                 if not v["id"] or v["id"] in data["terlihat"]:
                     continue
                 data["terlihat"][v["id"]] = v["terbit"] or iso(now())
@@ -125,8 +152,11 @@ def main():
             gagal.append(f"{nama}: {str(e)[:120]}")
 
     # rapikan: yang selesai/gagal disimpan 20 terakhir, antrean baru maksimal MAKS_ANTREAN
-    tunggu = sorted([x for x in data["antrean"] if x.get("status") == "baru"],
-                    key=lambda x: x.get("terbit") or "")[-MAKS_ANTREAN:]  # simpan yang paling baru terbit
+    semua_baru = [x for x in data["antrean"] if x.get("status") == "baru"]
+    prio = sorted([x for x in semua_baru if x.get("prioritas")], key=lambda x: x.get("terbit") or "")
+    biasa = sorted([x for x in semua_baru if not x.get("prioritas")],
+                   key=lambda x: x.get("terbit") or "")[-max(0, MAKS_ANTREAN - len(prio)):]  # yang paling baru terbit
+    tunggu = biasa + prio  # urutan file; Klara memilih prioritas lebih dulu
     lain = [x for x in data["antrean"] if x.get("status") != "baru"][-20:]
     data["antrean"] = lain + tunggu
     if len(data["terlihat"]) > MAKS_TERLIHAT:
@@ -139,7 +169,10 @@ def main():
     # laporan Bayu
     lap = load(LAPORAN, {})
     t = now()
-    if baru:
+    n_prio = sum(1 for x in tunggu if x.get("prioritas"))
+    if opt.prioritas:
+        ringkas = f"Prioritas {opt.prioritas} ({opt.kata or 'semua'}): {n_prio} video siap dipotong duluan."
+    elif baru:
         nama_baru = ", ".join(sorted({b["streamer"] for b in baru}))
         ringkas = f"{len(baru)} VOD baru dari {nama_baru}."
     else:

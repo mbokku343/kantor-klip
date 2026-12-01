@@ -380,8 +380,10 @@ if args.antrean:
         except (ValueError, OverflowError):
             return True
         return time.time() - t > 3 * 3600
-    tugas = [x for x in data.get("antrean", [])
-             if x.get("status") == "baru" or (x.get("status") == "proses" and macet(x))][: args.maks]
+    calon = [x for x in data.get("antrean", [])
+             if x.get("status") == "baru" or (x.get("status") == "proses" and macet(x))]
+    calon.sort(key=lambda x: not x.get("prioritas"))  # stabil: prioritas dulu, sisanya urutan asli
+    tugas = calon[: args.maks]
     try:
         bahasa_streamer = {s.get("nama"): s.get("bahasa") for s in (gh_baca("streamer.json") or [])}
     except Exception:  # noqa: BLE001

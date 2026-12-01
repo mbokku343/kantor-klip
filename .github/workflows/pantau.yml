@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: "17 * * * *"   # tiap jam, menit ke-17
   workflow_dispatch:         # bisa dijalankan manual dari tab Actions
+    inputs:
+      prioritas:
+        description: "Nama streamer yang diprioritaskan (kosongkan untuk pantau biasa)"
+        required: false
+        default: ""
+      kata:
+        description: "Kata kunci judul, pisahkan koma (mis. gta 6,gta vi)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -22,7 +31,10 @@ jobs:
         with:
           python-version: "3.12"
       - name: Cek VOD baru
-        run: python pantau/pantau.py
+        env:
+          PRIORITAS: ${{ inputs.prioritas }}
+          KATA: ${{ inputs.kata }}
+        run: python pantau/pantau.py --prioritas "$PRIORITAS" --kata "$KATA"
       - name: Simpan antrean & laporan
         run: |
           git config user.name "Bayu (Pemantau)"

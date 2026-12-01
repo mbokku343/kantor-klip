@@ -61,8 +61,10 @@ def mulai():
     set_lap("pantau", status={"aktivitas": "kerja", "label": "membuka kantor, cek antrean…", "sampai": sampai})
     set_lap("subindo", status={"aktivitas": "kerja", "label": "menyiapkan judul & hashtag…", "sampai": sampai})
     data = load(ANTREAN, {"antrean": []})
-    perlu = [{"id": x["id"], "streamer": x.get("streamer"), "judul_asli": x.get("judul"), "url": x.get("url")}
+    perlu = [{"id": x["id"], "streamer": x.get("streamer"), "judul_asli": x.get("judul"), "url": x.get("url"),
+              "prioritas": bool(x.get("prioritas"))}
              for x in data.get("antrean", []) if x.get("status") == "baru" and not x.get("paket")]
+    perlu.sort(key=lambda x: not x["prioritas"])  # VOD prioritas dikerjakan duluan
     print(json.dumps({"perlu_paket": perlu, "total_antrean_baru":
                       sum(1 for x in data.get("antrean", []) if x.get("status") == "baru")}, ensure_ascii=False, indent=2))
 

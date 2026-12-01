@@ -187,6 +187,7 @@ def main():
         return
 
     antrean = (gh_baca("antrean.json") or {}).get("antrean", [])
+    belum.sort(key=lambda p: not (cari_vod(p.parent.name, antrean) or {}).get("prioritas"))
     gh_lapor("klip", status={"aktivitas": "kerja", "label": "upload ke YouTube…",
                              "sampai": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() + 3600))})
     ok, gagal = 0, 0
