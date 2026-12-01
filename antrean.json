@@ -564,7 +564,7 @@
       "bahasa": "id",
       "terbit": "2026-11-23T17:01:03+00:00",
       "ditemukan": "2026-12-01T03:50:03Z",
-      "status": "proses",
+      "status": "gagal",
       "prioritas": true,
       "paket": {
         "rasa": "wholesome",
@@ -585,7 +585,7 @@
           "#momenstreamer"
         ]
       },
-      "diproses": "2026-12-01T03:56:31Z"
+      "diproses": "2026-12-01T03:56:35Z"
     },
     {
       "id": "UtxufCJJJX4",
