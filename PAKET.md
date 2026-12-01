@@ -53,7 +53,7 @@ Fokus momen: momen Peanut kesal saat rob run gagal
 Caption:
 ```
 Wipe baru, semangat baru... terus langsung kena apes 😤
-#shorts #theburntpeanut #peanut #arcraiders #rage #subindo #momenstreamer
+#shorts #theburntpeanut #peanut #gaming #rage #subindo #momenstreamer
 ```
 
 ## 😱 FEBY KURNIAWAN: jalan - jalan di jalur extreme
