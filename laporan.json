@@ -58,15 +58,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "scan trending YouTube…",
-      "sampai": "2026-11-30T23:38:18Z"
+      "sampai": "2026-12-02T00:10:20Z"
     },
-    "ringkasan": "Topik gaming trending: roblox, yuta, mio, sakura.",
-    "diperbarui": "2026-11-30T23:26:18Z",
+    "ringkasan": "Topik gaming trending: roblox, mio, minecraft, yuta. 1 streamer baru masuk pantauan.",
+    "diperbarui": "2026-12-01T23:58:20Z",
     "angka": [
       {
         "label": "Calon streamer",
         "nilai": "8 channel"
       }
+    ],
+    "menunggu": [
+      "Ditambahkan ke Bayu: Andra ST (cek klipnya di YouTube Studio)"
     ]
   }
 }
