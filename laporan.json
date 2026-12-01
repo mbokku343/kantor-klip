@@ -1,7 +1,12 @@
 {
   "pantau": {
+    "status": {
+      "aktivitas": "kerja",
+      "label": "cek VOD streamer…",
+      "sampai": "2026-12-01T04:07:32Z"
+    },
     "ringkasan": "Cek 21 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-01T03:54:56Z",
+    "diperbarui": "2026-12-01T03:55:32Z",
     "angka": [
       {
         "label": "Di antrean",
