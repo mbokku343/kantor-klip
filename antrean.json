@@ -269,66 +269,6 @@
       "diproses": "2026-12-01T04:00:43Z"
     },
     {
-      "id": "3wGdgzabq0g",
-      "streamer": "Ghifamus NFX",
-      "judul": "🔴 LIVE | PALING SEREM DI ROBLOX KATANYA?!!😭 #robloxindonesia #ghifamusnfx #shorts",
-      "url": "https://www.youtube.com/watch?v=3wGdgzabq0g",
-      "format": "blurbg916",
-      "bahasa": "id",
-      "terbit": "2026-11-29T14:43:03+00:00",
-      "ditemukan": "2026-11-29T23:49:40Z",
-      "status": "baru",
-      "paket": {
-        "rasa": "kaget",
-        "fokus": "momen jumpscare dan teriak ketakutan",
-        "judul": [
-          "Game Roblox Paling Serem? Ghifamus Teriak 😱",
-          "Jumpscare Roblox Bikin Ghifamus Panik",
-          "Katanya Roblox Paling Serem, Beneran?"
-        ],
-        "caption": "Katanya paling serem di Roblox... reaksinya sih jujur banget 😱",
-        "hashtag": [
-          "#shorts",
-          "#ghifamusnfx",
-          "#roblox",
-          "#robloxindonesia",
-          "#horor",
-          "#jumpscare",
-          "#momenstreamer"
-        ]
-      }
-    },
-    {
-      "id": "d5hPWZGjYLs",
-      "streamer": "Slebew Gaming",
-      "judul": "LIVE KOTABARU ROLEPLAY",
-      "url": "https://www.youtube.com/watch?v=d5hPWZGjYLs",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-11-29T15:04:48+00:00",
-      "ditemukan": "2026-11-29T17:52:05Z",
-      "status": "baru",
-      "paket": {
-        "rasa": "lucu",
-        "fokus": "momen roleplay paling kocak dan absurd",
-        "judul": [
-          "Roleplay Kotabaru Paling Kacau 😂",
-          "Slebew Gaming Bikin Satu Kota Ribut",
-          "Momen Absurd di Kotabaru Roleplay"
-        ],
-        "caption": "Roleplay-nya serius, kelakuannya enggak 😂",
-        "hashtag": [
-          "#shorts",
-          "#slebewgaming",
-          "#roleplay",
-          "#kotabaruroleplay",
-          "#gtarp",
-          "#lucu",
-          "#momenstreamer"
-        ]
-      }
-    },
-    {
       "id": "d40KZtuxkis",
       "streamer": "TheBurntPeanut",
       "judul": "New Wipe New Peanut | ROB RUN",
@@ -693,6 +633,39 @@
       "bahasa": "en",
       "terbit": "2026-12-01T08:17:41+00:00",
       "ditemukan": "2026-12-01T09:51:27Z",
+      "status": "baru"
+    },
+    {
+      "id": "4mPS-SuUmJk",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=4mPS-SuUmJk",
+      "format": "blurbg916",
+      "bahasa": "id",
+      "terbit": "2026-12-01T11:30:39+00:00",
+      "ditemukan": "2026-12-01T12:23:32Z",
+      "status": "baru"
+    },
+    {
+      "id": "nVXhnEfoq4k",
+      "streamer": "Nastasia Deline",
+      "judul": "WATCH PARTY VALORANT \"Party Rumble\" - FNATIC × Special Guests × VSPO!",
+      "url": "https://www.youtube.com/watch?v=nVXhnEfoq4k",
+      "format": "face916",
+      "bahasa": null,
+      "terbit": "2026-12-01T11:53:28+00:00",
+      "ditemukan": "2026-12-01T12:23:30Z",
+      "status": "baru"
+    },
+    {
+      "id": "XC0hZI1LUVQ",
+      "streamer": "MiawAug",
+      "judul": "Misteri Red Hulk Dan Alien Berlanjut Di Game Grand Theft Auto VI #GTAVI",
+      "url": "https://www.youtube.com/watch?v=XC0hZI1LUVQ",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-01T12:15:55+00:00",
+      "ditemukan": "2026-12-01T12:23:33Z",
       "status": "baru"
     },
     {
@@ -1299,6 +1272,9 @@
     "s-tNDcSDxQM": "2026-12-01T07:16:12+00:00",
     "gS-ptNxyoe8": "2026-12-01T07:15:46+00:00",
     "ZPofeNu3FXw": "2026-12-01T07:15:36+00:00",
-    "Ig3yzn4o4eA": "2026-11-30T16:47:17+00:00"
+    "Ig3yzn4o4eA": "2026-11-30T16:47:17+00:00",
+    "nVXhnEfoq4k": "2026-12-01T11:53:28+00:00",
+    "4mPS-SuUmJk": "2026-12-01T11:30:39+00:00",
+    "XC0hZI1LUVQ": "2026-12-01T12:15:55+00:00"
   }
 }
