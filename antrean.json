@@ -532,7 +532,7 @@
       "bahasa": "id",
       "terbit": "2026-11-22T17:09:41+00:00",
       "ditemukan": "2026-12-01T03:50:03Z",
-      "status": "baru",
+      "status": "proses",
       "prioritas": true,
       "paket": {
         "rasa": "kaget",
@@ -552,7 +552,8 @@
           "#gtavi",
           "#momenstreamer"
         ]
-      }
+      },
+      "diproses": "2026-12-01T03:56:23Z"
     },
     {
       "id": "z6sBvvg_004",
