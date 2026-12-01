@@ -19,7 +19,7 @@
   },
   "klip": {
     "ringkasan": "0 klip terupload ke YouTube (privat). Batas upload harian tercapai, sisanya besok.",
-    "diperbarui": "2026-12-01T04:00:47Z",
+    "diperbarui": "2026-12-01T23:57:04Z",
     "angka": [
       {
         "label": "Terupload",
@@ -34,7 +34,12 @@
       "Windah Basudara: Download gagal: e] u_Lb6sh9N0M: Sign in to confirm you’re not a bot. This helps ",
       "Windah Basudara: Download gagal: e] MWQtXTTAgeM: Sign in to confirm you’re not a bot. This helps ",
       "Windah Basudara: Download gagal: e] z6sBvvg_004: Sign in to confirm you’re not a bot. This helps "
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "memotong Windah Basudara: AKU KETEMU MISTERI RITUAL SATANIS ",
+      "sampai": "2026-12-02T02:57:04Z"
+    }
   },
   "subindo": {
     "ringkasan": "Hari ini tuntaskan 4 VOD prioritas GTA 6 Windah yang tersisa (episode #6-#8 + curi jet), lalu tambah 4 klip variasi dari Ghifamus, Slebew, TheBurntPeanut, dan Feby.",
