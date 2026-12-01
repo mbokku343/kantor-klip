@@ -1,12 +1,7 @@
 {
   "pantau": {
-    "status": {
-      "aktivitas": "kerja",
-      "label": "membuka kantor, cek antrean…",
-      "sampai": "2026-12-01T04:19:27Z"
-    },
     "ringkasan": "Cek 21 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-01T03:54:27Z",
+    "diperbarui": "2026-12-01T03:54:56Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -39,13 +34,17 @@
     ]
   },
   "subindo": {
-    "ringkasan": "Klip terakhir sudah berbahasa Indonesia, tidak perlu diterjemahkan.",
-    "diperbarui": "2026-12-01T03:54:27Z",
-    "status": {
-      "aktivitas": "kerja",
-      "label": "menyiapkan judul & hashtag…",
-      "sampai": "2026-12-01T04:19:27Z"
-    }
+    "ringkasan": "Hari ini fokus maraton GTA 6 Windah: 8 Shorts dari episode #9 sampai #15, dibuka dari momen bad ending Jason & Lucia dan perampokan bank terbesar.",
+    "diperbarui": "2026-12-01T03:54:56Z",
+    "angka": [
+      {
+        "label": "Paket siap",
+        "nilai": "8 VOD"
+      }
+    ],
+    "menunggu": [
+      "40 VOD siap dipotong: buka Colab → Kerjakan antrean"
+    ]
   },
   "tren": {
     "status": {
