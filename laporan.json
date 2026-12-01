@@ -13,30 +13,19 @@
     ]
   },
   "klip": {
-    "ringkasan": "6 klip terupload ke YouTube (privat).",
-    "diperbarui": "2026-12-01T03:56:32Z",
+    "ringkasan": "Pemotongan gagal, cek pesan error di Colab.",
+    "diperbarui": "2026-12-01T03:56:37Z",
     "angka": [
       {
-        "label": "Terupload",
-        "nilai": "6 klip"
-      },
-      {
-        "label": "Belum upload",
-        "nilai": "11 klip"
+        "label": "Klip jadi",
+        "nilai": "0 klip"
       }
     ],
     "mendesak": [
-      "Nastasia Deline: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/comple",
-      "FEBY KURNIAWAN: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/comple"
-    ],
-    "menunggu": [
-      "Buka YouTube Studio: ubah 6 klip privat jadi Publik/Terjadwal"
-    ],
-    "status": {
-      "aktivitas": "kerja",
-      "label": "memotong Windah Basudara: AKHIRNYA KITA PERGI KE VICE CITY..",
-      "sampai": "2026-12-01T06:56:32Z"
-    }
+      "Windah Basudara: Download gagal: e] u_Lb6sh9N0M: Sign in to confirm you’re not a bot. This helps ",
+      "Windah Basudara: Download gagal: e] MWQtXTTAgeM: Sign in to confirm you’re not a bot. This helps ",
+      "Windah Basudara: Download gagal: e] z6sBvvg_004: Sign in to confirm you’re not a bot. This helps "
+    ]
   },
   "subindo": {
     "ringkasan": "Hari ini tuntaskan 4 VOD prioritas GTA 6 Windah yang tersisa (episode #6-#8 + curi jet), lalu tambah 4 klip variasi dari Ghifamus, Slebew, TheBurntPeanut, dan Feby.",
