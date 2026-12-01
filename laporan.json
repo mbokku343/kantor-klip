@@ -13,12 +13,16 @@
     ]
   },
   "klip": {
-    "ringkasan": "Pemotongan gagal, cek pesan error di Colab.",
-    "diperbarui": "2026-12-01T03:56:43Z",
+    "ringkasan": "4 klip terupload ke YouTube (privat). Batas upload harian tercapai, sisanya besok.",
+    "diperbarui": "2026-12-01T03:57:01Z",
     "angka": [
       {
-        "label": "Klip jadi",
-        "nilai": "0 klip"
+        "label": "Terupload",
+        "nilai": "4 klip"
+      },
+      {
+        "label": "Belum upload",
+        "nilai": "7 klip"
       }
     ],
     "mendesak": [
@@ -26,11 +30,9 @@
       "Windah Basudara: Download gagal: e] MWQtXTTAgeM: Sign in to confirm you’re not a bot. This helps ",
       "Windah Basudara: Download gagal: e] z6sBvvg_004: Sign in to confirm you’re not a bot. This helps "
     ],
-    "status": {
-      "aktivitas": "kerja",
-      "label": "upload ke YouTube…",
-      "sampai": "2026-12-01T04:56:42Z"
-    }
+    "menunggu": [
+      "Buka YouTube Studio: ubah 4 klip privat jadi Publik/Terjadwal"
+    ]
   },
   "subindo": {
     "ringkasan": "Hari ini tuntaskan 4 VOD prioritas GTA 6 Windah yang tersisa (episode #6-#8 + curi jet), lalu tambah 4 klip variasi dari Ghifamus, Slebew, TheBurntPeanut, dan Feby.",
