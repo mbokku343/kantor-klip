@@ -14,7 +14,7 @@
   },
   "klip": {
     "ringkasan": "6 klip terupload ke YouTube (privat).",
-    "diperbarui": "2026-11-30T23:41:31Z",
+    "diperbarui": "2026-12-01T03:56:17Z",
     "angka": [
       {
         "label": "Terupload",
@@ -31,7 +31,12 @@
     ],
     "menunggu": [
       "Buka YouTube Studio: ubah 6 klip privat jadi Publik/Terjadwal"
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "memotong Windah Basudara: AKU GANTI MOBIL DAN MENEMUKAN TOPI",
+      "sampai": "2026-12-01T06:56:17Z"
+    }
   },
   "subindo": {
     "ringkasan": "Hari ini tuntaskan 4 VOD prioritas GTA 6 Windah yang tersisa (episode #6-#8 + curi jet), lalu tambah 4 klip variasi dari Ghifamus, Slebew, TheBurntPeanut, dan Feby.",
