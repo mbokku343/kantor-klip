@@ -1,9 +1,145 @@
 # Paket upload
 
-_Diperbarui 01-12-2026 10:54 WIB_
+_Diperbarui 01-12-2026 10:56 WIB_
 
-**Rencana:** Hari ini fokus maraton GTA 6 Windah: 8 Shorts dari episode #9 sampai #15, dibuka dari momen bad ending Jason & Lucia dan perampokan bank terbesar.
+**Rencana:** Hari ini tuntaskan 4 VOD prioritas GTA 6 Windah yang tersisa (episode #6-#8 + curi jet), lalu tambah 4 klip variasi dari Ghifamus, Slebew, TheBurntPeanut, dan Feby.
 
+
+## 😱 Ghifamus NFX: 🔴 LIVE | PALING SEREM DI ROBLOX KATANYA?!!😭 #robloxindonesia #ghifamusnfx #shorts
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=3wGdgzabq0g)
+
+
+Fokus momen: momen jumpscare dan teriak ketakutan
+
+- Game Roblox Paling Serem? Ghifamus Teriak 😱
+- Jumpscare Roblox Bikin Ghifamus Panik
+- Katanya Roblox Paling Serem, Beneran?
+
+Caption:
+```
+Katanya paling serem di Roblox... reaksinya sih jujur banget 😱
+#shorts #ghifamusnfx #roblox #robloxindonesia #horor #jumpscare #momenstreamer
+```
+
+## 😂 Slebew Gaming: LIVE KOTABARU ROLEPLAY
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=d5hPWZGjYLs)
+
+
+Fokus momen: momen roleplay paling kocak dan absurd
+
+- Roleplay Kotabaru Paling Kacau 😂
+- Slebew Gaming Bikin Satu Kota Ribut
+- Momen Absurd di Kotabaru Roleplay
+
+Caption:
+```
+Roleplay-nya serius, kelakuannya enggak 😂
+#shorts #slebewgaming #roleplay #kotabaruroleplay #gtarp #lucu #momenstreamer
+```
+
+## 🔥 TheBurntPeanut: New Wipe New Peanut | ROB RUN
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=d40KZtuxkis)
+
+
+Fokus momen: momen Peanut kesal saat rob run gagal
+
+- Peanut Ngamuk Pas Rob Run Gagal 😤
+- Wipe Baru, Langsung Apes
+- TheBurntPeanut Gak Terima Kalah Begini
+
+Caption:
+```
+Wipe baru, semangat baru... terus langsung kena apes 😤
+#shorts #theburntpeanut #peanut #arcraiders #rage #subindo #momenstreamer
+```
+
+## 😱 FEBY KURNIAWAN: jalan - jalan di jalur extreme
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=CoBE7hn-R8Q)
+
+
+Fokus momen: momen paling nyaris celaka di jalur ekstrem
+
+- Jalur Ekstrem Ini Bikin Deg-degan 😬
+- Feby Hampir Celaka di Jalur Ekstrem
+- Jalan-Jalan Tapi Jalurnya Ngeri
+
+Caption:
+```
+Namanya jalan-jalan, tapi jalurnya bikin tahan napas 😬
+#shorts #febykurniawan #jalurekstrem #offroad #ngeri #momenstreamer
+```
+
+## 😂 Windah Basudara: AKU GANTI MOBIL DAN MENEMUKAN TOPI ARTHUR.... GTA 6 GAMEPLAY #6
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=u_Lb6sh9N0M)
+
+
+Fokus momen: momen Windah nemu topi Arthur Morgan
+
+- Windah Nemu Topi Arthur Morgan di GTA 6 🤠
+- Easter Egg Red Dead di GTA 6?!
+- Topi Arthur Muncul di GTA 6, Windah Heboh
+
+Caption:
+```
+Ganti mobil malah nemu harta karun buat fans Red Dead 🤠
+#shorts #windahbasudara #windah #gta6 #arthurmorgan #easteregg #momenstreamer
+```
+
+## 😱 Windah Basudara: AKU BERTEMU DENGAN RED HULK.... GTA 6 GAMEPLAY #7
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=MWQtXTTAgeM)
+
+
+Fokus momen: momen Windah kaget ketemu Red Hulk
+
+- Windah Ketemu 'Red Hulk' di GTA 6 😳
+- Ada Raksasa Merah di GTA 6?!
+- Windah Syok Lihat Red Hulk di Jalanan
+
+Caption:
+```
+Lagi santai keliling kota, tiba-tiba ketemu yang beginian 😳
+#shorts #windahbasudara #windah #gta6 #redhulk #gtavi #momenstreamer
+```
+
+## 🥹 Windah Basudara: AKHIRNYA KITA PERGI KE VICE CITY.... GTA 6 GAMEPLAY #8
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=z6sBvvg_004)
+
+
+Fokus momen: momen pertama kali sampai di Vice City
+
+- Akhirnya Windah Sampai di Vice City 🌴
+- Momen Pertama Windah Lihat Vice City
+- Vice City di GTA 6 Seindah Ini
+
+Caption:
+```
+Ditunggu dari lama, akhirnya nyampe juga di Vice City 🌴
+#shorts #windahbasudara #windah #gta6 #vicecity #gtavi #momenstreamer
+```
+
+## 😱 Windah Basudara: AKU NYURI PESAWAT JET DI MARKAS MILITER.... GTA 6
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=UtxufCJJJX4)
+
+
+Fokus momen: momen Windah kabur bawa jet militer
+
+- Windah Nekat Curi Jet dari Markas Militer ✈️
+- Kabur Pakai Jet Tempur di GTA 6
+- Bintang 5 Gara-Gara Nyuri Pesawat Jet
+
+Caption:
+```
+Masuk markas militer, keluar bawa jet. Polisi langsung ngamuk ✈️
+#shorts #windahbasudara #windah #gta6 #jettempur #gtavi #momenstreamer
+```
 
 ## 😱 Windah Basudara: AKU KETEMU MISTERI RITUAL SATANIS MENGERIKAN.... GTA 6 GAMEPLAY #9
 
