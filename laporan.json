@@ -2,11 +2,11 @@
   "pantau": {
     "status": {
       "aktivitas": "kerja",
-      "label": "cek VOD streamer…",
-      "sampai": "2026-12-01T04:05:34Z"
+      "label": "membuka kantor, cek antrean…",
+      "sampai": "2026-12-01T04:19:27Z"
     },
     "ringkasan": "Cek 21 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-01T03:53:34Z",
+    "diperbarui": "2026-12-01T03:54:27Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -40,7 +40,12 @@
   },
   "subindo": {
     "ringkasan": "Klip terakhir sudah berbahasa Indonesia, tidak perlu diterjemahkan.",
-    "diperbarui": "2026-11-30T23:41:05Z"
+    "diperbarui": "2026-12-01T03:54:27Z",
+    "status": {
+      "aktivitas": "kerja",
+      "label": "menyiapkan judul & hashtag…",
+      "sampai": "2026-12-01T04:19:27Z"
+    }
   },
   "tren": {
     "status": {
