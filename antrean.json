@@ -301,39 +301,6 @@
       "diproses": "2026-12-02T00:39:38Z"
     },
     {
-      "id": "Ch72AZFqZQc",
-      "streamer": "Fanum",
-      "judul": "🌴 CHAPTER 4 🌴 77% 🌴 OMG",
-      "url": "https://www.youtube.com/watch?v=Ch72AZFqZQc",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-01T04:03:51+00:00",
-      "ditemukan": "2026-12-02T05:14:34Z",
-      "status": "baru"
-    },
-    {
-      "id": "-UWtl_yaYhE",
-      "streamer": "Nastasia Deline",
-      "judul": "EXPLORE CHIQIKOU ANCIENT TOWN & MENJADI DOUYIN SEHARIAN | CHINA VLOG #2",
-      "url": "https://www.youtube.com/watch?v=-UWtl_yaYhE",
-      "format": "face916",
-      "bahasa": null,
-      "terbit": "2026-12-01T04:30:29+00:00",
-      "ditemukan": "2026-12-01T06:30:30Z",
-      "status": "baru"
-    },
-    {
-      "id": "T9-Wve0N0cQ",
-      "streamer": "Rakai",
-      "judul": "I BOUGHT A NEW PUPPY 🐶!",
-      "url": "https://www.youtube.com/watch?v=T9-Wve0N0cQ",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-01T04:34:23+00:00",
-      "ditemukan": "2026-12-01T06:30:31Z",
-      "status": "baru"
-    },
-    {
       "id": "nOi0TmZw6uM",
       "streamer": "IShowSpeed",
       "judul": "HUGE ANNOUNCEMENT.",
@@ -675,6 +642,39 @@
       "status": "baru"
     },
     {
+      "id": "Q_TwDPtH9aM",
+      "streamer": "DeanKT",
+      "judul": "GTA VI EASTER EGG HUNTER - GW MENGIKUTI KALIAN MAU EASTER EGG APA",
+      "url": "https://www.youtube.com/watch?v=Q_TwDPtH9aM",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-02T13:29:36+00:00",
+      "ditemukan": "2026-12-02T16:27:39Z",
+      "status": "baru"
+    },
+    {
+      "id": "UG_2HXtVDzw",
+      "streamer": "Slebew Gaming",
+      "judul": "IDP PENGEN GODAIN BUNDA SURI BIAR BANG SATRIO NGAMUK",
+      "url": "https://www.youtube.com/watch?v=UG_2HXtVDzw",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-02T14:10:26+00:00",
+      "ditemukan": "2026-12-02T16:27:39Z",
+      "status": "baru"
+    },
+    {
+      "id": "uZuYond5xq8",
+      "streamer": "Luthfi Halimawan",
+      "judul": "GOODBYE VICE CITY! - GTA VI #FINAL",
+      "url": "https://www.youtube.com/watch?v=uZuYond5xq8",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-02T15:30:37+00:00",
+      "ditemukan": "2026-12-02T16:27:40Z",
+      "status": "baru"
+    },
+    {
       "id": "oFVX_CNqaEc",
       "streamer": "Windah Basudara",
       "judul": "AKU RAMPOK TOKO PERHIASAN PAKE BOTOL BIR.... GTA 6",
@@ -862,12 +862,6 @@
     }
   ],
   "terlihat": {
-    "uqC2WA8Q0RE": "2026-11-16T00:53:15+00:00",
-    "XHRtCiesZbM": "2026-11-16T11:04:33+00:00",
-    "YxG7I2JYwtQ": "2026-11-16T14:22:50+00:00",
-    "ioxcaw7e_Y4": "2026-11-16T16:00:20+00:00",
-    "xjKwKDAvz7Q": "2026-11-16T19:40:26+00:00",
-    "o0UeucVxYCA": "2026-11-16T20:12:55+00:00",
     "2BRL4ALMCyA": "2026-11-16T22:44:43+00:00",
     "5MVKzG417DM": "2026-11-17T00:33:03+00:00",
     "igWV-FcL1eI": "2026-11-17T07:42:45+00:00",
@@ -1261,6 +1255,12 @@
     "E75X5f6Hwho": "2026-12-02T12:15:22+00:00",
     "WxGUzi-4QcQ": "2026-12-02T12:40:24+00:00",
     "mQ7Hd8780zU": "2026-12-02T12:51:54+00:00",
-    "PVmxM4tvJ10": "2026-12-02T12:58:50+00:00"
+    "PVmxM4tvJ10": "2026-12-02T12:58:50+00:00",
+    "Q_TwDPtH9aM": "2026-12-02T13:29:36+00:00",
+    "UG_2HXtVDzw": "2026-12-02T14:10:26+00:00",
+    "9MkfxPLRs1w": "2026-12-02T15:00:20+00:00",
+    "XxoF0t3Q4JQ": "2026-12-02T15:00:23+00:00",
+    "uZuYond5xq8": "2026-12-02T15:30:37+00:00",
+    "54taxSOlLe0": "2026-12-02T16:07:26+00:00"
   }
 }
