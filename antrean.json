@@ -301,39 +301,6 @@
       "diproses": "2026-12-02T00:39:38Z"
     },
     {
-      "id": "yIt-G2gHmwI",
-      "streamer": "DeanKT",
-      "judul": "GTA VI 60 FPS | 93% | EPISODE TERAKHIR JASON & LUCIA - EP. 15",
-      "url": "https://www.youtube.com/watch?v=yIt-G2gHmwI",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-11-30T11:21:11+00:00",
-      "ditemukan": "2026-11-30T12:13:58Z",
-      "status": "baru"
-    },
-    {
-      "id": "kgBSbpib43s",
-      "streamer": "Ghifamus NFX",
-      "judul": "🔴 LIVE | JANGAN PERNAH MAIN GAME INI SENDIRIAN...😱 #robloxindonesia #ghifamusnfx #shorts",
-      "url": "https://www.youtube.com/watch?v=kgBSbpib43s",
-      "format": "blurbg916",
-      "bahasa": "id",
-      "terbit": "2026-11-30T12:17:42+00:00",
-      "ditemukan": "2026-11-30T13:34:40Z",
-      "status": "baru"
-    },
-    {
-      "id": "_UTf7D2aiJQ",
-      "streamer": "Tara Arts Game Indonesia",
-      "judul": "GTA 6 (Part 15) - MAU TAMAT NICH‼️",
-      "url": "https://www.youtube.com/watch?v=_UTf7D2aiJQ",
-      "format": "blurbg916",
-      "bahasa": "id",
-      "terbit": "2026-11-30T14:31:38+00:00",
-      "ditemukan": "2026-11-30T15:18:17Z",
-      "status": "baru"
-    },
-    {
       "id": "2DXazne_lqM",
       "streamer": "Luthfi Halimawan",
       "judul": "MISTERI 3 SNIPER LEGENDARIS! - GTA VI #13",
@@ -430,6 +397,17 @@
       "bahasa": "en",
       "terbit": "2026-12-01T00:16:37+00:00",
       "ditemukan": "2026-12-01T01:54:58Z",
+      "status": "baru"
+    },
+    {
+      "id": "Ch72AZFqZQc",
+      "streamer": "Fanum",
+      "judul": "🌴 CHAPTER 4 🌴 77% 🌴 OMG",
+      "url": "https://www.youtube.com/watch?v=Ch72AZFqZQc",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-01T04:03:51+00:00",
+      "ditemukan": "2026-12-02T05:14:34Z",
       "status": "baru"
     },
     {
@@ -675,6 +653,28 @@
       "status": "baru"
     },
     {
+      "id": "UPujHLbY1Nk",
+      "streamer": "Rakai",
+      "judul": "I Hired A Trainer For My New Puppy..",
+      "url": "https://www.youtube.com/watch?v=UPujHLbY1Nk",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-02T03:01:04+00:00",
+      "ditemukan": "2026-12-02T05:14:34Z",
+      "status": "baru"
+    },
+    {
+      "id": "L2cF4wuu7W4",
+      "streamer": "Rakai",
+      "judul": "We Hosted Our FIRST Taco Tuesday 😂🌮!",
+      "url": "https://www.youtube.com/watch?v=L2cF4wuu7W4",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-02T04:23:12+00:00",
+      "ditemukan": "2026-12-02T05:14:34Z",
+      "status": "baru"
+    },
+    {
       "id": "oFVX_CNqaEc",
       "streamer": "Windah Basudara",
       "judul": "AKU RAMPOK TOKO PERHIASAN PAKE BOTOL BIR.... GTA 6",
@@ -862,10 +862,6 @@
     }
   ],
   "terlihat": {
-    "x2cS00dnpYc": "2026-11-11T16:35:04+00:00",
-    "PGGwHj0O9E0": "2026-11-11T17:55:57+00:00",
-    "gNyOsIURDMc": "2026-11-12T20:50:35+00:00",
-    "2OD1_jZ4Tyk": "2026-11-13T07:50:40+00:00",
     "m0RdLpI2Jic": "2026-11-13T16:23:41+00:00",
     "oZOfndt8zqA": "2026-11-13T16:23:43+00:00",
     "Kush1FqnhbU": "2026-11-14T01:59:41+00:00",
@@ -1219,6 +1215,7 @@
     "NvavDMG-JSw": "2026-12-01T00:16:37+00:00",
     "xworQwMJMWs": "2026-12-01T03:51:20+00:00",
     "5grIsQD-5mM": "2026-12-01T03:56:03+00:00",
+    "Ch72AZFqZQc": "2026-12-01T04:03:51+00:00",
     "-UWtl_yaYhE": "2026-12-01T04:30:29+00:00",
     "T9-Wve0N0cQ": "2026-12-01T04:34:23+00:00",
     "Guc_toIsSxk": "2026-12-01T05:42:30+00:00",
@@ -1261,6 +1258,9 @@
     "IoRT0AYD_4w": "2026-12-01T21:00:27+00:00",
     "GzLkROs-vVg": "2026-12-01T22:29:10+00:00",
     "1MrHsrJxJDY": "2026-12-02T00:07:15+00:00",
-    "SdGTCBOz_IA": "2026-12-02T00:10:23+00:00"
+    "SdGTCBOz_IA": "2026-12-02T00:10:23+00:00",
+    "UPujHLbY1Nk": "2026-12-02T03:01:04+00:00",
+    "L2cF4wuu7W4": "2026-12-02T04:23:12+00:00",
+    "x9Akw89EOlM": "2026-12-02T05:00:05+00:00"
   }
 }
