@@ -87,6 +87,7 @@ def main():
         return
 
     dipantau = {s.get("channel_id") for s in load(STREAMER, []) if s.get("channel_id")}
+    dipantau |= {c.get("channel_id") for c in load(ROOT / "abaikan.json", {}).get("channel", []) if c.get("channel_id")}
     videos = []
     for cat, nama in KATEGORI.items():
         try:
