@@ -19,7 +19,7 @@
   },
   "klip": {
     "ringkasan": "Pemotongan gagal, cek pesan error di Colab.",
-    "diperbarui": "2026-12-02T00:39:40Z",
+    "diperbarui": "2026-12-02T00:39:52Z",
     "angka": [
       {
         "label": "Klip jadi",
@@ -29,7 +29,12 @@
     "mendesak": [
       "Windah Basudara: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/comple",
       "Windah Basudara: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/comple"
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "upload ke YouTube…",
+      "sampai": "2026-12-02T01:39:52Z"
+    }
   },
   "subindo": {
     "ringkasan": "Hari ini tuntaskan 4 VOD prioritas GTA 6 Windah yang tersisa (episode #6-#8 + curi jet), lalu tambah 4 klip variasi dari Ghifamus, Slebew, TheBurntPeanut, dan Feby.",
