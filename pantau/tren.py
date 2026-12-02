@@ -67,7 +67,8 @@ def tambah_otomatis(calon, now):
         bahasa = c.get("bahasa")
         if bahasa not in ("id", "en", ""):
             continue  # selain Indonesia/Inggris tidak cocok untuk channel sub Indo
-        daftar.append({"nama": c["nama"], "channel_id": c["channel_id"], "format": "blurbg916",
+        fmt = "gaming916" if c.get("kategori") == "Gaming" else "face916"  # layar penuh, bukan latar blur
+        daftar.append({"nama": c["nama"], "channel_id": c["channel_id"], "format": fmt,
                        **({"bahasa": bahasa} if bahasa else {}), "sumber": "rani",
                        "ditambahkan": now.strftime("%Y-%m-%d")})
         ditambah.append(c["nama"])
