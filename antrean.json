@@ -640,7 +640,7 @@
       "bahasa": "id",
       "terbit": "2026-11-24T18:31:41+00:00",
       "ditemukan": "2026-12-01T03:50:03Z",
-      "status": "proses",
+      "status": "gagal",
       "prioritas": true,
       "paket": {
         "rasa": "kaget",
@@ -661,7 +661,7 @@
           "#vicecity"
         ]
       },
-      "diproses": "2026-12-02T00:02:09Z"
+      "diproses": "2026-12-02T00:39:38Z"
     },
     {
       "id": "oFVX_CNqaEc",
