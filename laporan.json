@@ -43,7 +43,7 @@
   },
   "subindo": {
     "ringkasan": "Hari ini tuntaskan 4 VOD prioritas GTA 6 Windah yang tersisa (episode #6-#8 + curi jet), lalu tambah 4 klip variasi dari Ghifamus, Slebew, TheBurntPeanut, dan Feby.",
-    "diperbarui": "2026-12-01T03:56:11Z",
+    "diperbarui": "2026-12-02T00:02:04Z",
     "angka": [
       {
         "label": "Paket siap",
@@ -52,7 +52,12 @@
     ],
     "menunggu": [
       "40 VOD siap dipotong: buka Colab → Kerjakan antrean"
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "menerjemahkan sub Indo…",
+      "sampai": "2026-12-02T00:42:03Z"
+    }
   },
   "tren": {
     "status": {
