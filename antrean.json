@@ -301,17 +301,6 @@
       "diproses": "2026-12-02T00:39:38Z"
     },
     {
-      "id": "Ig3yzn4o4eA",
-      "streamer": "Nastasia Deline",
-      "judul": "WATCH PARTY VALORANT \"Party Rumble\" - FNATIC × Special Guests × VSPO!",
-      "url": "https://www.youtube.com/watch?v=Ig3yzn4o4eA",
-      "format": "face916",
-      "bahasa": null,
-      "terbit": "2026-11-30T16:47:17+00:00",
-      "ditemukan": "2026-12-01T09:51:27Z",
-      "status": "baru"
-    },
-    {
       "id": "qg4CaXQpXB4",
       "streamer": "Tara Arts Game Indonesia",
       "judul": "GTA 6 (Part 15) - MAU TAMAT NICH‼️",
@@ -675,6 +664,17 @@
       "status": "baru"
     },
     {
+      "id": "i3bC4aNz7TI",
+      "streamer": "Nastasia Deline",
+      "judul": "BANTUIN AKU DRAFT PLEASE - FLASH CREATOR RUMBLE #FLASHCREATORRUMBLE #OURASTORE",
+      "url": "https://www.youtube.com/watch?v=i3bC4aNz7TI",
+      "format": "face916",
+      "bahasa": null,
+      "terbit": "2026-12-02T10:09:31+00:00",
+      "ditemukan": "2026-12-02T10:42:03Z",
+      "status": "baru"
+    },
+    {
       "id": "oFVX_CNqaEc",
       "streamer": "Windah Basudara",
       "judul": "AKU RAMPOK TOKO PERHIASAN PAKE BOTOL BIR.... GTA 6",
@@ -862,7 +862,6 @@
     }
   ],
   "terlihat": {
-    "4fSuD31aSjM": "2026-11-14T15:53:01+00:00",
     "sSKl6wf8AgY": "2026-11-14T20:43:38+00:00",
     "LVq7bkNHxS8": "2026-11-14T21:25:58+00:00",
     "X7lxUww6RZ4": "2026-11-15T02:35:31+00:00",
@@ -1261,6 +1260,7 @@
     "pnju4Yhff0M": "2026-12-02T06:22:56+00:00",
     "4on-V3AabFc": "2026-12-02T06:59:31+00:00",
     "wUefvOiHOio": "2026-12-02T07:14:13+00:00",
-    "xUnuy-Un0RU": "2026-12-02T07:17:11+00:00"
+    "xUnuy-Un0RU": "2026-12-02T07:17:11+00:00",
+    "i3bC4aNz7TI": "2026-12-02T10:09:31+00:00"
   }
 }
