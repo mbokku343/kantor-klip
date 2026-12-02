@@ -56,6 +56,7 @@ Edit `streamer.json` langsung di GitHub (ikon pensil):
 
 - `handle` = nama setelah `@` di link channel YouTube.
 - `format`: `face916` (IRL/ngobrol) atau `gaming916` (main game).
+- `prioritas`: `true` supaya VOD streamer ini selalu dipotong & diupload duluan (saat ini: Windah Basudara).
 - `bahasa`: `id` kalau streamer-nya ngomong bahasa Indonesia (tidak diterjemahkan), `en` kalau bahasa Inggris (diterjemahkan ke sub Indo).
 - Opsional: `"kata_kunci": ["live", "stream"]` supaya hanya video berjudul itu yang diambil; `"aktif": false` untuk menonaktifkan.
 

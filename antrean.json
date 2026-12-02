@@ -117,7 +117,7 @@
       "bahasa": "id",
       "terbit": "2026-11-22T09:33:44+00:00",
       "ditemukan": "2026-12-01T03:50:03Z",
-      "status": "gagal",
+      "status": "baru",
       "prioritas": true,
       "paket": {
         "rasa": "lucu",
@@ -137,8 +137,7 @@
           "#easteregg",
           "#momenstreamer"
         ]
-      },
-      "diproses": "2026-12-01T03:56:21Z"
+      }
     },
     {
       "id": "MWQtXTTAgeM",
@@ -149,7 +148,7 @@
       "bahasa": "id",
       "terbit": "2026-11-22T17:09:41+00:00",
       "ditemukan": "2026-12-01T03:50:03Z",
-      "status": "gagal",
+      "status": "baru",
       "prioritas": true,
       "paket": {
         "rasa": "kaget",
@@ -169,8 +168,7 @@
           "#gtavi",
           "#momenstreamer"
         ]
-      },
-      "diproses": "2026-12-01T03:56:28Z"
+      }
     },
     {
       "id": "z6sBvvg_004",
@@ -181,7 +179,7 @@
       "bahasa": "id",
       "terbit": "2026-11-23T17:01:03+00:00",
       "ditemukan": "2026-12-01T03:50:03Z",
-      "status": "gagal",
+      "status": "baru",
       "prioritas": true,
       "paket": {
         "rasa": "wholesome",
@@ -201,8 +199,7 @@
           "#gtavi",
           "#momenstreamer"
         ]
-      },
-      "diproses": "2026-12-01T03:56:35Z"
+      }
     },
     {
       "id": "UtxufCJJJX4",
@@ -213,7 +210,7 @@
       "bahasa": "id",
       "terbit": "2026-11-24T04:15:11+00:00",
       "ditemukan": "2026-12-01T03:50:03Z",
-      "status": "gagal",
+      "status": "baru",
       "prioritas": true,
       "paket": {
         "rasa": "kaget",
@@ -233,8 +230,7 @@
           "#gtavi",
           "#momenstreamer"
         ]
-      },
-      "diproses": "2026-12-01T04:00:41Z"
+      }
     },
     {
       "id": "zYTPbx83wCQ",
@@ -245,7 +241,7 @@
       "bahasa": "id",
       "terbit": "2026-11-24T14:31:28+00:00",
       "ditemukan": "2026-12-01T03:50:03Z",
-      "status": "gagal",
+      "status": "baru",
       "prioritas": true,
       "paket": {
         "rasa": "kaget",
@@ -265,8 +261,7 @@
           "#easteregg",
           "#momenstreamer"
         ]
-      },
-      "diproses": "2026-12-02T00:02:07Z"
+      }
     },
     {
       "id": "wJVeWiqMJ-M",
@@ -277,7 +272,7 @@
       "bahasa": "id",
       "terbit": "2026-11-24T18:31:41+00:00",
       "ditemukan": "2026-12-01T03:50:03Z",
-      "status": "gagal",
+      "status": "baru",
       "prioritas": true,
       "paket": {
         "rasa": "kaget",
@@ -297,8 +292,7 @@
           "#easteregg",
           "#vicecity"
         ]
-      },
-      "diproses": "2026-12-02T00:39:38Z"
+      }
     },
     {
       "id": "XC0hZI1LUVQ",
@@ -331,7 +325,8 @@
       "bahasa": "id",
       "terbit": "2026-12-01T12:31:45+00:00",
       "ditemukan": "2026-12-01T15:23:23Z",
-      "status": "baru"
+      "status": "baru",
+      "prioritas": true
     },
     {
       "id": "gNDd1X9qXKk",
@@ -562,7 +557,8 @@
       "bahasa": "id",
       "terbit": "2026-12-02T12:51:54+00:00",
       "ditemukan": "2026-12-02T13:18:07Z",
-      "status": "baru"
+      "status": "baru",
+      "prioritas": true
     },
     {
       "id": "PVmxM4tvJ10",
@@ -650,7 +646,8 @@
       "bahasa": "id",
       "terbit": "2026-12-02T19:56:51+00:00",
       "ditemukan": "2026-12-02T21:14:15Z",
-      "status": "baru"
+      "status": "baru",
+      "prioritas": true
     },
     {
       "id": "oFVX_CNqaEc",

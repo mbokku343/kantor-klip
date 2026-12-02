@@ -146,6 +146,8 @@ def main():
                 item = {"id": v["id"], "streamer": nama, "judul": v["judul"], "url": v["url"],
                         "format": s.get("format", "face916"), "bahasa": s.get("bahasa"), "terbit": v["terbit"],
                         "ditemukan": iso(now()), "status": "baru"}
+                if s.get("prioritas"):
+                    item["prioritas"] = True  # streamer utama: selalu dikerjakan duluan
                 data["antrean"].append(item)
                 baru.append(item)
         except Exception as e:  # noqa: BLE001  satu channel gagal tidak menghentikan yang lain
