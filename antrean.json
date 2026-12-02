@@ -301,39 +301,6 @@
       "diproses": "2026-12-02T00:39:38Z"
     },
     {
-      "id": "nOi0TmZw6uM",
-      "streamer": "IShowSpeed",
-      "judul": "HUGE ANNOUNCEMENT.",
-      "url": "https://www.youtube.com/watch?v=nOi0TmZw6uM",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-01T08:17:41+00:00",
-      "ditemukan": "2026-12-01T09:51:27Z",
-      "status": "baru"
-    },
-    {
-      "id": "4mPS-SuUmJk",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=4mPS-SuUmJk",
-      "format": "blurbg916",
-      "bahasa": "id",
-      "terbit": "2026-12-01T11:30:39+00:00",
-      "ditemukan": "2026-12-01T12:23:32Z",
-      "status": "baru"
-    },
-    {
-      "id": "T1wV6Y_qlc0",
-      "streamer": "Andra ST",
-      "judul": "BORONG BOOYAH PASS S48 BUAT JADI TOP GLOBAL BADGE! REVIEW EMOTE NAIK DINO + RECOIL SKIN COLLECTION😱",
-      "url": "https://www.youtube.com/watch?v=T1wV6Y_qlc0",
-      "format": "blurbg916",
-      "bahasa": "id",
-      "terbit": "2026-12-01T11:38:43+00:00",
-      "ditemukan": "2026-12-02T02:19:30Z",
-      "status": "baru"
-    },
-    {
       "id": "nVXhnEfoq4k",
       "streamer": "Nastasia Deline",
       "judul": "WATCH PARTY VALORANT \"Party Rumble\" - FNATIC × Special Guests × VSPO!",
@@ -675,6 +642,39 @@
       "status": "baru"
     },
     {
+      "id": "IAoIu9vW1ZY",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=IAoIu9vW1ZY",
+      "format": "blurbg916",
+      "bahasa": "id",
+      "terbit": "2026-12-02T16:27:35+00:00",
+      "ditemukan": "2026-12-02T19:09:38Z",
+      "status": "baru"
+    },
+    {
+      "id": "8JDIUicNOtc",
+      "streamer": "TheBurntPeanut",
+      "judul": "Peanut Goes On A SIX STAR RAMPAGE | GTA6",
+      "url": "https://www.youtube.com/watch?v=8JDIUicNOtc",
+      "format": "blurbg916",
+      "bahasa": "en",
+      "terbit": "2026-12-02T17:01:05+00:00",
+      "ditemukan": "2026-12-02T19:09:38Z",
+      "status": "baru"
+    },
+    {
+      "id": "ZLp0oUbcgcY",
+      "streamer": "Ade Setiawan",
+      "judul": "LANGSUNG SAJA KITA MABAR AMA BANG BAWANG FREKETEK - Mobile Legends",
+      "url": "https://www.youtube.com/watch?v=ZLp0oUbcgcY",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-02T19:03:57+00:00",
+      "ditemukan": "2026-12-02T19:09:37Z",
+      "status": "baru"
+    },
+    {
       "id": "oFVX_CNqaEc",
       "streamer": "Windah Basudara",
       "judul": "AKU RAMPOK TOKO PERHIASAN PAKE BOTOL BIR.... GTA 6",
@@ -862,10 +862,6 @@
     }
   ],
   "terlihat": {
-    "2BRL4ALMCyA": "2026-11-16T22:44:43+00:00",
-    "5MVKzG417DM": "2026-11-17T00:33:03+00:00",
-    "igWV-FcL1eI": "2026-11-17T07:42:45+00:00",
-    "-fcMjtbtA4I": "2026-11-17T09:45:00+00:00",
     "GKbUAJVMMGw": "2026-11-17T11:10:48+00:00",
     "ui35kuswhz8": "2026-11-17T17:25:53+00:00",
     "o3xA1J8BoHs": "2026-11-17T18:00:11+00:00",
@@ -1261,6 +1257,10 @@
     "9MkfxPLRs1w": "2026-12-02T15:00:20+00:00",
     "XxoF0t3Q4JQ": "2026-12-02T15:00:23+00:00",
     "uZuYond5xq8": "2026-12-02T15:30:37+00:00",
-    "54taxSOlLe0": "2026-12-02T16:07:26+00:00"
+    "54taxSOlLe0": "2026-12-02T16:07:26+00:00",
+    "IAoIu9vW1ZY": "2026-12-02T16:27:35+00:00",
+    "8JDIUicNOtc": "2026-12-02T17:01:05+00:00",
+    "tUkaLTzJj1o": "2026-12-02T19:00:09+00:00",
+    "ZLp0oUbcgcY": "2026-12-02T19:03:57+00:00"
   }
 }
