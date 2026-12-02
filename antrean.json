@@ -301,17 +301,6 @@
       "diproses": "2026-12-02T00:39:38Z"
     },
     {
-      "id": "nVXhnEfoq4k",
-      "streamer": "Nastasia Deline",
-      "judul": "WATCH PARTY VALORANT \"Party Rumble\" - FNATIC × Special Guests × VSPO!",
-      "url": "https://www.youtube.com/watch?v=nVXhnEfoq4k",
-      "format": "face916",
-      "bahasa": null,
-      "terbit": "2026-12-01T11:53:28+00:00",
-      "ditemukan": "2026-12-01T12:23:30Z",
-      "status": "baru"
-    },
-    {
       "id": "XC0hZI1LUVQ",
       "streamer": "MiawAug",
       "judul": "Misteri Red Hulk Dan Alien Berlanjut Di Game Grand Theft Auto VI #GTAVI",
@@ -675,6 +664,17 @@
       "status": "baru"
     },
     {
+      "id": "qE2hvqUhBkM",
+      "streamer": "Windah Basudara",
+      "judul": "EPISODE TERAKHIR PLEASE DOAKAN GOOD ENDING.... GTA 6 GAMEPLAY #18",
+      "url": "https://www.youtube.com/watch?v=qE2hvqUhBkM",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-02T19:56:51+00:00",
+      "ditemukan": "2026-12-02T21:14:15Z",
+      "status": "baru"
+    },
+    {
       "id": "oFVX_CNqaEc",
       "streamer": "Windah Basudara",
       "judul": "AKU RAMPOK TOKO PERHIASAN PAKE BOTOL BIR.... GTA 6",
@@ -862,8 +862,6 @@
     }
   ],
   "terlihat": {
-    "GKbUAJVMMGw": "2026-11-17T11:10:48+00:00",
-    "ui35kuswhz8": "2026-11-17T17:25:53+00:00",
     "o3xA1J8BoHs": "2026-11-17T18:00:11+00:00",
     "DpPKSc002GA": "2026-11-17T19:42:21+00:00",
     "YymJs4kr2aI": "2026-11-18T04:12:08+00:00",
@@ -1261,6 +1259,8 @@
     "IAoIu9vW1ZY": "2026-12-02T16:27:35+00:00",
     "8JDIUicNOtc": "2026-12-02T17:01:05+00:00",
     "tUkaLTzJj1o": "2026-12-02T19:00:09+00:00",
-    "ZLp0oUbcgcY": "2026-12-02T19:03:57+00:00"
+    "ZLp0oUbcgcY": "2026-12-02T19:03:57+00:00",
+    "qE2hvqUhBkM": "2026-12-02T19:56:51+00:00",
+    "nsH9rL717sE": "2026-12-02T21:00:07+00:00"
   }
 }
