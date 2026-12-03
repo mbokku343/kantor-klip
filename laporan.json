@@ -1,15 +1,20 @@
 {
   "pantau": {
-    "ringkasan": "Cek 21 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-03T00:13:19Z",
+    "status": {
+      "aktivitas": "kerja",
+      "label": "cek VOD streamer…",
+      "sampai": "2026-12-03T01:19:15Z"
+    },
+    "ringkasan": "2 VOD baru dari Rakai, TheBurntPeanut.",
+    "diperbarui": "2026-12-03T01:07:15Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "40 VOD"
+        "nilai": "38 VOD"
       }
     ],
     "menunggu": [
-      "40 VOD menunggu: buka Colab → Kerjakan antrean"
+      "38 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
