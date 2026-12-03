@@ -1,76 +1,93 @@
 # Paket upload
 
-_Diperbarui 01-12-2026 10:56 WIB_
+_Diperbarui 03-12-2026 07:12 WIB_
 
-**Rencana:** Hari ini tuntaskan 4 VOD prioritas GTA 6 Windah yang tersisa (episode #6-#8 + curi jet), lalu tambah 4 klip variasi dari Ghifamus, Slebew, TheBurntPeanut, dan Feby.
-
-
-## 😱 Ghifamus NFX: 🔴 LIVE | PALING SEREM DI ROBLOX KATANYA?!!😭 #robloxindonesia #ghifamusnfx #shorts
-
-Status: **baru** · [video asli](https://www.youtube.com/watch?v=3wGdgzabq0g)
+**Rencana:** Hari ini fokus trilogi GTA 6 Windah (#16-#18) sebagai prioritas, diselingi Kai Cenat (AI seram & war suit), DeanKT, Slebew, dan Feby buat variasi.
 
 
-Fokus momen: momen jumpscare dan teriak ketakutan
+## 😱 Kai Cenat: I Talked To The Scariest AI Bot... (Emma AI)
 
-- Game Roblox Paling Serem? Ghifamus Teriak 😱
-- Jumpscare Roblox Bikin Ghifamus Panik
-- Katanya Roblox Paling Serem, Beneran?
-
-Caption:
-```
-Katanya paling serem di Roblox... reaksinya sih jujur banget 😱
-#shorts #ghifamusnfx #roblox #robloxindonesia #horor #jumpscare #momenstreamer
-```
-
-## 😂 Slebew Gaming: LIVE KOTABARU ROLEPLAY
-
-Status: **baru** · [video asli](https://www.youtube.com/watch?v=d5hPWZGjYLs)
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=EKADHM5EJjU)
 
 
-Fokus momen: momen roleplay paling kocak dan absurd
+Fokus momen: Kai Cenat ketakutan dengar jawaban AI
 
-- Roleplay Kotabaru Paling Kacau 😂
-- Slebew Gaming Bikin Satu Kota Ribut
-- Momen Absurd di Kotabaru Roleplay
+- Kai Cenat Ngobrol Sama AI Paling Seram (Sub Indo)
+- Jawaban AI Ini Bikin Kai Cenat Merinding
+- Kai Cenat Langsung Panik Ditanya Balik Sama AI
 
 Caption:
 ```
-Roleplay-nya serius, kelakuannya enggak 😂
-#shorts #slebewgaming #roleplay #kotabaruroleplay #gtarp #lucu #momenstreamer
+Kai Cenat nyoba ngobrol sama Emma AI dan… dia nyesel 😨 Sub Indo!
+#shorts #kaicenat #kaicenatsubindo #ai #subindo #momenstreamer
 ```
 
-## 🔥 TheBurntPeanut: New Wipe New Peanut | ROB RUN
+## 😂 DeanKT: SEHARI JADI DEWA BERAS UNTUK PARFUME VELIXIR X DEANKT - DEANKT VLOG
 
-Status: **baru** · [video asli](https://www.youtube.com/watch?v=d40KZtuxkis)
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=aJHZ15vm_VA)
 
 
-Fokus momen: momen Peanut kesal saat rob run gagal
+Fokus momen: momen kocak DeanKT jadi dewa beras
 
-- Peanut Ngamuk Pas Rob Run Gagal 😤
-- Wipe Baru, Langsung Apes
-- TheBurntPeanut Gak Terima Kalah Begini
+- DeanKT Sehari Jadi Dewa Beras 😂
+- Kerjaan Paling Absurd DeanKT: Jadi Dewa Beras
+- DeanKT Bikin Parfum Pakai Beras? Begini Jadinya
 
 Caption:
 ```
-Wipe baru, semangat baru... terus langsung kena apes 😤
-#shorts #theburntpeanut #peanut #gaming #rage #subindo #momenstreamer
+Sehari jadi dewa beras demi parfum, cuma DeanKT yang kepikiran 😂
+#shorts #deankt #vlog #lucu #momenstreamer
+```
+
+## 😂 Slebew Gaming: LIVE RP DAN GTA 6 SAMPAI PAGI
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=d1SM0HX0Bzg)
+
+
+Fokus momen: momen roleplay kocak Slebew di GTA
+
+- Slebew RP Sampai Pagi, Ada Aja Kelakuannya 😂
+- Momen RP Paling Random dari Slebew Gaming
+- Live Sampai Pagi, Slebew Makin Gak Waras
+
+Caption:
+```
+RP GTA sampai pagi bareng Slebew, makin malam makin random 🤣
+#shorts #slebewgaming #gtarp #gta6 #roleplay #momenstreamer
 ```
 
 ## 😱 FEBY KURNIAWAN: jalan - jalan di jalur extreme
 
-Status: **baru** · [video asli](https://www.youtube.com/watch?v=CoBE7hn-R8Q)
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=zSuk12YzkYE)
 
 
-Fokus momen: momen paling nyaris celaka di jalur ekstrem
+Fokus momen: momen menegangkan di jalur ekstrem
 
-- Jalur Ekstrem Ini Bikin Deg-degan 😬
-- Feby Hampir Celaka di Jalur Ekstrem
-- Jalan-Jalan Tapi Jalurnya Ngeri
+- Jalur Ekstrem Ini Bikin Feby Tahan Napas
+- Feby Kurniawan Lewat Jalur Paling Ngeri
+- Salah Dikit Bisa Bahaya, Jalurnya Ekstrem Banget
 
 Caption:
 ```
-Namanya jalan-jalan, tapi jalurnya bikin tahan napas 😬
-#shorts #febykurniawan #jalurekstrem #offroad #ngeri #momenstreamer
+Jalan-jalan santai katanya, ternyata jalurnya ekstrem banget 😬
+#shorts #febykurniawan #jalurekstrem #touring #momenstreamer
+```
+
+## 😱 Kai Cenat: I Spent $20,000 on a REAL War Machine Suit!
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=ef-5VuqfDnM)
+
+
+Fokus momen: Kai Cenat pertama kali pakai war suit
+
+- Kai Cenat Beli Baju Perang Asli Seharga $20.000
+- Reaksi Kai Cenat Pertama Kali Pakai War Suit
+- Kai Cenat Jadi Robot Perang Beneran (Sub Indo)
+
+Caption:
+```
+$20.000 buat war machine suit beneran, Kai Cenat gak main-main 🤖 Sub Indo!
+#shorts #kaicenat #kaicenatsubindo #warmachine #subindo #momenstreamer
 ```
 
 ## 😂 Windah Basudara: AKU GANTI MOBIL DAN MENEMUKAN TOPI ARTHUR.... GTA 6 GAMEPLAY #6
@@ -275,4 +292,55 @@ Caption:
 ```
 Udah ditemenin dari episode awal, endingnya malah begini... Windah gak siap 😭
 #shorts #windahbasudara #windah #gta6 #gtavi #jasonlucia #momenstreamer
+```
+
+## 😂 Windah Basudara: SAATNYA RAMPOK BANK BANDARA TERBESAR DAN MISTERI NPC.... GTA 6 GAMEPLAY #16
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=R8qAK6u_o9Y)
+
+
+Fokus momen: momen Windah panik saat rampok bank
+
+- Windah Rampok Bank Bandara, Endingnya Kacau 😭
+- NPC GTA 6 Ini Bikin Windah Curiga Berat
+- Rencana Rampok Bank Windah Gak Sesuai Ekspektasi
+
+Caption:
+```
+Rampok bank bandara terbesar di GTA 6, tapi yang bikin mikir malah NPC-nya 😂
+#shorts #windahbasudara #windah #gta6 #gta6gameplay #momenstreamer
+```
+
+## 😱 Windah Basudara: SEBENTAR LAGI CHAPTER 5 APAKAH JASON LUCIA PUTUS.... GTA 6 GAMEPLAY #17
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=mQ7Hd8780zU)
+
+
+Fokus momen: reaksi Windah soal Jason dan Lucia
+
+- Jason & Lucia Putus? Reaksi Windah Gak Nyangka
+- Windah Deg-degan Jelang Chapter 5 GTA 6
+- Momen Ini Bikin Windah Khawatir Sama Jason Lucia
+
+Caption:
+```
+Sebentar lagi Chapter 5, Windah udah overthinking duluan soal Jason & Lucia 😳
+#shorts #windahbasudara #windah #gta6 #jasonlucia #momenstreamer
+```
+
+## 🥹 Windah Basudara: EPISODE TERAKHIR PLEASE DOAKAN GOOD ENDING.... GTA 6 GAMEPLAY #18
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=qE2hvqUhBkM)
+
+
+Fokus momen: reaksi Windah melihat ending GTA 6
+
+- Episode Terakhir! Reaksi Windah Lihat Ending GTA 6
+- Windah Doa Biar Dapat Good Ending, Hasilnya...
+- Detik-Detik Windah Namatin GTA 6
+
+Caption:
+```
+Episode terakhir GTA 6 bareng Windah, good ending atau bad ending nih? 🥹
+#shorts #windahbasudara #windah #gta6 #gta6ending #momenstreamer
 ```
