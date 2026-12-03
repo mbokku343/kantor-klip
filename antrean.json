@@ -237,34 +237,6 @@
       "diproses": "2026-12-03T00:15:19Z"
     },
     {
-      "id": "aJHZ15vm_VA",
-      "streamer": "DeanKT",
-      "judul": "SEHARI JADI DEWA BERAS UNTUK PARFUME VELIXIR X DEANKT - DEANKT VLOG",
-      "url": "https://www.youtube.com/watch?v=aJHZ15vm_VA",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-01T15:30:10+00:00",
-      "ditemukan": "2026-12-01T18:05:54Z",
-      "status": "baru",
-      "paket": {
-        "rasa": "lucu",
-        "fokus": "momen kocak DeanKT jadi dewa beras",
-        "judul": [
-          "DeanKT Sehari Jadi Dewa Beras 😂",
-          "Kerjaan Paling Absurd DeanKT: Jadi Dewa Beras",
-          "DeanKT Bikin Parfum Pakai Beras? Begini Jadinya"
-        ],
-        "caption": "Sehari jadi dewa beras demi parfum, cuma DeanKT yang kepikiran 😂",
-        "hashtag": [
-          "#shorts",
-          "#deankt",
-          "#vlog",
-          "#lucu",
-          "#momenstreamer"
-        ]
-      }
-    },
-    {
       "id": "d1SM0HX0Bzg",
       "streamer": "Slebew Gaming",
       "judul": "LIVE RP DAN GTA 6 SAMPAI PAGI",
@@ -1105,10 +1077,21 @@
           "#momenstreamer"
         ]
       }
+    },
+    {
+      "id": "QaQsmpShNPQ",
+      "streamer": "Windah Basudara",
+      "judul": "HARUSNYA AKU TIDAK KE RUMAH JARJIT DI MALAM HARI.... MALAM SAMA JARJIT",
+      "url": "https://www.youtube.com/watch?v=QaQsmpShNPQ",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-03T08:31:13+00:00",
+      "ditemukan": "2026-12-03T09:52:42Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "qxNF-BGuLjw": "2026-11-19T03:21:58+00:00",
     "HYjIIzzNuF0": "2026-11-19T10:37:13+00:00",
     "0quGddyjPaE": "2026-11-19T10:37:17+00:00",
     "3fpvrqzQNRU": "2026-11-19T10:37:20+00:00",
@@ -1507,6 +1490,7 @@
     "oU6kClvLPm8": "2026-12-03T02:40:52+00:00",
     "eoY_8EhAKUI": "2026-12-03T03:27:29+00:00",
     "Qf795JHM2w8": "2026-12-03T04:21:50+00:00",
-    "Vtl3qGbBxB8": "2026-12-03T04:54:46+00:00"
+    "Vtl3qGbBxB8": "2026-12-03T04:54:46+00:00",
+    "QaQsmpShNPQ": "2026-12-03T08:31:13+00:00"
   }
 }
