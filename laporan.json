@@ -13,30 +13,18 @@
     ]
   },
   "klip": {
-    "ringkasan": "7 klip terupload ke YouTube (privat).",
-    "diperbarui": "2026-12-03T00:14:03Z",
+    "ringkasan": "Pemotongan gagal, cek pesan error di Colab.",
+    "diperbarui": "2026-12-03T00:14:07Z",
     "angka": [
       {
-        "label": "Terupload",
-        "nilai": "7 klip"
-      },
-      {
-        "label": "Belum upload",
+        "label": "Klip jadi",
         "nilai": "0 klip"
       }
     ],
     "mendesak": [
-      "Windah Basudara: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/comple",
-      "Windah Basudara: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/comple"
-    ],
-    "menunggu": [
-      "Buka YouTube Studio: ubah 7 klip privat jadi Publik/Terjadwal"
-    ],
-    "status": {
-      "aktivitas": "kerja",
-      "label": "memotong Windah Basudara: AKU BERTEMU DENGAN RED HULK.... GT",
-      "sampai": "2026-12-03T03:14:03Z"
-    }
+      "Windah Basudara: Download gagal: e] u_Lb6sh9N0M: Sign in to confirm you’re not a bot. This helps ",
+      "Windah Basudara: Download gagal: e] MWQtXTTAgeM: Sign in to confirm you’re not a bot. This helps "
+    ]
   },
   "subindo": {
     "ringkasan": "Semua VOD Windah udah beres, hari ini lanjut 8 VOD variasi: GTA VI Luthfi, Agent 00, Peanut, Rakai, Slebew, dan DeanKT.",
