@@ -655,7 +655,7 @@
       "bahasa": "id",
       "terbit": "2026-11-22T17:09:41+00:00",
       "ditemukan": "2026-12-01T03:50:03Z",
-      "status": "proses",
+      "status": "gagal",
       "prioritas": true,
       "paket": {
         "rasa": "kaget",
@@ -676,7 +676,7 @@
           "#momenstreamer"
         ]
       },
-      "diproses": "2026-12-03T00:14:02Z"
+      "diproses": "2026-12-03T00:14:06Z"
     },
     {
       "id": "z6sBvvg_004",
