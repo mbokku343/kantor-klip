@@ -1,8 +1,8 @@
 # Paket upload
 
-_Diperbarui 03-12-2026 07:12 WIB_
+_Diperbarui 03-12-2026 07:13 WIB_
 
-**Rencana:** Hari ini fokus trilogi GTA 6 Windah (#16-#18) sebagai prioritas, diselingi Kai Cenat (AI seram & war suit), DeanKT, Slebew, dan Feby buat variasi.
+**Rencana:** Semua VOD Windah udah beres, hari ini lanjut 8 VOD variasi: GTA VI Luthfi, Agent 00, Peanut, Rakai, Slebew, dan DeanKT.
 
 
 ## 😱 Kai Cenat: I Talked To The Scariest AI Bot... (Emma AI)
@@ -88,6 +88,142 @@ Caption:
 ```
 $20.000 buat war machine suit beneran, Kai Cenat gak main-main 🤖 Sub Indo!
 #shorts #kaicenat #kaicenatsubindo #warmachine #subindo #momenstreamer
+```
+
+## 😱 Luthfi Halimawan: PERAMPOKAN BESAR DIMULAI! - GTA VI #14
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=KT8mTl5zpsM)
+
+
+Fokus momen: momen perampokan besar Luthfi mulai kacau
+
+- Perampokan Besar Luthfi di GTA VI Dimulai!
+- Rencana Rampok Luthfi Langsung Diuji di Sini
+- Detik-Detik Luthfi Mulai Perampokan Besar
+
+Caption:
+```
+Perampokan besar di GTA VI resmi dimulai, Luthfi siap-siap tegang 😬
+#shorts #luthfihalimawan #gta6 #gtavi #gaming #momenstreamer
+```
+
+## 😱 Agent 00: Inside China’s Illegal Animal Market..
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=WTg1vy_ZREQ)
+
+
+Fokus momen: reaksi Agent 00 lihat hewan langka
+
+- Agent 00 Masuk Pasar Hewan Ilegal (Sub Indo)
+- Yang Dilihat Agent 00 di Pasar Ini Bikin Kaget
+- Agent 00 Gak Nyangka Hewan Ini Dijual Bebas
+
+Caption:
+```
+Agent 00 nekat masuk pasar hewan ilegal, reaksinya bikin ikut kaget 😳 Sub Indo!
+#shorts #agent00 #subindo #vlog #momenstreamer
+```
+
+## 😂 TheBurntPeanut: Peanut's Most Feared Cartel | ROB RUN
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=uFjIdZfzNCA)
+
+
+Fokus momen: momen Peanut pamer geng kartel
+
+- Peanut Bikin Kartel Paling Ditakuti (Sub Indo)
+- Kartel Peanut Ini Bikin Satu Server Kabur
+- Peanut Jadi Bos Kartel, Kelakuannya Kocak
+
+Caption:
+```
+Kartel paling ditakuti versi TheBurntPeanut, seram atau malah kocak? 😂
+#shorts #theburntpeanut #robrun #subindo #gaming #momenstreamer
+```
+
+## 🔥 Rakai: DECEMBER 1st🎄CONSISTENT🎄25XX🎄
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=1MrHsrJxJDY)
+
+
+Fokus momen: momen Rakai kesal kalah ranked
+
+- Rakai Ngamuk Pas Grinding Rank (Sub Indo)
+- Grind Rank 1 Desember, Rakai Diuji Kesabaran
+- Satu Kesalahan Bikin Rakai Langsung Emosi
+
+Caption:
+```
+Grinding rank di awal Desember, kesabaran Rakai lagi diuji 😤 Sub Indo!
+#shorts #rakai #subindo #gaming #ranked #momenstreamer
+```
+
+## 😂 TheBurntPeanut: 🔴LIVE | ROB RUN | WIPE HYPE | NO MORE CHEATERS! | THE DYNASTY BEGINS | JOHN X KONA | #BUNGULATE
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=SdGTCBOz_IA)
+
+
+Fokus momen: Peanut dan John Kona momen kocak
+
+- Peanut & John Kona Mulai Bangun Dinasti
+- Hari Pertama Wipe, Peanut Udah Bikin Ulah
+- Peanut Gak Mau Kalah dari Cheater Lagi (Sub Indo)
+
+Caption:
+```
+Wipe baru, dinasti baru! Peanut & John Kona langsung bikin heboh 😂 Sub Indo!
+#shorts #theburntpeanut #johnkona #robrun #subindo #momenstreamer
+```
+
+## 🥹 Rakai: I Hired A Trainer For My New Puppy..
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=UPujHLbY1Nk)
+
+
+Fokus momen: anak anjing Rakai belajar dari trainer
+
+- Rakai Sewa Pelatih Buat Anak Anjingnya 🥹
+- Anak Anjing Rakai Ternyata Pinter Banget
+- Momen Gemas Rakai Latihan Bareng Puppy-nya
+
+Caption:
+```
+Rakai sewa trainer buat puppy barunya, gemesnya kebangetan 🐶 Sub Indo!
+#shorts #rakai #puppy #wholesome #subindo #momenstreamer
+```
+
+## 😂 Slebew Gaming: LIVE GTA 6 MISTERI GIGI GONDRONG WAJAH GELAP
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=wUefvOiHOio)
+
+
+Fokus momen: Slebew ketemu karakter gigi gondrong
+
+- Misteri Gigi Gondrong Wajah Gelap di GTA 6
+- Slebew Ketemu Karakter Paling Aneh di GTA 6
+- Siapa Sebenarnya Gigi Gondrong? Slebew Penasaran
+
+Caption:
+```
+Misteri gigi gondrong wajah gelap, Slebew malah makin penasaran 🤣
+#shorts #slebewgaming #gta6 #gtarp #misteri #momenstreamer
+```
+
+## 😱 DeanKT: GTA VI EASTER EGG HUNTER - GW MENGIKUTI KALIAN MAU EASTER EGG APA
+
+Status: **baru** · [video asli](https://www.youtube.com/watch?v=Q_TwDPtH9aM)
+
+
+Fokus momen: DeanKT menemukan easter egg GTA VI
+
+- DeanKT Nemu Easter Egg Rahasia di GTA VI
+- Easter Egg GTA VI Ini Beneran Ada!
+- DeanKT Buktiin Easter Egg Permintaan Penonton
+
+Caption:
+```
+DeanKT berburu easter egg GTA VI pilihan penonton, ternyata beneran ada 😳
+#shorts #deankt #gta6 #gtavi #eastereggs #momenstreamer
 ```
 
 ## 😂 Windah Basudara: AKU GANTI MOBIL DAN MENEMUKAN TOPI ARTHUR.... GTA 6 GAMEPLAY #6
