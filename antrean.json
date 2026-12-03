@@ -237,35 +237,6 @@
       "diproses": "2026-12-03T00:15:19Z"
     },
     {
-      "id": "Q_TwDPtH9aM",
-      "streamer": "DeanKT",
-      "judul": "GTA VI EASTER EGG HUNTER - GW MENGIKUTI KALIAN MAU EASTER EGG APA",
-      "url": "https://www.youtube.com/watch?v=Q_TwDPtH9aM",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-02T13:29:36+00:00",
-      "ditemukan": "2026-12-02T16:27:39Z",
-      "status": "baru",
-      "paket": {
-        "rasa": "kaget",
-        "fokus": "DeanKT menemukan easter egg GTA VI",
-        "judul": [
-          "DeanKT Nemu Easter Egg Rahasia di GTA VI",
-          "Easter Egg GTA VI Ini Beneran Ada!",
-          "DeanKT Buktiin Easter Egg Permintaan Penonton"
-        ],
-        "caption": "DeanKT berburu easter egg GTA VI pilihan penonton, ternyata beneran ada 😳",
-        "hashtag": [
-          "#shorts",
-          "#deankt",
-          "#gta6",
-          "#gtavi",
-          "#eastereggs",
-          "#momenstreamer"
-        ]
-      }
-    },
-    {
       "id": "UG_2HXtVDzw",
       "streamer": "Slebew Gaming",
       "judul": "IDP PENGEN GODAIN BUNDA SURI BIAR BANG SATRIO NGAMUK",
@@ -560,6 +531,17 @@
       "bahasa": "en",
       "terbit": "2026-12-03T20:26:39+00:00",
       "ditemukan": "2026-12-03T22:00:25Z",
+      "status": "baru"
+    },
+    {
+      "id": "Buy_twFMaSA",
+      "streamer": "TheBurntPeanut",
+      "judul": "🔴LIVE | !Subway | Marvel Rivals - Path To Doomsday | w/ John | #BUNGULATE #ad",
+      "url": "https://www.youtube.com/watch?v=Buy_twFMaSA",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-03T23:13:06+00:00",
+      "ditemukan": "2026-12-03T23:54:50Z",
       "status": "baru"
     },
     {
@@ -914,7 +896,6 @@
     }
   ],
   "terlihat": {
-    "x5za6OccJiA": "2026-11-20T23:50:27+00:00",
     "j7MQit1ZSO8": "2026-11-20T23:50:44+00:00",
     "hscYsgdC5_s": "2026-11-20T23:51:08+00:00",
     "GOcyCHcFE4Y": "2026-11-21T00:07:10+00:00",
@@ -1313,6 +1294,7 @@
     "vmofkJk-HZg": "2026-12-03T19:00:22+00:00",
     "EbUKdtrU6gM": "2026-12-03T19:17:09+00:00",
     "bI3ROdYq1xE": "2026-12-03T20:26:39+00:00",
-    "_qJDpU7deD0": "2026-12-03T21:00:27+00:00"
+    "_qJDpU7deD0": "2026-12-03T21:00:27+00:00",
+    "Buy_twFMaSA": "2026-12-03T23:13:06+00:00"
   }
 }
