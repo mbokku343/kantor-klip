@@ -623,7 +623,7 @@
       "bahasa": "id",
       "terbit": "2026-11-22T09:33:44+00:00",
       "ditemukan": "2026-12-01T03:50:03Z",
-      "status": "baru",
+      "status": "proses",
       "prioritas": true,
       "paket": {
         "rasa": "lucu",
@@ -643,7 +643,8 @@
           "#easteregg",
           "#momenstreamer"
         ]
-      }
+      },
+      "diproses": "2026-12-03T00:13:53Z"
     },
     {
       "id": "MWQtXTTAgeM",
