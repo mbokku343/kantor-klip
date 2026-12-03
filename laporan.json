@@ -14,7 +14,7 @@
   },
   "klip": {
     "ringkasan": "Pemotongan gagal, cek pesan error di Colab.",
-    "diperbarui": "2026-12-03T00:14:07Z",
+    "diperbarui": "2026-12-03T00:15:08Z",
     "angka": [
       {
         "label": "Klip jadi",
@@ -24,7 +24,12 @@
     "mendesak": [
       "Windah Basudara: Download gagal: e] u_Lb6sh9N0M: Sign in to confirm you’re not a bot. This helps ",
       "Windah Basudara: Download gagal: e] MWQtXTTAgeM: Sign in to confirm you’re not a bot. This helps "
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "memotong Windah Basudara: AKHIRNYA KITA PERGI KE VICE CITY..",
+      "sampai": "2026-12-03T03:15:08Z"
+    }
   },
   "subindo": {
     "ringkasan": "Semua VOD Windah udah beres, hari ini lanjut 8 VOD variasi: GTA VI Luthfi, Agent 00, Peanut, Rakai, Slebew, dan DeanKT.",
