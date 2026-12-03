@@ -237,17 +237,6 @@
       "diproses": "2026-12-03T00:15:19Z"
     },
     {
-      "id": "PVmxM4tvJ10",
-      "streamer": "Brando Chill Games",
-      "judul": "grinding tipis sblum tamat",
-      "url": "https://www.youtube.com/watch?v=PVmxM4tvJ10",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-02T12:58:50+00:00",
-      "ditemukan": "2026-12-02T13:18:09Z",
-      "status": "baru"
-    },
-    {
       "id": "Q_TwDPtH9aM",
       "streamer": "DeanKT",
       "judul": "GTA VI EASTER EGG HUNTER - GW MENGIKUTI KALIAN MAU EASTER EGG APA",
@@ -560,6 +549,17 @@
       "bahasa": null,
       "terbit": "2026-12-03T18:40:39+00:00",
       "ditemukan": "2026-12-03T20:05:15Z",
+      "status": "baru"
+    },
+    {
+      "id": "bI3ROdYq1xE",
+      "streamer": "Agent 00",
+      "judul": "ELITE REACTS + PERFECTING MY BANK ROBBERIES ON GTA 6 + SPOTIFY WRAPPED + ALL 2026 WRAPPED",
+      "url": "https://www.youtube.com/watch?v=bI3ROdYq1xE",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-03T20:26:39+00:00",
+      "ditemukan": "2026-12-03T22:00:25Z",
       "status": "baru"
     },
     {
@@ -914,8 +914,6 @@
     }
   ],
   "terlihat": {
-    "ulTfRyjsNSw": "2026-11-20T23:21:30+00:00",
-    "niEQNeNN6Fo": "2026-11-20T23:32:42+00:00",
     "x5za6OccJiA": "2026-11-20T23:50:27+00:00",
     "j7MQit1ZSO8": "2026-11-20T23:50:44+00:00",
     "hscYsgdC5_s": "2026-11-20T23:51:08+00:00",
@@ -1313,6 +1311,8 @@
     "ZUpyhdtFO0s": "2026-12-03T18:35:32+00:00",
     "QCYqol7ca4c": "2026-12-03T18:40:39+00:00",
     "vmofkJk-HZg": "2026-12-03T19:00:22+00:00",
-    "EbUKdtrU6gM": "2026-12-03T19:17:09+00:00"
+    "EbUKdtrU6gM": "2026-12-03T19:17:09+00:00",
+    "bI3ROdYq1xE": "2026-12-03T20:26:39+00:00",
+    "_qJDpU7deD0": "2026-12-03T21:00:27+00:00"
   }
 }
