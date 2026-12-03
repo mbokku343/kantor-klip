@@ -14,7 +14,7 @@
   },
   "klip": {
     "ringkasan": "7 klip terupload ke YouTube (privat).",
-    "diperbarui": "2026-12-02T00:40:28Z",
+    "diperbarui": "2026-12-03T00:13:55Z",
     "angka": [
       {
         "label": "Terupload",
@@ -31,7 +31,12 @@
     ],
     "menunggu": [
       "Buka YouTube Studio: ubah 7 klip privat jadi Publik/Terjadwal"
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "memotong Windah Basudara: AKU GANTI MOBIL DAN MENEMUKAN TOPI",
+      "sampai": "2026-12-03T03:13:55Z"
+    }
   },
   "subindo": {
     "ringkasan": "Semua VOD Windah udah beres, hari ini lanjut 8 VOD variasi: GTA VI Luthfi, Agent 00, Peanut, Rakai, Slebew, dan DeanKT.",
