@@ -2,11 +2,11 @@
   "pantau": {
     "status": {
       "aktivitas": "kerja",
-      "label": "cek VOD streamer…",
-      "sampai": "2026-12-03T00:22:50Z"
+      "label": "membuka kantor, cek antrean…",
+      "sampai": "2026-12-03T00:36:45Z"
     },
     "ringkasan": "Cek 21 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-03T00:10:50Z",
+    "diperbarui": "2026-12-03T00:11:45Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -40,7 +40,7 @@
   },
   "subindo": {
     "ringkasan": "Hari ini tuntaskan 4 VOD prioritas GTA 6 Windah yang tersisa (episode #6-#8 + curi jet), lalu tambah 4 klip variasi dari Ghifamus, Slebew, TheBurntPeanut, dan Feby.",
-    "diperbarui": "2026-12-02T00:39:36Z",
+    "diperbarui": "2026-12-03T00:11:45Z",
     "angka": [
       {
         "label": "Paket siap",
@@ -49,7 +49,12 @@
     ],
     "menunggu": [
       "40 VOD siap dipotong: buka Colab → Kerjakan antrean"
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "menyiapkan judul & hashtag…",
+      "sampai": "2026-12-03T00:36:45Z"
+    }
   },
   "tren": {
     "status": {
