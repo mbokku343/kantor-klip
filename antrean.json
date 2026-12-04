@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "Qf795JHM2w8",
-      "streamer": "Rakai",
-      "judul": "Im FLYING Reece Out To Atlanta.. 😍👀",
-      "url": "https://www.youtube.com/watch?v=Qf795JHM2w8",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-03T04:21:50+00:00",
-      "ditemukan": "2026-12-03T06:30:05Z",
-      "status": "baru"
-    },
-    {
-      "id": "ezLYBqd0N3w",
-      "streamer": "MiawAug",
-      "judul": "Lanjutkah kita di Chapter 3 ??? Game Grand Theft Auto VI #GTAVI",
-      "url": "https://www.youtube.com/watch?v=ezLYBqd0N3w",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-03T10:48:53+00:00",
-      "ditemukan": "2026-12-03T12:28:33Z",
-      "status": "baru"
-    },
-    {
       "id": "XfgcwE-wErU",
       "streamer": "FEBY KURNIAWAN",
       "judul": "jalan - jalan di jalur extreme",
@@ -574,6 +552,28 @@
       "bahasa": "en",
       "terbit": "2026-12-04T10:18:30+00:00",
       "ditemukan": "2026-12-04T11:08:32Z",
+      "status": "baru"
+    },
+    {
+      "id": "c-BWtk4zO9c",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=c-BWtk4zO9c",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-04T11:35:11+00:00",
+      "ditemukan": "2026-12-04T12:14:42Z",
+      "status": "baru"
+    },
+    {
+      "id": "DAIzLeuxnz0",
+      "streamer": "Ghifamus NFX",
+      "judul": "🔴 LIVE | BANTUIN NAMATIN GAME HORROR LAGI DONG😭 #robloxindonesia #ghifamusnfx #shorts",
+      "url": "https://www.youtube.com/watch?v=DAIzLeuxnz0",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-04T11:58:29+00:00",
+      "ditemukan": "2026-12-04T12:14:42Z",
       "status": "baru"
     },
     {
@@ -909,8 +909,6 @@
     }
   ],
   "terlihat": {
-    "f828-ImZNdw": "2026-11-21T19:55:37+00:00",
-    "VyHNfZaoGaQ": "2026-11-21T20:19:08+00:00",
     "_0xnvtLh2aw": "2026-11-21T21:00:02+00:00",
     "wm8oRguggTM": "2026-11-21T22:29:03+00:00",
     "mibLltaJCug": "2026-11-21T23:01:03+00:00",
@@ -1308,6 +1306,8 @@
     "RFqtLV8myH8": "2026-12-04T10:15:02+00:00",
     "2DD3DKWxGlA": "2026-12-04T10:15:30+00:00",
     "KAgxDihEu4M": "2026-12-04T10:18:30+00:00",
-    "iHQXxG9f3Fs": "2026-12-04T11:00:27+00:00"
+    "iHQXxG9f3Fs": "2026-12-04T11:00:27+00:00",
+    "c-BWtk4zO9c": "2026-12-04T11:35:11+00:00",
+    "DAIzLeuxnz0": "2026-12-04T11:58:29+00:00"
   }
 }
