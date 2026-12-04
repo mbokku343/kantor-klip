@@ -19,7 +19,7 @@
   },
   "klip": {
     "ringkasan": "Pemotongan gagal, cek pesan error di Colab.",
-    "diperbarui": "2026-12-03T00:15:20Z",
+    "diperbarui": "2026-12-04T00:07:44Z",
     "angka": [
       {
         "label": "Klip jadi",
@@ -29,7 +29,12 @@
     "mendesak": [
       "Windah Basudara: Download gagal: e] z6sBvvg_004: Sign in to confirm you’re not a bot. This helps ",
       "Windah Basudara: Download gagal: e] UtxufCJJJX4: Sign in to confirm you’re not a bot. This helps "
-    ]
+    ],
+    "status": {
+      "aktivitas": "kerja",
+      "label": "memotong Windah Basudara: AKU KETEMU MISTERI RITUAL SATANIS ",
+      "sampai": "2026-12-04T03:07:43Z"
+    }
   },
   "subindo": {
     "ringkasan": "Semua VOD Windah udah beres, hari ini lanjut 8 VOD variasi: GTA VI Luthfi, Agent 00, Peanut, Rakai, Slebew, dan DeanKT.",
