@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "rb3N-HIODGM",
-      "streamer": "IShowSpeed",
-      "judul": "THE RETURN TO ASIA - OFFICIAL TRAILER",
-      "url": "https://www.youtube.com/watch?v=rb3N-HIODGM",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-03T18:00:33+00:00",
-      "ditemukan": "2026-12-03T20:05:13Z",
-      "status": "baru"
-    },
-    {
-      "id": "xQbUB9xeTSs",
-      "streamer": "Slebew Gaming",
-      "judul": "MERAMPOK RUMAH ORANG KAYA DI GTA 6 DAPAT MOBIL SULTAN",
-      "url": "https://www.youtube.com/watch?v=xQbUB9xeTSs",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-03T18:35:04+00:00",
-      "ditemukan": "2026-12-03T20:05:15Z",
-      "status": "baru"
-    },
-    {
-      "id": "QCYqol7ca4c",
-      "streamer": "Nastasia Deline",
-      "judul": "AKU KEMBALI",
-      "url": "https://www.youtube.com/watch?v=QCYqol7ca4c",
-      "format": "face916",
-      "bahasa": null,
-      "terbit": "2026-12-03T18:40:39+00:00",
-      "ditemukan": "2026-12-03T20:05:15Z",
-      "status": "baru"
-    },
-    {
       "id": "bI3ROdYq1xE",
       "streamer": "Agent 00",
       "judul": "ELITE REACTS + PERFECTING MY BANK ROBBERIES ON GTA 6 + SPOTIFY WRAPPED + ALL 2026 WRAPPED",
@@ -574,6 +541,39 @@
       "bahasa": "en",
       "terbit": "2026-12-04T17:00:39+00:00",
       "ditemukan": "2026-12-04T17:13:55Z",
+      "status": "baru"
+    },
+    {
+      "id": "tZJovCOAI34",
+      "streamer": "Fanum",
+      "judul": "CHEF FANUM🧑‍🍳STEAK or BREAK🧑‍🍳OMG IM NERVOUS🧑‍🍳PRAY FA ME🧑‍🍳WANUM🧑‍🍳",
+      "url": "https://www.youtube.com/watch?v=tZJovCOAI34",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-04T18:51:50+00:00",
+      "ditemukan": "2026-12-04T19:17:38Z",
+      "status": "baru"
+    },
+    {
+      "id": "iwKjZx-2JB4",
+      "streamer": "Fanum",
+      "judul": "TACO TRUCK @ THE AMP HOUSE 🌮 iPHONE DUO FOOD CHALLENGE 🌮 FORTNITE 🌮",
+      "url": "https://www.youtube.com/watch?v=iwKjZx-2JB4",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-04T18:51:53+00:00",
+      "ditemukan": "2026-12-04T19:17:38Z",
+      "status": "baru"
+    },
+    {
+      "id": "D7KakGOTk3I",
+      "streamer": "Fanum",
+      "judul": "🗽 50 CENT 🗽 BLOOD ON THE SAND 🗽 MARATHON 🗽 CANT END TILL I BEAT IT 🗽",
+      "url": "https://www.youtube.com/watch?v=D7KakGOTk3I",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-04T18:52:12+00:00",
+      "ditemukan": "2026-12-04T19:17:38Z",
       "status": "baru"
     },
     {
@@ -909,10 +909,6 @@
     }
   ],
   "terlihat": {
-    "_I_hMZmytA4": "2026-11-22T12:07:29+00:00",
-    "njpgreholHw": "2026-11-22T12:57:24+00:00",
-    "1C2CBTT8XJU": "2026-11-22T13:09:10+00:00",
-    "rF4z626BmQM": "2026-11-22T14:11:30+00:00",
     "OGrMbjELbEk": "2026-11-22T15:13:44+00:00",
     "MWQtXTTAgeM": "2026-11-22T17:09:41+00:00",
     "v-UPBdDH7yo": "2026-11-22T17:44:31+00:00",
@@ -1308,6 +1304,10 @@
     "7Ilv_Fsmrzw": "2026-12-04T16:43:49+00:00",
     "G_49RbExpBU": "2026-12-04T16:54:02+00:00",
     "fuOpM8iqn1s": "2026-12-04T17:00:21+00:00",
-    "cJNLNm1e9WI": "2026-12-04T17:00:39+00:00"
+    "cJNLNm1e9WI": "2026-12-04T17:00:39+00:00",
+    "tZJovCOAI34": "2026-12-04T18:51:50+00:00",
+    "iwKjZx-2JB4": "2026-12-04T18:51:53+00:00",
+    "D7KakGOTk3I": "2026-12-04T18:52:12+00:00",
+    "kdzS7WhF56I": "2026-12-04T19:00:23+00:00"
   }
 }
