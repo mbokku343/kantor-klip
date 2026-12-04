@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "bI3ROdYq1xE",
-      "streamer": "Agent 00",
-      "judul": "ELITE REACTS + PERFECTING MY BANK ROBBERIES ON GTA 6 + SPOTIFY WRAPPED + ALL 2026 WRAPPED",
-      "url": "https://www.youtube.com/watch?v=bI3ROdYq1xE",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-03T20:26:39+00:00",
-      "ditemukan": "2026-12-03T22:00:25Z",
-      "status": "baru"
-    },
-    {
       "id": "Buy_twFMaSA",
       "streamer": "TheBurntPeanut",
       "judul": "🔴LIVE | !Subway | Marvel Rivals - Path To Doomsday | w/ John | #BUNGULATE #ad",
@@ -574,6 +563,17 @@
       "bahasa": "en",
       "terbit": "2026-12-04T18:52:12+00:00",
       "ditemukan": "2026-12-04T19:17:38Z",
+      "status": "baru"
+    },
+    {
+      "id": "BoplTpO8PXA",
+      "streamer": "Agent 00",
+      "judul": "America Is NOT Ready for Chinese Cars..",
+      "url": "https://www.youtube.com/watch?v=BoplTpO8PXA",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-04T21:31:02+00:00",
+      "ditemukan": "2026-12-04T21:59:12Z",
       "status": "baru"
     },
     {
@@ -909,8 +909,6 @@
     }
   ],
   "terlihat": {
-    "OGrMbjELbEk": "2026-11-22T15:13:44+00:00",
-    "MWQtXTTAgeM": "2026-11-22T17:09:41+00:00",
     "v-UPBdDH7yo": "2026-11-22T17:44:31+00:00",
     "I0ZQQ_Q_hS0": "2026-11-22T17:50:55+00:00",
     "zyYyW1OEMFI": "2026-11-22T17:52:10+00:00",
@@ -1308,6 +1306,8 @@
     "tZJovCOAI34": "2026-12-04T18:51:50+00:00",
     "iwKjZx-2JB4": "2026-12-04T18:51:53+00:00",
     "D7KakGOTk3I": "2026-12-04T18:52:12+00:00",
-    "kdzS7WhF56I": "2026-12-04T19:00:23+00:00"
+    "kdzS7WhF56I": "2026-12-04T19:00:23+00:00",
+    "GDR7KRdDHwg": "2026-12-04T21:00:26+00:00",
+    "BoplTpO8PXA": "2026-12-04T21:31:02+00:00"
   }
 }
