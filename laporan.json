@@ -38,7 +38,7 @@
   },
   "subindo": {
     "ringkasan": "Semua VOD Windah udah beres, hari ini lanjut 8 VOD variasi: GTA VI Luthfi, Agent 00, Peanut, Rakai, Slebew, dan DeanKT.",
-    "diperbarui": "2026-12-04T00:14:25Z",
+    "diperbarui": "2026-12-04T00:14:27Z",
     "angka": [
       {
         "label": "Paket siap",
@@ -47,12 +47,7 @@
     ],
     "menunggu": [
       "40 VOD siap dipotong: buka Colab → Kerjakan antrean"
-    ],
-    "status": {
-      "aktivitas": "kerja",
-      "label": "menerjemahkan sub Indo…",
-      "sampai": "2026-12-04T00:54:25Z"
-    }
+    ]
   },
   "tren": {
     "status": {
