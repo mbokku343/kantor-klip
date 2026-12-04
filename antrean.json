@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "uZuYond5xq8",
-      "streamer": "Luthfi Halimawan",
-      "judul": "GOODBYE VICE CITY! - GTA VI #FINAL",
-      "url": "https://www.youtube.com/watch?v=uZuYond5xq8",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-02T15:30:37+00:00",
-      "ditemukan": "2026-12-02T16:27:40Z",
-      "status": "baru"
-    },
-    {
       "id": "IAoIu9vW1ZY",
       "streamer": "FEBY KURNIAWAN",
       "judul": "jalan - jalan di jalur extreme",
@@ -585,6 +574,17 @@
       "bahasa": null,
       "terbit": "2026-12-04T00:59:29+00:00",
       "ditemukan": "2026-12-04T02:26:50Z",
+      "status": "baru"
+    },
+    {
+      "id": "C0gr33to9ks",
+      "streamer": "Brando Chill Games",
+      "judul": "AKHIRNYA GTA VI REVIEW, TIERLIST, DAN MINDSET",
+      "url": "https://www.youtube.com/watch?v=C0gr33to9ks",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-04T06:04:53+00:00",
+      "ditemukan": "2026-12-04T06:10:57Z",
       "status": "baru"
     },
     {
@@ -908,8 +908,6 @@
     }
   ],
   "terlihat": {
-    "PTBb1b_L3GU": "2026-11-21T03:42:47+00:00",
-    "oOzXeZItxBw": "2026-11-21T03:50:05+00:00",
     "dSDUAAr-w_g": "2026-11-21T09:21:44+00:00",
     "w0THdq2al5I": "2026-11-21T11:36:35+00:00",
     "Zyn0l3hb61I": "2026-11-21T13:01:06+00:00",
@@ -1307,6 +1305,8 @@
     "fAtt5EhokxQ": "2026-12-04T00:08:34+00:00",
     "ORcn0F7041E": "2026-12-04T00:47:14+00:00",
     "5m3n_tt0I4Q": "2026-12-04T00:59:29+00:00",
-    "frVBhP43qWA": "2026-12-04T01:14:13+00:00"
+    "frVBhP43qWA": "2026-12-04T01:14:13+00:00",
+    "qILn6Stbryc": "2026-12-04T04:38:31+00:00",
+    "C0gr33to9ks": "2026-12-04T06:04:53+00:00"
   }
 }
