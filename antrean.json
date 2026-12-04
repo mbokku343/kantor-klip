@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "TLgGrOVYcR0",
-      "streamer": "Luthfi Halimawan",
-      "judul": "TIME TO GOTY!",
-      "url": "https://www.youtube.com/watch?v=TLgGrOVYcR0",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-03T14:11:11+00:00",
-      "ditemukan": "2026-12-03T15:40:12Z",
-      "status": "baru"
-    },
-    {
       "id": "FWJVFJXMqPU",
       "streamer": "IShowSpeed",
       "judul": "ASIA TOUR",
@@ -574,6 +563,17 @@
       "bahasa": "en",
       "terbit": "2026-12-04T13:19:49+00:00",
       "ditemukan": "2026-12-04T13:35:12Z",
+      "status": "baru"
+    },
+    {
+      "id": "eAhD-m-CprM",
+      "streamer": "Slebew Gaming",
+      "judul": "TAMAT HARI INI GTA 6 GA OFFSTREAM SAMPE TAMAT",
+      "url": "https://www.youtube.com/watch?v=eAhD-m-CprM",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-04T13:55:45+00:00",
+      "ditemukan": "2026-12-04T15:19:33Z",
       "status": "baru"
     },
     {
@@ -909,8 +909,6 @@
     }
   ],
   "terlihat": {
-    "OUDgQPFMK7k": "2026-11-22T04:04:10+00:00",
-    "ETWvry6twFA": "2026-11-22T05:48:34+00:00",
     "S3NEzaumEnQ": "2026-11-22T06:01:42+00:00",
     "txW0pKREAXw": "2026-11-22T06:05:30+00:00",
     "u_Lb6sh9N0M": "2026-11-22T09:33:44+00:00",
@@ -1308,6 +1306,8 @@
     "oJg8cW414L8": "2026-12-04T12:54:52+00:00",
     "93aBbSh1FxQ": "2026-12-04T13:03:15+00:00",
     "QreiUJxNReU": "2026-12-04T13:13:10+00:00",
-    "6MUFz18fJUY": "2026-12-04T13:19:49+00:00"
+    "6MUFz18fJUY": "2026-12-04T13:19:49+00:00",
+    "hWT01rl8BlA": "2026-12-04T13:47:25+00:00",
+    "eAhD-m-CprM": "2026-12-04T13:55:45+00:00"
   }
 }
