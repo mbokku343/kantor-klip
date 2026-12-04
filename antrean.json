@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "IAoIu9vW1ZY",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=IAoIu9vW1ZY",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-02T16:27:35+00:00",
-      "ditemukan": "2026-12-02T19:09:38Z",
-      "status": "baru"
-    },
-    {
       "id": "8JDIUicNOtc",
       "streamer": "TheBurntPeanut",
       "judul": "Peanut Goes On A SIX STAR RAMPAGE | GTA6",
@@ -905,10 +894,21 @@
       "ditemukan": "2026-12-03T09:52:42Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "8Hwj3wuzvGk",
+      "streamer": "Windah Basudara",
+      "judul": "MENCARI BANYAK MISTERI.... GTA 6",
+      "url": "https://www.youtube.com/watch?v=8Hwj3wuzvGk",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-04T08:37:11+00:00",
+      "ditemukan": "2026-12-04T09:21:56Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "Zyn0l3hb61I": "2026-11-21T13:01:06+00:00",
     "2tVPgBlayt0": "2026-11-21T14:26:20+00:00",
     "Nn3xtwulCnk": "2026-11-21T14:38:14+00:00",
     "LZXLSifc3PI": "2026-11-21T16:02:11+00:00",
@@ -1307,6 +1307,7 @@
     "qILn6Stbryc": "2026-12-04T04:38:31+00:00",
     "53n3x9McSzg": "2026-12-04T06:02:31+00:00",
     "C0gr33to9ks": "2026-12-04T06:04:53+00:00",
-    "rgTMqGQVjRQ": "2026-12-04T07:02:04+00:00"
+    "rgTMqGQVjRQ": "2026-12-04T07:02:04+00:00",
+    "8Hwj3wuzvGk": "2026-12-04T08:37:11+00:00"
   }
 }
