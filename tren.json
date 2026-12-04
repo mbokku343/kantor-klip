@@ -1,90 +1,90 @@
 {
-  "diperbarui": "2026-12-03T00:13:34Z",
+  "diperbarui": "2026-12-04T00:02:32Z",
   "calon_streamer": [
     {
-      "nama": "Abi Yuricho",
-      "channel_id": "UCJ6mw6xMzTcA3waLIbTuBog",
+      "nama": "Bà Bựa",
+      "channel_id": "UCHVHdvrT5wW8ZgaBeIt6dqw",
       "jumlah": 1,
-      "views": 2136316,
+      "views": 3329672,
       "kategori": "Gaming",
-      "contoh": "PETULANGAN UPIN DAN HANTU PIN 1",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Dagar",
-      "channel_id": "UCEs5MQjXJq27-X2vgdwtYDw",
-      "jumlah": 1,
-      "views": 1958977,
-      "kategori": "Gaming",
-      "contoh": "Abrí un LAVADERO DE COCHES en Minecraft!",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "es"
-    },
-    {
-      "nama": "Antarixa",
-      "channel_id": "UCDRjADXVCCnvl6YE24Ee7lw",
-      "jumlah": 1,
-      "views": 1788268,
-      "kategori": "Gaming",
-      "contoh": "MALAM SAMA OPAH #5",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "arled city",
-      "channel_id": "UCc7J32to6dDMI2jJcHYH2DA",
-      "jumlah": 1,
-      "views": 1338085,
-      "kategori": "Gaming",
-      "contoh": "rina tamaki nekat stream horor, gantiin taiga yang sedang berlibur! SAKURA SCHOOL SIMULATOR",
+      "contoh": "My Broadcast",
       "streamer": true,
       "ada_live": false,
       "bahasa": "en"
     },
     {
-      "nama": "wildanxd",
-      "channel_id": "UCeheyYfxV3WRnZ5EZzvDXrQ",
+      "nama": "Antarixa",
+      "channel_id": "UCDRjADXVCCnvl6YE24Ee7lw",
       "jumlah": 1,
-      "views": 950024,
+      "views": 2268393,
       "kategori": "Gaming",
-      "contoh": "RABU - ROBLOX",
+      "contoh": "MALAM SAMA OPAH #6",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
+    },
+    {
+      "nama": "Nacho",
+      "channel_id": "UC8EkcHOycB94lHDkbAPSnQA",
+      "jumlah": 1,
+      "views": 2136517,
+      "kategori": "Gaming",
+      "contoh": "Fui INFECTADO por un VIRUS HACKER en Minecraft!",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "es"
+    },
+    {
+      "nama": "arled city",
+      "channel_id": "UCc7J32to6dDMI2jJcHYH2DA",
+      "jumlah": 1,
+      "views": 2111776,
+      "kategori": "Gaming",
+      "contoh": "rina tamaki lanjut stream horor lagi tapi hal seram terjadi! SAKURA SCHOOL SIMULATOR",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "en"
     },
     {
       "nama": "PUBG MOBILE Indonesia",
       "channel_id": "UCkB_AwGXxPAKdahxGHpeC4Q",
       "jumlah": 1,
-      "views": 734774,
+      "views": 786598,
       "kategori": "Gaming",
-      "contoh": "[ID] 2026 PMGC League | Group Red Day 1 | PUBG MOBILE Global Championship",
+      "contoh": "[ID] 2026 PMGC League | Group Red Day 2 | PUBG MOBILE Global Championship",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
+    },
+    {
+      "nama": "Knoxy",
+      "channel_id": "UCIFf3obhbXcDu1_U3aHjz-A",
+      "jumlah": 1,
+      "views": 753894,
+      "kategori": "Gaming",
+      "contoh": "Nobody Can SAVE JJ In Minecraft!",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "en"
     },
     {
       "nama": "RineeLoyyy",
       "channel_id": "UCZLwf6USyWJXkdMIEWnKVpw",
       "jumlah": 1,
-      "views": 608312,
+      "views": 732741,
       "kategori": "Gaming",
-      "contoh": "DAY 57 (2) MARATHON ROAD TO 1000 IMMORTAL, SEMANGAT!!",
+      "contoh": "DAY 58 (2) MARATHON ROAD TO 1000 IMMORTAL, SEMANGAT!!",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
     },
     {
-      "nama": "yb",
-      "channel_id": "UCCuzDCoI3EUOo_nhCj4noSw",
+      "nama": "Billy Samuel",
+      "channel_id": "UC9vKBg57CQ0jjZtaPsXBL6w",
       "jumlah": 1,
-      "views": 380823,
+      "views": 524553,
       "kategori": "Gaming",
-      "contoh": "So Good Dark System Derby Lanjutan Surabaya",
+      "contoh": "JANGAN Kasih UPIN IPIN MAKAN AYAM GORENG JAM 3 PAGI.. - Malam Sama Kembar",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
@@ -92,21 +92,10 @@
   ],
   "kreator_hiburan_trending": [
     {
-      "nama": "Jett and Lyra",
-      "channel_id": "UC_SxfRItIRLqUzxbbKtlQQg",
-      "jumlah": 2,
-      "views": 225477142,
-      "kategori": "Hiburan",
-      "contoh": "He Fell Into the COUCH… and Found a SECRET WORLD! 😱",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "en"
-    },
-    {
       "nama": "Degree Editz ",
       "channel_id": "UCnsc6duQ_gtSBJq8WAe12RA",
       "jumlah": 2,
-      "views": 220556136,
+      "views": 222443898,
       "kategori": "Hiburan",
       "contoh": "She Thought It Was The End 😂🔥",
       "streamer": false,
@@ -117,7 +106,7 @@
       "nama": "Paleaae Faster",
       "channel_id": "UCoLENgpy7QpYVRDrcEsXJpA",
       "jumlah": 2,
-      "views": 127085646,
+      "views": 134024760,
       "kategori": "Hiburan",
       "contoh": "#funny #comedy #parenting #memes",
       "streamer": false,
@@ -125,32 +114,10 @@
       "bahasa": "en"
     },
     {
-      "nama": "Artisan Farmer",
-      "channel_id": "UCHlza3i49ChpfbZDCXDmelg",
-      "jumlah": 2,
-      "views": 43026326,
-      "kategori": "Hiburan",
-      "contoh": "Mereka Berani Macam-Macam dengan Murid Favorit Gurunya 💀",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Adam Hidayat",
-      "channel_id": "UCy9vIXQKi6VvvUWg4icClnA",
-      "jumlah": 2,
-      "views": 40041632,
-      "kategori": "Hiburan",
-      "contoh": "MOA AKHIRNYA SAMPERIN AZKA BUAT MINTA KENALAN❗️TAPI AZKANYA NOLAK MOA😱",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
       "nama": "By Alan S",
       "channel_id": "UCSmg4PgB6jwumu0T7TwaKmg",
       "jumlah": 2,
-      "views": 35678902,
+      "views": 37339756,
       "kategori": "Hiburan",
       "contoh": "Anak Ini Merasa Dirinya Pemerani❗🤣 #shorts",
       "streamer": false,
@@ -161,7 +128,7 @@
       "nama": "KITZVE",
       "channel_id": "UCsG8TheOeU2yca5dfu9EzZw",
       "jumlah": 2,
-      "views": 33289262,
+      "views": 36151128,
       "kategori": "Hiburan",
       "contoh": "Ternyata penyebabnya sudah diamankan😅",
       "streamer": false,
@@ -169,12 +136,45 @@
       "bahasa": "zx"
     },
     {
+      "nama": "Artisan Farmer",
+      "channel_id": "UCHlza3i49ChpfbZDCXDmelg",
+      "jumlah": 2,
+      "views": 31722900,
+      "kategori": "Hiburan",
+      "contoh": "Lucunya Gadis Kecil Ini Bernyanyi \"Komando Latihan Pertempuran\" 🥺",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
       "nama": "KARIS NATALIA",
       "channel_id": "UCfDjJnbm5UgXgKXEhi1QbWQ",
       "jumlah": 2,
-      "views": 24434125,
+      "views": 25964774,
       "kategori": "Hiburan",
       "contoh": "Perang lumpur😂 knkarisnatalia #kiyukkiyuksemetun #funny #shorts #comedy",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Bang Rian Budi 89 - Air Gambut",
+      "channel_id": "UCH-pHpmD1txlokcmlDQsL9Q",
+      "jumlah": 2,
+      "views": 24032714,
+      "kategori": "Hiburan",
+      "contoh": "Rezeki anak soleh #airgambut #premanlontong #premanbarbar #kontenhiburan #ngakak",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Dhot Design",
+      "channel_id": "UCA_fIuIBkjjO5IfK50Iqs7w",
+      "jumlah": 2,
+      "views": 23889015,
+      "kategori": "Hiburan",
+      "contoh": "13 DETIK PART 7 - Dhot Design",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -182,35 +182,15 @@
   ],
   "topik_gaming": [
     "roblox",
+    "minecraft",
+    "ourastore",
+    "stm",
     "malam",
-    "mio",
-    "yuta",
-    "makan",
-    "paling"
+    "pmgc"
   ],
   "jumlah_video": 150,
   "teratas": [
     {
-      "id": "5Cqz6GZrAzA",
-      "judul": "Big Brother Fell Into a GIANT Pit… Then His Twins Joined Him! 🤣😳",
-      "channel": "Excited Bro",
-      "channel_id": "UCmBcV0lRSo0wkvowPSF9eJQ",
-      "kategori": "Komedi",
-      "live": false,
-      "bahasa": "en",
-      "views": 132335810
-    },
-    {
-      "id": "Gpn3lwE3rJo",
-      "judul": "He Fell Into the COUCH… and Found a SECRET WORLD! 😱",
-      "channel": "Jett and Lyra",
-      "channel_id": "UC_SxfRItIRLqUzxbbKtlQQg",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 112738571
-    },
-    {
       "id": "Gpn3lwE3rJo",
       "judul": "He Fell Into the COUCH… and Found a SECRET WORLD! 😱",
       "channel": "Jett and Lyra",
@@ -218,7 +198,7 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 112738571
+      "views": 112804590
     },
     {
       "id": "PfFIPDvhRTc",
@@ -228,7 +208,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 110278068
+      "views": 111221949
     },
     {
       "id": "PfFIPDvhRTc",
@@ -238,7 +218,7 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 110278068
+      "views": 111221949
     },
     {
       "id": "mLIpR7VBCRc",
@@ -248,17 +228,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 90990176
-    },
-    {
-      "id": "yqR1JxNPTWg",
-      "judul": "This Boy Was Raised Right ❤️",
-      "channel": "Mindova",
-      "channel_id": "UCZgQl6BKdSbUuJTn5zqKWCQ",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 77630652
+      "views": 91040798
     },
     {
       "id": "Y39JLAG061I",
@@ -268,7 +238,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 63542823
+      "views": 67012380
     },
     {
       "id": "Y39JLAG061I",
@@ -278,7 +248,7 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 63542823
+      "views": 67012380
     },
     {
       "id": "N1zD__r85zc",
@@ -288,7 +258,37 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "id",
-      "views": 49697860
+      "views": 53902492
+    },
+    {
+      "id": "ZqS_ofBQOCM",
+      "judul": "Mereka Berani Macam-Macam dengan Murid Favorit Gurunya 💀",
+      "channel": "Artisan Farmer",
+      "channel_id": "UCHlza3i49ChpfbZDCXDmelg",
+      "kategori": "Komedi",
+      "live": false,
+      "bahasa": "id",
+      "views": 22326508
+    },
+    {
+      "id": "bX-oyoD1AgA",
+      "judul": "Anak Ini Merasa Dirinya Pemerani❗🤣 #shorts",
+      "channel": "By Alan S",
+      "channel_id": "UCSmg4PgB6jwumu0T7TwaKmg",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "id",
+      "views": 18669878
+    },
+    {
+      "id": "bX-oyoD1AgA",
+      "judul": "Anak Ini Merasa Dirinya Pemerani❗🤣 #shorts",
+      "channel": "By Alan S",
+      "channel_id": "UCSmg4PgB6jwumu0T7TwaKmg",
+      "kategori": "Komedi",
+      "live": false,
+      "bahasa": "id",
+      "views": 18669878
     }
   ]
 }
