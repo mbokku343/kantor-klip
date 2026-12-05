@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "C0gr33to9ks",
-      "streamer": "Brando Chill Games",
-      "judul": "AKHIRNYA GTA VI REVIEW, TIERLIST, DAN MINDSET",
-      "url": "https://www.youtube.com/watch?v=C0gr33to9ks",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-04T06:04:53+00:00",
-      "ditemukan": "2026-12-04T06:10:57Z",
-      "status": "baru"
-    },
-    {
       "id": "8nozYON6yTs",
       "streamer": "Luthfi Halimawan",
       "judul": "IRL LAUNCHING PARFUM POIEMA OF TRIUMPH BARENG O2H",
@@ -574,6 +563,17 @@
       "bahasa": "en",
       "terbit": "2026-12-05T00:59:34+00:00",
       "ditemukan": "2026-12-05T03:09:15Z",
+      "status": "baru"
+    },
+    {
+      "id": "Gc6MwOFeKCc",
+      "streamer": "Rakai",
+      "judul": "I Took Reece Ice Skating 😍🥶!",
+      "url": "https://www.youtube.com/watch?v=Gc6MwOFeKCc",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-05T03:24:59+00:00",
+      "ditemukan": "2026-12-05T04:14:21Z",
       "status": "baru"
     },
     {
@@ -909,8 +909,6 @@
     }
   ],
   "terlihat": {
-    "iuyjr8PGHh4": "2026-11-22T20:49:37+00:00",
-    "wNYpShkSaXg": "2026-11-22T21:00:07+00:00",
     "WIXggrXw2AE": "2026-11-22T21:28:31+00:00",
     "WzbTJ4eRwCk": "2026-11-22T21:49:46+00:00",
     "izXcd-bU72k": "2026-11-22T22:05:59+00:00",
@@ -1308,6 +1306,8 @@
     "1_5H-3HWkuw": "2026-12-05T00:16:21+00:00",
     "LJZFbsJjaE4": "2026-12-05T00:31:46+00:00",
     "QnL-X3EAUMg": "2026-12-05T00:32:57+00:00",
-    "eMliVqno-qs": "2026-12-05T00:59:34+00:00"
+    "eMliVqno-qs": "2026-12-05T00:59:34+00:00",
+    "tsQ7q1bGtbA": "2026-12-05T03:06:10+00:00",
+    "Gc6MwOFeKCc": "2026-12-05T03:24:59+00:00"
   }
 }
