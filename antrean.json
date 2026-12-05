@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "eAhD-m-CprM",
-      "streamer": "Slebew Gaming",
-      "judul": "TAMAT HARI INI GTA 6 GA OFFSTREAM SAMPE TAMAT",
-      "url": "https://www.youtube.com/watch?v=eAhD-m-CprM",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-04T13:55:45+00:00",
-      "ditemukan": "2026-12-04T15:19:33Z",
-      "status": "baru"
-    },
-    {
-      "id": "O-MmaAzzfgQ",
-      "streamer": "Nastasia Deline",
-      "judul": "PUBGM FLASH CREATOR RUMBLE DAY 1 #FLASHCREATORRUMBLE #OURASTORE",
-      "url": "https://www.youtube.com/watch?v=O-MmaAzzfgQ",
-      "format": "face916",
-      "bahasa": null,
-      "terbit": "2026-12-04T14:09:53+00:00",
-      "ditemukan": "2026-12-05T09:01:31Z",
-      "status": "baru"
-    },
-    {
       "id": "VmTdVGnxFVc",
       "streamer": "DeanKT",
       "judul": "AKU MENCURI TANK DAN JADI BUR*NAN BINTANG 6.. GTA 6",
@@ -574,6 +552,28 @@
       "bahasa": "en",
       "terbit": "2026-12-05T17:41:16+00:00",
       "ditemukan": "2026-12-05T19:01:38Z",
+      "status": "baru"
+    },
+    {
+      "id": "0TGLrGv8yMQ",
+      "streamer": "Kai Cenat",
+      "judul": "Kai Cenat Reacts To The Drake Concert in Fortnite!",
+      "url": "https://www.youtube.com/watch?v=0TGLrGv8yMQ",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-05T21:13:00+00:00",
+      "ditemukan": "2026-12-05T21:55:41Z",
+      "status": "baru"
+    },
+    {
+      "id": "OcMxgOzy4QM",
+      "streamer": "Slebew Gaming",
+      "judul": "YOK SUBUH SUBUH GTA 6",
+      "url": "https://www.youtube.com/watch?v=OcMxgOzy4QM",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-05T21:46:01+00:00",
+      "ditemukan": "2026-12-05T21:55:41Z",
       "status": "baru"
     },
     {
@@ -909,9 +909,6 @@
     }
   ],
   "terlihat": {
-    "i-llK5NkV_I": "2026-11-23T20:54:47+00:00",
-    "zQYE6iPi2r0": "2026-11-23T21:00:05+00:00",
-    "4a3M-cp1wFc": "2026-11-23T21:52:59+00:00",
     "x0ycddb1x2o": "2026-11-23T22:55:15+00:00",
     "s4GzoVYQiGY": "2026-11-23T23:08:51+00:00",
     "lKDcqzW4Dhs": "2026-11-24T01:07:58+00:00",
@@ -1308,6 +1305,9 @@
     "E75kAFBuAyk": "2026-12-05T17:20:23+00:00",
     "zJDn-23q0IU": "2026-12-05T17:20:54+00:00",
     "bqDV0zm5VMc": "2026-12-05T17:41:16+00:00",
-    "6wR6ysMAahE": "2026-12-05T19:00:03+00:00"
+    "6wR6ysMAahE": "2026-12-05T19:00:03+00:00",
+    "RbCmkIgDmv4": "2026-12-05T21:00:03+00:00",
+    "0TGLrGv8yMQ": "2026-12-05T21:13:00+00:00",
+    "OcMxgOzy4QM": "2026-12-05T21:46:01+00:00"
   }
 }
