@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "8nh1IInkYas",
-      "streamer": "Fanum",
-      "judul": "DAY 5 😈 GTA 6 😈 65% 😈 EVERYTHING FOR TOMAS 😈 2 STREAMS. 1 DAY 😈 WANUM 😈 WTLS 😈 TROUPE 😈 OMG 😈",
-      "url": "https://www.youtube.com/watch?v=8nh1IInkYas",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-04T12:54:30+00:00",
-      "ditemukan": "2026-12-04T13:35:12Z",
-      "status": "baru"
-    },
-    {
       "id": "oJg8cW414L8",
       "streamer": "Fanum",
       "judul": "DAY 5.5 🚨 GTA 6 🚨 70% 🚨 EVERYTHING FOR TOMAS 🚨 2 STREAMS. 1 DAY 🚨 WANUM 🚨 WTLS 🚨 TROUPE 🚨 OMG 🚨",
@@ -574,6 +563,17 @@
       "bahasa": "id",
       "terbit": "2026-12-05T13:00:35+00:00",
       "ditemukan": "2026-12-05T13:13:43Z",
+      "status": "baru"
+    },
+    {
+      "id": "HyHwj6t3zgc",
+      "streamer": "Rakai",
+      "judul": "Rakai & Reece Sleep Over (FULL STREAM)",
+      "url": "https://www.youtube.com/watch?v=HyHwj6t3zgc",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-05T14:00:23+00:00",
+      "ditemukan": "2026-12-05T14:19:05Z",
       "status": "baru"
     },
     {
@@ -909,7 +909,6 @@
     }
   ],
   "terlihat": {
-    "z6sBvvg_004": "2026-11-23T17:01:03+00:00",
     "FbEq6aQSI_o": "2026-11-23T17:33:51+00:00",
     "KRFir6TZZqM": "2026-11-23T17:39:15+00:00",
     "48Z07WHviAY": "2026-11-23T17:41:11+00:00",
@@ -1308,6 +1307,7 @@
     "VfINpHHm0AE": "2026-12-05T11:48:01+00:00",
     "TyMiaAuNyJI": "2026-12-05T12:10:56+00:00",
     "QRIxitJC0MQ": "2026-12-05T12:28:19+00:00",
-    "1i2L9v9m6LM": "2026-12-05T13:00:35+00:00"
+    "1i2L9v9m6LM": "2026-12-05T13:00:35+00:00",
+    "HyHwj6t3zgc": "2026-12-05T14:00:23+00:00"
   }
 }
