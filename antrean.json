@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "KPjqq9isggA",
-      "streamer": "Fanum",
-      "judul": "🟢 GTA 6 EARLY PLAYTHROUGH 🟢 OMG 🟢 ITS FINALLY HERE 🟢 DAY 1 🟢 LETS GO 🟢 AHHHHHH 🟢",
-      "url": "https://www.youtube.com/watch?v=KPjqq9isggA",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-04T10:03:28+00:00",
-      "ditemukan": "2026-12-04T11:08:32Z",
-      "status": "baru"
-    },
-    {
       "id": "s3GS5_AE7UM",
       "streamer": "Fanum",
       "judul": "GTA 6 🍒 DAY 2 🍒 FREE GTA 6 CODES 🍒 JASON 🍒 LUCIA 🍒 OMG 🍒 WE OUTSIDE 🍒 @FanumGaming",
@@ -409,6 +398,17 @@
       "bahasa": null,
       "terbit": "2026-12-04T13:55:45+00:00",
       "ditemukan": "2026-12-04T15:19:33Z",
+      "status": "baru"
+    },
+    {
+      "id": "O-MmaAzzfgQ",
+      "streamer": "Nastasia Deline",
+      "judul": "PUBGM FLASH CREATOR RUMBLE DAY 1 #FLASHCREATORRUMBLE #OURASTORE",
+      "url": "https://www.youtube.com/watch?v=O-MmaAzzfgQ",
+      "format": "face916",
+      "bahasa": null,
+      "terbit": "2026-12-04T14:09:53+00:00",
+      "ditemukan": "2026-12-05T09:01:31Z",
       "status": "baru"
     },
     {
@@ -909,7 +909,6 @@
     }
   ],
   "terlihat": {
-    "087Oxjczt6I": "2026-11-23T05:24:45+00:00",
     "IOf_PwXaAzg": "2026-11-23T05:40:18+00:00",
     "zi5NbJX2190": "2026-11-23T13:47:02+00:00",
     "4qT3bf9iKv0": "2026-11-23T14:53:53+00:00",
@@ -1287,6 +1286,7 @@
     "6MUFz18fJUY": "2026-12-04T13:19:49+00:00",
     "hWT01rl8BlA": "2026-12-04T13:47:25+00:00",
     "eAhD-m-CprM": "2026-12-04T13:55:45+00:00",
+    "O-MmaAzzfgQ": "2026-12-04T14:09:53+00:00",
     "VmTdVGnxFVc": "2026-12-04T15:27:21+00:00",
     "7Ilv_Fsmrzw": "2026-12-04T16:43:49+00:00",
     "G_49RbExpBU": "2026-12-04T16:54:02+00:00",
