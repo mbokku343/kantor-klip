@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "oJg8cW414L8",
-      "streamer": "Fanum",
-      "judul": "DAY 5.5 🚨 GTA 6 🚨 70% 🚨 EVERYTHING FOR TOMAS 🚨 2 STREAMS. 1 DAY 🚨 WANUM 🚨 WTLS 🚨 TROUPE 🚨 OMG 🚨",
-      "url": "https://www.youtube.com/watch?v=oJg8cW414L8",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-04T12:54:52+00:00",
-      "ditemukan": "2026-12-04T13:35:12Z",
-      "status": "baru"
-    },
-    {
-      "id": "93aBbSh1FxQ",
-      "streamer": "Yurika Roblox",
-      "judul": "live main bareng tamatin semua map horror roblox bantu tamatin ya guys #roblox #shorts  #horror",
-      "url": "https://www.youtube.com/watch?v=93aBbSh1FxQ",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-04T13:03:15+00:00",
-      "ditemukan": "2026-12-04T13:35:13Z",
-      "status": "baru"
-    },
-    {
       "id": "QreiUJxNReU",
       "streamer": "Fanum",
       "judul": "E4T 🌴 CHAPTER 4 🌴 74% 🌴 WANUM 🌴 JASON LOSING WEIGHT ARC 🌴 OMG 🌴",
@@ -574,6 +552,28 @@
       "bahasa": "en",
       "terbit": "2026-12-05T14:00:23+00:00",
       "ditemukan": "2026-12-05T14:19:05Z",
+      "status": "baru"
+    },
+    {
+      "id": "6T1MkAtOQZ0",
+      "streamer": "Nastasia Deline",
+      "judul": "PUBGM FLASH CREATOR RUMBLE DAY 1 #FLASHCREATORRUMBLE #OURASTORE",
+      "url": "https://www.youtube.com/watch?v=6T1MkAtOQZ0",
+      "format": "face916",
+      "bahasa": null,
+      "terbit": "2026-12-05T15:25:17+00:00",
+      "ditemukan": "2026-12-05T15:55:53Z",
+      "status": "baru"
+    },
+    {
+      "id": "xnONOwymhME",
+      "streamer": "DeanKT",
+      "judul": "AKHIRNYA LAUNCHING PARFUME VELIXIR X 4 KAGE - DEANKT VLOG",
+      "url": "https://www.youtube.com/watch?v=xnONOwymhME",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-05T15:25:58+00:00",
+      "ditemukan": "2026-12-05T15:55:53Z",
       "status": "baru"
     },
     {
@@ -909,8 +909,6 @@
     }
   ],
   "terlihat": {
-    "FbEq6aQSI_o": "2026-11-23T17:33:51+00:00",
-    "KRFir6TZZqM": "2026-11-23T17:39:15+00:00",
     "48Z07WHviAY": "2026-11-23T17:41:11+00:00",
     "6WtDco-LeDY": "2026-11-23T17:50:02+00:00",
     "MD36rGqxh4o": "2026-11-23T19:00:00+00:00",
@@ -1308,6 +1306,8 @@
     "TyMiaAuNyJI": "2026-12-05T12:10:56+00:00",
     "QRIxitJC0MQ": "2026-12-05T12:28:19+00:00",
     "1i2L9v9m6LM": "2026-12-05T13:00:35+00:00",
-    "HyHwj6t3zgc": "2026-12-05T14:00:23+00:00"
+    "HyHwj6t3zgc": "2026-12-05T14:00:23+00:00",
+    "6T1MkAtOQZ0": "2026-12-05T15:25:17+00:00",
+    "xnONOwymhME": "2026-12-05T15:25:58+00:00"
   }
 }
