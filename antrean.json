@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "5m3n_tt0I4Q",
-      "streamer": "Slebew Gaming",
-      "judul": "EASTER EGG GTA 6 JASON DI SIKSA DI NERAKA",
-      "url": "https://www.youtube.com/watch?v=5m3n_tt0I4Q",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-04T00:59:29+00:00",
-      "ditemukan": "2026-12-04T02:26:50Z",
-      "status": "baru"
-    },
-    {
       "id": "C0gr33to9ks",
       "streamer": "Brando Chill Games",
       "judul": "AKHIRNYA GTA VI REVIEW, TIERLIST, DAN MINDSET",
@@ -574,6 +563,17 @@
       "bahasa": "en",
       "terbit": "2026-12-05T00:16:21+00:00",
       "ditemukan": "2026-12-05T01:35:09Z",
+      "status": "baru"
+    },
+    {
+      "id": "eMliVqno-qs",
+      "streamer": "Agent 00",
+      "judul": "LATE STREAM + PIZZA HUT v PAPA JOHN'S v DOMINOES + REACTS + GTA SILENT ROBBERIES",
+      "url": "https://www.youtube.com/watch?v=eMliVqno-qs",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-05T00:59:34+00:00",
+      "ditemukan": "2026-12-05T03:09:15Z",
       "status": "baru"
     },
     {
@@ -909,8 +909,6 @@
     }
   ],
   "terlihat": {
-    "q1jR850CE_o": "2026-11-22T18:51:45+00:00",
-    "friwdO_FIb0": "2026-11-22T19:00:33+00:00",
     "iuyjr8PGHh4": "2026-11-22T20:49:37+00:00",
     "wNYpShkSaXg": "2026-11-22T21:00:07+00:00",
     "WIXggrXw2AE": "2026-11-22T21:28:31+00:00",
@@ -1232,6 +1230,7 @@
     "oU6kClvLPm8": "2026-12-03T02:40:52+00:00",
     "eoY_8EhAKUI": "2026-12-03T03:27:29+00:00",
     "Qf795JHM2w8": "2026-12-03T04:21:50+00:00",
+    "lTHxpvz71Uk": "2026-12-03T04:41:38+00:00",
     "Vtl3qGbBxB8": "2026-12-03T04:54:46+00:00",
     "QaQsmpShNPQ": "2026-12-03T08:31:13+00:00",
     "ezLYBqd0N3w": "2026-12-03T10:48:53+00:00",
@@ -1308,6 +1307,7 @@
     "LRUhaD6KMMs": "2026-12-05T00:11:02+00:00",
     "1_5H-3HWkuw": "2026-12-05T00:16:21+00:00",
     "LJZFbsJjaE4": "2026-12-05T00:31:46+00:00",
-    "QnL-X3EAUMg": "2026-12-05T00:32:57+00:00"
+    "QnL-X3EAUMg": "2026-12-05T00:32:57+00:00",
+    "eMliVqno-qs": "2026-12-05T00:59:34+00:00"
   }
 }
