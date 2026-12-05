@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "QreiUJxNReU",
-      "streamer": "Fanum",
-      "judul": "E4T 🌴 CHAPTER 4 🌴 74% 🌴 WANUM 🌴 JASON LOSING WEIGHT ARC 🌴 OMG 🌴",
-      "url": "https://www.youtube.com/watch?v=QreiUJxNReU",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-04T13:13:10+00:00",
-      "ditemukan": "2026-12-04T13:35:12Z",
-      "status": "baru"
-    },
-    {
       "id": "6MUFz18fJUY",
       "streamer": "Fanum",
       "judul": "HAPPY TROUPESGIVING 💚 🧪 GREAT EATS 💚 🧪 WE EAT GOOD TODAY 💚 🧪 OMG 💚 🧪 W 💚 🧪 TROUPE 💚 🧪 WAT WE DOING 💚",
@@ -574,6 +563,17 @@
       "bahasa": "id",
       "terbit": "2026-12-05T15:25:58+00:00",
       "ditemukan": "2026-12-05T15:55:53Z",
+      "status": "baru"
+    },
+    {
+      "id": "pDTxvd6JR08",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=pDTxvd6JR08",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-05T16:36:27+00:00",
+      "ditemukan": "2026-12-05T16:58:43Z",
       "status": "baru"
     },
     {
@@ -909,7 +909,6 @@
     }
   ],
   "terlihat": {
-    "48Z07WHviAY": "2026-11-23T17:41:11+00:00",
     "6WtDco-LeDY": "2026-11-23T17:50:02+00:00",
     "MD36rGqxh4o": "2026-11-23T19:00:00+00:00",
     "MfhWWtOQ9_U": "2026-11-23T19:55:50+00:00",
@@ -1308,6 +1307,7 @@
     "1i2L9v9m6LM": "2026-12-05T13:00:35+00:00",
     "HyHwj6t3zgc": "2026-12-05T14:00:23+00:00",
     "6T1MkAtOQZ0": "2026-12-05T15:25:17+00:00",
-    "xnONOwymhME": "2026-12-05T15:25:58+00:00"
+    "xnONOwymhME": "2026-12-05T15:25:58+00:00",
+    "pDTxvd6JR08": "2026-12-05T16:36:27+00:00"
   }
 }
