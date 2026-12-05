@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "8nozYON6yTs",
-      "streamer": "Luthfi Halimawan",
-      "judul": "IRL LAUNCHING PARFUM POIEMA OF TRIUMPH BARENG O2H",
-      "url": "https://www.youtube.com/watch?v=8nozYON6yTs",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-04T08:58:36+00:00",
-      "ditemukan": "2026-12-04T13:35:12Z",
-      "status": "baru"
-    },
-    {
-      "id": "fliXiEBMRcM",
-      "streamer": "Fanum",
-      "judul": "🟢 GTA 6 EARLY PLAYTHROUGH 🟢 OMG 🟢 ITS FINALLY HERE 🟢 DAY 1 🟢 LETS GO 🟢 AHHHHHH 🟢",
-      "url": "https://www.youtube.com/watch?v=fliXiEBMRcM",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-04T10:03:17+00:00",
-      "ditemukan": "2026-12-04T11:08:32Z",
-      "status": "baru"
-    },
-    {
       "id": "KPjqq9isggA",
       "streamer": "Fanum",
       "judul": "🟢 GTA 6 EARLY PLAYTHROUGH 🟢 OMG 🟢 ITS FINALLY HERE 🟢 DAY 1 🟢 LETS GO 🟢 AHHHHHH 🟢",
@@ -574,6 +552,28 @@
       "bahasa": "en",
       "terbit": "2026-12-05T03:24:59+00:00",
       "ditemukan": "2026-12-05T04:14:21Z",
+      "status": "baru"
+    },
+    {
+      "id": "Ggr2zJUBXX4",
+      "streamer": "Rakai",
+      "judul": "We Got Matching Tattoos.. 👀",
+      "url": "https://www.youtube.com/watch?v=Ggr2zJUBXX4",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-05T06:07:39+00:00",
+      "ditemukan": "2026-12-05T07:31:28Z",
+      "status": "baru"
+    },
+    {
+      "id": "LxABf1QZeHo",
+      "streamer": "Rakai",
+      "judul": "I Did Couples Yoga With Reece 😂🔥!",
+      "url": "https://www.youtube.com/watch?v=LxABf1QZeHo",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-05T06:28:52+00:00",
+      "ditemukan": "2026-12-05T07:31:28Z",
       "status": "baru"
     },
     {
@@ -909,8 +909,6 @@
     }
   ],
   "terlihat": {
-    "izXcd-bU72k": "2026-11-22T22:05:59+00:00",
-    "2pc-LzG6Ol8": "2026-11-22T23:16:04+00:00",
     "087Oxjczt6I": "2026-11-23T05:24:45+00:00",
     "IOf_PwXaAzg": "2026-11-23T05:40:18+00:00",
     "zi5NbJX2190": "2026-11-23T13:47:02+00:00",
@@ -1308,6 +1306,8 @@
     "tsQ7q1bGtbA": "2026-12-05T03:06:10+00:00",
     "Gc6MwOFeKCc": "2026-12-05T03:24:59+00:00",
     "OyxRjQT1Y1k": "2026-12-05T05:00:03+00:00",
-    "5DTfPmvPw5g": "2026-12-05T05:09:13+00:00"
+    "5DTfPmvPw5g": "2026-12-05T05:09:13+00:00",
+    "Ggr2zJUBXX4": "2026-12-05T06:07:39+00:00",
+    "LxABf1QZeHo": "2026-12-05T06:28:52+00:00"
   }
 }
