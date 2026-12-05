@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "6MUFz18fJUY",
-      "streamer": "Fanum",
-      "judul": "HAPPY TROUPESGIVING 💚 🧪 GREAT EATS 💚 🧪 WE EAT GOOD TODAY 💚 🧪 OMG 💚 🧪 W 💚 🧪 TROUPE 💚 🧪 WAT WE DOING 💚",
-      "url": "https://www.youtube.com/watch?v=6MUFz18fJUY",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-04T13:19:49+00:00",
-      "ditemukan": "2026-12-04T13:35:12Z",
-      "status": "baru"
-    },
-    {
       "id": "eAhD-m-CprM",
       "streamer": "Slebew Gaming",
       "judul": "TAMAT HARI INI GTA 6 GA OFFSTREAM SAMPE TAMAT",
@@ -574,6 +563,17 @@
       "bahasa": "id",
       "terbit": "2026-12-05T16:36:27+00:00",
       "ditemukan": "2026-12-05T16:58:43Z",
+      "status": "baru"
+    },
+    {
+      "id": "bqDV0zm5VMc",
+      "streamer": "Agent 00",
+      "judul": "The Downfall of Sneaker Resellers..",
+      "url": "https://www.youtube.com/watch?v=bqDV0zm5VMc",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-05T17:41:16+00:00",
+      "ditemukan": "2026-12-05T19:01:38Z",
       "status": "baru"
     },
     {
@@ -909,7 +909,6 @@
     }
   ],
   "terlihat": {
-    "N0cCKGNK0kY": "2026-11-23T20:16:44+00:00",
     "z0ZsmV5fkqw": "2026-11-23T20:39:35+00:00",
     "i-llK5NkV_I": "2026-11-23T20:54:47+00:00",
     "zQYE6iPi2r0": "2026-11-23T21:00:05+00:00",
@@ -1308,6 +1307,7 @@
     "bIqQW267b-0": "2026-12-05T17:17:39+00:00",
     "9BbSomIWkr4": "2026-12-05T17:18:14+00:00",
     "E75kAFBuAyk": "2026-12-05T17:20:23+00:00",
-    "zJDn-23q0IU": "2026-12-05T17:20:54+00:00"
+    "zJDn-23q0IU": "2026-12-05T17:20:54+00:00",
+    "bqDV0zm5VMc": "2026-12-05T17:41:16+00:00"
   }
 }
