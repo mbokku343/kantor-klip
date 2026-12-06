@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "Gc6MwOFeKCc",
-      "streamer": "Rakai",
-      "judul": "I Took Reece Ice Skating 😍🥶!",
-      "url": "https://www.youtube.com/watch?v=Gc6MwOFeKCc",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-05T03:24:59+00:00",
-      "ditemukan": "2026-12-05T04:14:21Z",
-      "status": "baru"
-    },
-    {
       "id": "Ggr2zJUBXX4",
       "streamer": "Rakai",
       "judul": "We Got Matching Tattoos.. 👀",
@@ -552,6 +541,17 @@
       "bahasa": "en",
       "terbit": "2026-12-06T02:37:16+00:00",
       "ditemukan": "2026-12-06T02:59:29Z",
+      "status": "baru"
+    },
+    {
+      "id": "i0CVvKuBvVM",
+      "streamer": "Antarixa",
+      "judul": "Throw Banana For Monkeys",
+      "url": "https://www.youtube.com/watch?v=i0CVvKuBvVM",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-06T06:23:48+00:00",
+      "ditemukan": "2026-12-06T07:22:01Z",
       "status": "baru"
     },
     {
@@ -911,9 +911,6 @@
     }
   ],
   "terlihat": {
-    "UphQzts1Mq0": "2026-11-24T21:00:39+00:00",
-    "91c96JtcIFg": "2026-11-24T22:36:16+00:00",
-    "j0gt1NNeGpk": "2026-11-24T22:55:04+00:00",
     "skp9S4RZ8iM": "2026-11-24T23:04:32+00:00",
     "Hcg067atjCU": "2026-11-25T01:11:51+00:00",
     "FrUdOBbWeh8": "2026-11-25T03:40:07+00:00",
@@ -1310,6 +1307,9 @@
     "ilOHzLMN1HI": "2026-12-06T04:25:02+00:00",
     "ArGS_TkQvxw": "2026-12-06T04:27:10+00:00",
     "gdMF0gp9Rq8": "2026-12-06T05:00:25+00:00",
-    "6oooA1w_eiM": "2026-12-06T05:00:53+00:00"
+    "6oooA1w_eiM": "2026-12-06T05:00:53+00:00",
+    "Rv21ew4x2dI": "2026-12-06T06:11:44+00:00",
+    "i0CVvKuBvVM": "2026-12-06T06:23:48+00:00",
+    "9y4lgi_7h1E": "2026-12-06T06:56:27+00:00"
   }
 }
