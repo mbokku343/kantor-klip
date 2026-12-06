@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "pDTxvd6JR08",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=pDTxvd6JR08",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-05T16:36:27+00:00",
-      "ditemukan": "2026-12-05T16:58:43Z",
-      "status": "baru"
-    },
-    {
-      "id": "bqDV0zm5VMc",
-      "streamer": "Agent 00",
-      "judul": "The Downfall of Sneaker Resellers..",
-      "url": "https://www.youtube.com/watch?v=bqDV0zm5VMc",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-05T17:41:16+00:00",
-      "ditemukan": "2026-12-05T19:01:38Z",
-      "status": "baru"
-    },
-    {
       "id": "0TGLrGv8yMQ",
       "streamer": "Kai Cenat",
       "judul": "Kai Cenat Reacts To The Drake Concert in Fortnite!",
@@ -519,6 +497,28 @@
       "bahasa": "en",
       "terbit": "2026-12-06T17:10:16+00:00",
       "ditemukan": "2026-12-06T17:54:17Z",
+      "status": "baru"
+    },
+    {
+      "id": "ScDvx60D37s",
+      "streamer": "Slebew Gaming",
+      "judul": "Salinan dari LIVE GTA 6 98% OTW ENDING",
+      "url": "https://www.youtube.com/watch?v=ScDvx60D37s",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-06T19:01:30+00:00",
+      "ditemukan": "2026-12-06T20:01:40Z",
+      "status": "baru"
+    },
+    {
+      "id": "0zrrW69-UgQ",
+      "streamer": "Slebew Gaming",
+      "judul": "Salinan dari LIVE GTA 6 98% OTW ENDING",
+      "url": "https://www.youtube.com/watch?v=0zrrW69-UgQ",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-06T19:01:48+00:00",
+      "ditemukan": "2026-12-06T20:01:40Z",
       "status": "baru"
     },
     {
@@ -914,9 +914,6 @@
     }
   ],
   "terlihat": {
-    "5m-Xi8lgvWY": "2026-11-25T17:21:07+00:00",
-    "yRSbVKkCd1o": "2026-11-25T18:00:22+00:00",
-    "xTYS4fR9wJ4": "2026-11-25T18:15:36+00:00",
     "txZL1L58C9o": "2026-11-25T18:21:31+00:00",
     "weR5DbxzehE": "2026-11-25T19:00:28+00:00",
     "wNxaU5bguVI": "2026-11-25T19:19:58+00:00",
@@ -1313,6 +1310,9 @@
     "nCrAwu1DVkk": "2026-12-06T16:07:06+00:00",
     "2bmPBA2ePjY": "2026-12-06T16:45:07+00:00",
     "QpdRWzfWpL8": "2026-12-06T17:10:16+00:00",
-    "KjE5GwBGSmU": "2026-12-06T17:23:14+00:00"
+    "KjE5GwBGSmU": "2026-12-06T17:23:14+00:00",
+    "xlHj8qNg6BM": "2026-12-06T19:00:03+00:00",
+    "ScDvx60D37s": "2026-12-06T19:01:30+00:00",
+    "0zrrW69-UgQ": "2026-12-06T19:01:48+00:00"
   }
 }
