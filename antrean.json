@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "J2ZSed4Gh4Q",
-      "streamer": "Antarixa",
-      "judul": "SNIPER FOR ANIMAL #3",
-      "url": "https://www.youtube.com/watch?v=J2ZSed4Gh4Q",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-05T08:02:04+00:00",
-      "ditemukan": "2026-12-05T23:52:14Z",
-      "status": "baru"
-    },
-    {
       "id": "hxaKPLtFy5o",
       "streamer": "Antarixa",
       "judul": "LANGSUNG SAJA MABAR KICK A LUCKY BLOCK!!",
@@ -541,6 +530,17 @@
       "bahasa": "id",
       "terbit": "2026-12-06T08:31:08+00:00",
       "ditemukan": "2026-12-06T09:00:06Z",
+      "status": "baru"
+    },
+    {
+      "id": "Jo7XatBiScA",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=Jo7XatBiScA",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-06T11:42:33+00:00",
+      "ditemukan": "2026-12-06T11:56:49Z",
       "status": "baru"
     },
     {
@@ -912,8 +912,6 @@
     }
   ],
   "terlihat": {
-    "ix_wW1cjwPQ": "2026-11-25T04:20:34+00:00",
-    "oFVX_CNqaEc": "2026-11-25T05:00:07+00:00",
     "0wwh4XTrHe8": "2026-11-25T05:20:21+00:00",
     "B6tWo2x0plQ": "2026-11-25T09:12:16+00:00",
     "Bm8PmWwBxu4": "2026-11-25T09:28:39+00:00",
@@ -1311,6 +1309,8 @@
     "9y4lgi_7h1E": "2026-12-06T06:56:27+00:00",
     "SvWmYA8DCLU": "2026-12-06T07:16:28+00:00",
     "qekprjHq5Jg": "2026-12-06T07:43:06+00:00",
-    "CUEelySxXn4": "2026-12-06T08:31:08+00:00"
+    "CUEelySxXn4": "2026-12-06T08:31:08+00:00",
+    "c-p1S2HHc-8": "2026-12-06T11:00:36+00:00",
+    "Jo7XatBiScA": "2026-12-06T11:42:33+00:00"
   }
 }
