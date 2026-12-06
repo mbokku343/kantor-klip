@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "Ggr2zJUBXX4",
-      "streamer": "Rakai",
-      "judul": "We Got Matching Tattoos.. 👀",
-      "url": "https://www.youtube.com/watch?v=Ggr2zJUBXX4",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-05T06:07:39+00:00",
-      "ditemukan": "2026-12-05T07:31:28Z",
-      "status": "baru"
-    },
-    {
-      "id": "LxABf1QZeHo",
-      "streamer": "Rakai",
-      "judul": "I Did Couples Yoga With Reece 😂🔥!",
-      "url": "https://www.youtube.com/watch?v=LxABf1QZeHo",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-05T06:28:52+00:00",
-      "ditemukan": "2026-12-05T07:31:28Z",
-      "status": "baru"
-    },
-    {
       "id": "J2ZSed4Gh4Q",
       "streamer": "Antarixa",
       "judul": "SNIPER FOR ANIMAL #3",
@@ -552,6 +530,17 @@
       "bahasa": "id",
       "terbit": "2026-12-06T06:23:48+00:00",
       "ditemukan": "2026-12-06T07:22:01Z",
+      "status": "baru"
+    },
+    {
+      "id": "CUEelySxXn4",
+      "streamer": "Antarixa",
+      "judul": "MALAM SAMA OPAH #9",
+      "url": "https://www.youtube.com/watch?v=CUEelySxXn4",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-06T08:31:08+00:00",
+      "ditemukan": "2026-12-06T09:00:06Z",
       "status": "baru"
     },
     {
@@ -908,12 +897,21 @@
       "ditemukan": "2026-12-06T05:13:25Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "SvWmYA8DCLU",
+      "streamer": "Windah Basudara",
+      "judul": "AKU KETIK TEMA INDONESIA APAPUN BISA MUNCUL DI GAME INI.... Survive Indonesia",
+      "url": "https://www.youtube.com/watch?v=SvWmYA8DCLU",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-06T07:16:28+00:00",
+      "ditemukan": "2026-12-06T09:00:00Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "skp9S4RZ8iM": "2026-11-24T23:04:32+00:00",
-    "Hcg067atjCU": "2026-11-25T01:11:51+00:00",
-    "FrUdOBbWeh8": "2026-11-25T03:40:07+00:00",
     "ix_wW1cjwPQ": "2026-11-25T04:20:34+00:00",
     "oFVX_CNqaEc": "2026-11-25T05:00:07+00:00",
     "0wwh4XTrHe8": "2026-11-25T05:20:21+00:00",
@@ -1310,6 +1308,9 @@
     "6oooA1w_eiM": "2026-12-06T05:00:53+00:00",
     "Rv21ew4x2dI": "2026-12-06T06:11:44+00:00",
     "i0CVvKuBvVM": "2026-12-06T06:23:48+00:00",
-    "9y4lgi_7h1E": "2026-12-06T06:56:27+00:00"
+    "9y4lgi_7h1E": "2026-12-06T06:56:27+00:00",
+    "SvWmYA8DCLU": "2026-12-06T07:16:28+00:00",
+    "qekprjHq5Jg": "2026-12-06T07:43:06+00:00",
+    "CUEelySxXn4": "2026-12-06T08:31:08+00:00"
   }
 }
