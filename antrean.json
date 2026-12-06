@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "1_5H-3HWkuw",
-      "streamer": "TheBurntPeanut",
-      "judul": "🔴LIVE | DEBAUCHERY & MAGIC | CLOAKZY X JOHN | PARTY GAMES | ROB RUN LATER | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=1_5H-3HWkuw",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-05T00:16:21+00:00",
-      "ditemukan": "2026-12-05T01:35:09Z",
-      "status": "baru"
-    },
-    {
-      "id": "eMliVqno-qs",
-      "streamer": "Agent 00",
-      "judul": "LATE STREAM + PIZZA HUT v PAPA JOHN'S v DOMINOES + REACTS + GTA SILENT ROBBERIES",
-      "url": "https://www.youtube.com/watch?v=eMliVqno-qs",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-05T00:59:34+00:00",
-      "ditemukan": "2026-12-05T03:09:15Z",
-      "status": "baru"
-    },
-    {
       "id": "Gc6MwOFeKCc",
       "streamer": "Rakai",
       "judul": "I Took Reece Ice Skating 😍🥶!",
@@ -906,13 +884,33 @@
       "ditemukan": "2026-12-04T09:21:56Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "ilOHzLMN1HI",
+      "streamer": "Windah Basudara",
+      "judul": "AKU MENCOBA JADI ORANG SUSAH.... Orang Susah Simulator | WNI",
+      "url": "https://www.youtube.com/watch?v=ilOHzLMN1HI",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-06T04:25:02+00:00",
+      "ditemukan": "2026-12-06T05:13:25Z",
+      "status": "baru",
+      "prioritas": true
+    },
+    {
+      "id": "ArGS_TkQvxw",
+      "streamer": "Windah Basudara",
+      "judul": "PAK MISRAN SEMANGAT CARI UANG BUAT BIAYA KULIAH AGUS.... Warung Life Simulator",
+      "url": "https://www.youtube.com/watch?v=ArGS_TkQvxw",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-06T04:27:10+00:00",
+      "ditemukan": "2026-12-06T05:13:25Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "ZJGxT8ODOcY": "2026-11-24T18:38:41+00:00",
-    "vv-BQ4LB0T4": "2026-11-24T19:00:01+00:00",
-    "kYfKxL1ANPY": "2026-11-24T19:34:56+00:00",
-    "lf4a9Z75yWM": "2026-11-24T21:00:30+00:00",
     "UphQzts1Mq0": "2026-11-24T21:00:39+00:00",
     "91c96JtcIFg": "2026-11-24T22:36:16+00:00",
     "j0gt1NNeGpk": "2026-11-24T22:55:04+00:00",
@@ -1308,6 +1306,10 @@
     "MX1XKB8fbjk": "2026-12-06T00:52:32+00:00",
     "d5QwWOJB6so": "2026-12-06T01:00:44+00:00",
     "tmYrYweOdj8": "2026-12-06T01:14:26+00:00",
-    "IAw65bNEskw": "2026-12-06T02:37:16+00:00"
+    "IAw65bNEskw": "2026-12-06T02:37:16+00:00",
+    "ilOHzLMN1HI": "2026-12-06T04:25:02+00:00",
+    "ArGS_TkQvxw": "2026-12-06T04:27:10+00:00",
+    "gdMF0gp9Rq8": "2026-12-06T05:00:25+00:00",
+    "6oooA1w_eiM": "2026-12-06T05:00:53+00:00"
   }
 }
