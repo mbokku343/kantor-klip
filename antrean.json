@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "6T1MkAtOQZ0",
-      "streamer": "Nastasia Deline",
-      "judul": "PUBGM FLASH CREATOR RUMBLE DAY 1 #FLASHCREATORRUMBLE #OURASTORE",
-      "url": "https://www.youtube.com/watch?v=6T1MkAtOQZ0",
-      "format": "face916",
-      "bahasa": null,
-      "terbit": "2026-12-05T15:25:17+00:00",
-      "ditemukan": "2026-12-05T15:55:53Z",
-      "status": "baru"
-    },
-    {
-      "id": "xnONOwymhME",
-      "streamer": "DeanKT",
-      "judul": "AKHIRNYA LAUNCHING PARFUME VELIXIR X 4 KAGE - DEANKT VLOG",
-      "url": "https://www.youtube.com/watch?v=xnONOwymhME",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-05T15:25:58+00:00",
-      "ditemukan": "2026-12-05T15:55:53Z",
-      "status": "baru"
-    },
-    {
       "id": "pDTxvd6JR08",
       "streamer": "FEBY KURNIAWAN",
       "judul": "jalan - jalan di jalur extreme",
@@ -519,6 +497,28 @@
       "bahasa": null,
       "terbit": "2026-12-06T16:07:06+00:00",
       "ditemukan": "2026-12-06T16:57:14Z",
+      "status": "baru"
+    },
+    {
+      "id": "2bmPBA2ePjY",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=2bmPBA2ePjY",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-06T16:45:07+00:00",
+      "ditemukan": "2026-12-06T17:54:17Z",
+      "status": "baru"
+    },
+    {
+      "id": "QpdRWzfWpL8",
+      "streamer": "Agent 00",
+      "judul": "Hunting Down Atlanta’s Most Wanted Criminals..",
+      "url": "https://www.youtube.com/watch?v=QpdRWzfWpL8",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-06T17:10:16+00:00",
+      "ditemukan": "2026-12-06T17:54:17Z",
       "status": "baru"
     },
     {
@@ -914,9 +914,6 @@
     }
   ],
   "terlihat": {
-    "EUyzKaqHfwc": "2026-11-25T16:00:03+00:00",
-    "fJdEOJoJHHE": "2026-11-25T16:29:55+00:00",
-    "id9xZsTIklk": "2026-11-25T16:49:45+00:00",
     "5m-Xi8lgvWY": "2026-11-25T17:21:07+00:00",
     "yRSbVKkCd1o": "2026-11-25T18:00:22+00:00",
     "xTYS4fR9wJ4": "2026-11-25T18:15:36+00:00",
@@ -1313,6 +1310,9 @@
     "exIIDP7VL2o": "2026-12-06T14:20:38+00:00",
     "BEdegM9UBjE": "2026-12-06T14:33:59+00:00",
     "gIjBQNS_6I0": "2026-12-06T15:15:04+00:00",
-    "nCrAwu1DVkk": "2026-12-06T16:07:06+00:00"
+    "nCrAwu1DVkk": "2026-12-06T16:07:06+00:00",
+    "2bmPBA2ePjY": "2026-12-06T16:45:07+00:00",
+    "QpdRWzfWpL8": "2026-12-06T17:10:16+00:00",
+    "KjE5GwBGSmU": "2026-12-06T17:23:14+00:00"
   }
 }
