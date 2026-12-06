@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "hrdWFh0r5t0",
-      "streamer": "Antarixa",
-      "judul": "LIVE MALAM SAMA OPAH #8",
-      "url": "https://www.youtube.com/watch?v=hrdWFh0r5t0",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-05T12:13:02+00:00",
-      "ditemukan": "2026-12-05T23:52:14Z",
-      "status": "baru"
-    },
-    {
-      "id": "QRIxitJC0MQ",
-      "streamer": "Ghifamus NFX",
-      "judul": "🔴 LIVE | MALMINGAN HORROR BARENG ADEK BIYA?!!🗿 #robloxindonesia #ghifamusnfx #shorts",
-      "url": "https://www.youtube.com/watch?v=QRIxitJC0MQ",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-05T12:28:19+00:00",
-      "ditemukan": "2026-12-05T13:13:43Z",
-      "status": "baru"
-    },
-    {
       "id": "1i2L9v9m6LM",
       "streamer": "Yurika Roblox",
       "judul": "live main bareng tamatin semua map horror roblox bantu tamatin ya guys #roblox #shorts  #horror",
@@ -519,6 +497,28 @@
       "bahasa": "id",
       "terbit": "2026-12-06T12:54:08+00:00",
       "ditemukan": "2026-12-06T13:08:31Z",
+      "status": "baru"
+    },
+    {
+      "id": "exIIDP7VL2o",
+      "streamer": "Luthfi Halimawan",
+      "judul": "DESEMBER BERSAMA AXEL",
+      "url": "https://www.youtube.com/watch?v=exIIDP7VL2o",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-06T14:20:38+00:00",
+      "ditemukan": "2026-12-06T14:58:02Z",
+      "status": "baru"
+    },
+    {
+      "id": "BEdegM9UBjE",
+      "streamer": "Slebew Gaming",
+      "judul": "LIVE GTA 6 98% OTW ENDING",
+      "url": "https://www.youtube.com/watch?v=BEdegM9UBjE",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-06T14:33:59+00:00",
+      "ditemukan": "2026-12-06T14:58:02Z",
       "status": "baru"
     },
     {
@@ -914,8 +914,6 @@
     }
   ],
   "terlihat": {
-    "-61ZiVN2mzs": "2026-11-25T12:13:03+00:00",
-    "IftUwWbVWFc": "2026-11-25T13:34:30+00:00",
     "ANH7T8-auXE": "2026-11-25T14:52:40+00:00",
     "NptE6nOdcwA": "2026-11-25T15:20:08+00:00",
     "EUyzKaqHfwc": "2026-11-25T16:00:03+00:00",
@@ -1313,6 +1311,8 @@
     "wtkMnJetXxw": "2026-12-06T12:03:29+00:00",
     "8mK6k2_qh58": "2026-12-06T12:10:42+00:00",
     "E5dL82NfBw4": "2026-12-06T12:42:36+00:00",
-    "JqrnyJro1LY": "2026-12-06T12:54:08+00:00"
+    "JqrnyJro1LY": "2026-12-06T12:54:08+00:00",
+    "exIIDP7VL2o": "2026-12-06T14:20:38+00:00",
+    "BEdegM9UBjE": "2026-12-06T14:33:59+00:00"
   }
 }
