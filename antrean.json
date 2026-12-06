@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "BoplTpO8PXA",
-      "streamer": "Agent 00",
-      "judul": "America Is NOT Ready for Chinese Cars..",
-      "url": "https://www.youtube.com/watch?v=BoplTpO8PXA",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-04T21:31:02+00:00",
-      "ditemukan": "2026-12-04T21:59:12Z",
-      "status": "baru"
-    },
-    {
-      "id": "LRUhaD6KMMs",
-      "streamer": "Rakai",
-      "judul": "😍Reece coming over😍",
-      "url": "https://www.youtube.com/watch?v=LRUhaD6KMMs",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-05T00:11:02+00:00",
-      "ditemukan": "2026-12-05T01:35:08Z",
-      "status": "baru"
-    },
-    {
       "id": "1_5H-3HWkuw",
       "streamer": "TheBurntPeanut",
       "judul": "🔴LIVE | DEBAUCHERY & MAGIC | CLOAKZY X JOHN | PARTY GAMES | ROB RUN LATER | #BUNGULATE",
@@ -574,6 +552,28 @@
       "bahasa": "en",
       "terbit": "2026-12-06T01:00:44+00:00",
       "ditemukan": "2026-12-06T01:22:17Z",
+      "status": "baru"
+    },
+    {
+      "id": "tmYrYweOdj8",
+      "streamer": "Agent 00",
+      "judul": "ENDING STREAM AS SOON AS I MAKE AN UNHEALTHY DECISION",
+      "url": "https://www.youtube.com/watch?v=tmYrYweOdj8",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-06T01:14:26+00:00",
+      "ditemukan": "2026-12-06T02:59:30Z",
+      "status": "baru"
+    },
+    {
+      "id": "IAw65bNEskw",
+      "streamer": "RayAsianBoy",
+      "judul": "Why Kai Cenat Gave Up On Everybody BUT Me…",
+      "url": "https://www.youtube.com/watch?v=IAw65bNEskw",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-06T02:37:16+00:00",
+      "ditemukan": "2026-12-06T02:59:29Z",
       "status": "baru"
     },
     {
@@ -909,8 +909,6 @@
     }
   ],
   "terlihat": {
-    "9bEkqYDPknQ": "2026-11-24T17:49:50+00:00",
-    "wJVeWiqMJ-M": "2026-11-24T18:31:41+00:00",
     "ZJGxT8ODOcY": "2026-11-24T18:38:41+00:00",
     "vv-BQ4LB0T4": "2026-11-24T19:00:01+00:00",
     "kYfKxL1ANPY": "2026-11-24T19:34:56+00:00",
@@ -1308,6 +1306,8 @@
     "uOw9hlP44jI": "2026-12-05T22:21:13+00:00",
     "4x_1Nn0dX28": "2026-12-06T00:05:38+00:00",
     "MX1XKB8fbjk": "2026-12-06T00:52:32+00:00",
-    "d5QwWOJB6so": "2026-12-06T01:00:44+00:00"
+    "d5QwWOJB6so": "2026-12-06T01:00:44+00:00",
+    "tmYrYweOdj8": "2026-12-06T01:14:26+00:00",
+    "IAw65bNEskw": "2026-12-06T02:37:16+00:00"
   }
 }
