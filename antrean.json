@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "iwKjZx-2JB4",
-      "streamer": "Fanum",
-      "judul": "TACO TRUCK @ THE AMP HOUSE 🌮 iPHONE DUO FOOD CHALLENGE 🌮 FORTNITE 🌮",
-      "url": "https://www.youtube.com/watch?v=iwKjZx-2JB4",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-04T18:51:53+00:00",
-      "ditemukan": "2026-12-04T19:17:38Z",
-      "status": "baru"
-    },
-    {
-      "id": "D7KakGOTk3I",
-      "streamer": "Fanum",
-      "judul": "🗽 50 CENT 🗽 BLOOD ON THE SAND 🗽 MARATHON 🗽 CANT END TILL I BEAT IT 🗽",
-      "url": "https://www.youtube.com/watch?v=D7KakGOTk3I",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-04T18:52:12+00:00",
-      "ditemukan": "2026-12-04T19:17:38Z",
-      "status": "baru"
-    },
-    {
       "id": "BoplTpO8PXA",
       "streamer": "Agent 00",
       "judul": "America Is NOT Ready for Chinese Cars..",
@@ -574,6 +552,28 @@
       "bahasa": "en",
       "terbit": "2026-12-05T22:21:13+00:00",
       "ditemukan": "2026-12-05T22:54:04Z",
+      "status": "baru"
+    },
+    {
+      "id": "4x_1Nn0dX28",
+      "streamer": "TheBurntPeanut",
+      "judul": "🔴LIVE | ROB RUN | NEW WIPE | SLUR SATURDAY | w/ HutchMF | THE DYNASTY BEGINS | #BUNGULATE",
+      "url": "https://www.youtube.com/watch?v=4x_1Nn0dX28",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-06T00:05:38+00:00",
+      "ditemukan": "2026-12-06T01:22:19Z",
+      "status": "baru"
+    },
+    {
+      "id": "d5QwWOJB6so",
+      "streamer": "RayAsianBoy",
+      "judul": "I Moved Into A NEW Content House! 🏡",
+      "url": "https://www.youtube.com/watch?v=d5QwWOJB6so",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-06T01:00:44+00:00",
+      "ditemukan": "2026-12-06T01:22:17Z",
       "status": "baru"
     },
     {
@@ -909,9 +909,6 @@
     }
   ],
   "terlihat": {
-    "Pr3DtMYOJYw": "2026-11-24T17:12:38+00:00",
-    "qmDajPSY_dg": "2026-11-24T17:39:41+00:00",
-    "eI3Ti2oXN7s": "2026-11-24T17:49:39+00:00",
     "9bEkqYDPknQ": "2026-11-24T17:49:50+00:00",
     "wJVeWiqMJ-M": "2026-11-24T18:31:41+00:00",
     "ZJGxT8ODOcY": "2026-11-24T18:38:41+00:00",
@@ -1308,6 +1305,9 @@
     "FqdVE89M8OM": "2026-12-05T21:21:44+00:00",
     "OcMxgOzy4QM": "2026-12-05T21:46:01+00:00",
     "PwsBRiwOB7E": "2026-12-05T22:07:14+00:00",
-    "uOw9hlP44jI": "2026-12-05T22:21:13+00:00"
+    "uOw9hlP44jI": "2026-12-05T22:21:13+00:00",
+    "4x_1Nn0dX28": "2026-12-06T00:05:38+00:00",
+    "MX1XKB8fbjk": "2026-12-06T00:52:32+00:00",
+    "d5QwWOJB6so": "2026-12-06T01:00:44+00:00"
   }
 }
