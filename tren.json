@@ -1,13 +1,13 @@
 {
-  "diperbarui": "2026-12-05T23:00:13Z",
+  "diperbarui": "2026-12-06T23:02:28Z",
   "calon_streamer": [
     {
-      "nama": "skibidi",
-      "channel_id": "UCsSsgPaZ2GSmO6il8Cb5iGA",
+      "nama": "MrBeast Gaming",
+      "channel_id": "UCIPPMRA040LQr5QPyJEbmXA",
       "jumlah": 1,
-      "views": 6469316,
+      "views": 30973358,
       "kategori": "Gaming",
-      "contoh": "skibidi toilet 83 (part 3)",
+      "contoh": "GTA 6 Without Breaking Any Laws!",
       "streamer": true,
       "ada_live": false,
       "bahasa": "en"
@@ -16,7 +16,7 @@
       "nama": "Wemmbu",
       "channel_id": "UCkzzNLnuM-VsATWC53ehwOQ",
       "jumlah": 1,
-      "views": 3057708,
+      "views": 8101646,
       "kategori": "Gaming",
       "contoh": "I Explored Beyond the Minecraft Nether",
       "streamer": true,
@@ -24,67 +24,67 @@
       "bahasa": "en"
     },
     {
-      "nama": "Abi Yuricho",
-      "channel_id": "UCJ6mw6xMzTcA3waLIbTuBog",
+      "nama": "skibidi",
+      "channel_id": "UCsSsgPaZ2GSmO6il8Cb5iGA",
       "jumlah": 1,
-      "views": 1785356,
+      "views": 7568898,
       "kategori": "Gaming",
-      "contoh": "MISTERI IPIN MENINGGAL Part 9",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Nacho",
-      "channel_id": "UC8EkcHOycB94lHDkbAPSnQA",
-      "jumlah": 1,
-      "views": 1764075,
-      "kategori": "Gaming",
-      "contoh": "Sobreviví 100 Años en Minecraft...",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "es"
-    },
-    {
-      "nama": "arled city",
-      "channel_id": "UCc7J32to6dDMI2jJcHYH2DA",
-      "jumlah": 1,
-      "views": 1547607,
-      "kategori": "Gaming",
-      "contoh": "Taiga stremer horor mengungkap misteri di kota sakura! SAKURA SCHOOL SIMULATOR",
+      "contoh": "skibidi toilet 83 (part 3)",
       "streamer": true,
       "ada_live": false,
       "bahasa": "en"
     },
     {
-      "nama": "Antarixa",
-      "channel_id": "UCDRjADXVCCnvl6YE24Ee7lw",
+      "nama": "MSToons",
+      "channel_id": "UCc2RL8jvY1rJPuCnJVsIQWw",
       "jumlah": 1,
-      "views": 1019610,
+      "views": 1189518,
       "kategori": "Gaming",
-      "contoh": "LIVE MALAM SAMA OPAH #8",
+      "contoh": "JJ BUS EATER vs Mikey TRAIN EATER! - Maizen Minecraft Animation",
       "streamer": true,
-      "ada_live": true,
+      "ada_live": false,
+      "bahasa": "en"
+    },
+    {
+      "nama": "arled city",
+      "channel_id": "UCc7J32to6dDMI2jJcHYH2DA",
+      "jumlah": 1,
+      "views": 1188833,
+      "kategori": "Gaming",
+      "contoh": "streamer horor Taiga mencoba ungkap gadis terowongan angker! SAKURA SCHOOL SIMULATOR",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "en"
+    },
+    {
+      "nama": "Ayano cchi",
+      "channel_id": "UC7rnQz9376zpsBRg8_MmHtQ",
+      "jumlah": 1,
+      "views": 698538,
+      "kategori": "Gaming",
+      "contoh": "Tastes Like Home #9 [Dilarang Temenan...] || SAKURA SCHOOL SIMULATOR DRAMA ",
+      "streamer": true,
+      "ada_live": false,
       "bahasa": "id"
     },
     {
       "nama": "Dunia Budi Roblox",
       "channel_id": "UCJ9v-fDARn2Vyl1TX9PfVyA",
       "jumlah": 1,
-      "views": 635116,
+      "views": 671883,
       "kategori": "Gaming",
-      "contoh": "Yuta Mio Jadi Bayi Lucu & Di Adopsi Orang Tua Kaya Sampai Besar | ROBLOX",
+      "contoh": "Yuta Pergi Dan Hilang Selamanya Dari Dunia! Mio Dan Baby Celine Sedih Kehilangan! | ROBLOX",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
     },
     {
-      "nama": "Zuxxy Gaming",
-      "channel_id": "UCpl8Z7Q7_SRMIGB1JLQNJRg",
+      "nama": "PUBG MOBILE Indonesia",
+      "channel_id": "UCkB_AwGXxPAKdahxGHpeC4Q",
       "jumlah": 1,
-      "views": 565269,
+      "views": 654697,
       "kategori": "Gaming",
-      "contoh": "FLASH CREATOR RUMBLE By Ourastore",
+      "contoh": "PUBG MOBILE | FLASH CREATOR RUMBLE – FINAL BATTLE: Perebutan Takhta Juara! | DAY 2",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
@@ -92,10 +92,21 @@
   ],
   "kreator_hiburan_trending": [
     {
+      "nama": "Paleaae Faster",
+      "channel_id": "UCoLENgpy7QpYVRDrcEsXJpA",
+      "jumlah": 2,
+      "views": 270856058,
+      "kategori": "Hiburan",
+      "contoh": "#funny #comedy #parenting #memes",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "en"
+    },
+    {
       "nama": "Avenziqo Z",
       "channel_id": "UC5q1V8YUoxb81N_aaqjT2cg",
       "jumlah": 2,
-      "views": 54955822,
+      "views": 69113638,
       "kategori": "Hiburan",
       "contoh": "DON'T CHECK THE SOUND 😭😭",
       "streamer": false,
@@ -103,34 +114,12 @@
       "bahasa": "en"
     },
     {
-      "nama": "KITZVE",
-      "channel_id": "UCsG8TheOeU2yca5dfu9EzZw",
-      "jumlah": 2,
-      "views": 40598532,
-      "kategori": "Hiburan",
-      "contoh": "Ternyata penyebabnya sudah diamankan😅",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "zx"
-    },
-    {
       "nama": "K-milaTV",
       "channel_id": "UCRHjv5iA-51-vPUEJA_4fPw",
       "jumlah": 2,
-      "views": 33747306,
+      "views": 38993946,
       "kategori": "Hiburan",
       "contoh": "Cewek ini punya perostan canggih‼️😂",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Bang Rian Budi 89 - Air Gambut",
-      "channel_id": "UCH-pHpmD1txlokcmlDQsL9Q",
-      "jumlah": 2,
-      "views": 27513496,
-      "kategori": "Hiburan",
-      "contoh": "Rezeki anak soleh #airgambut #premanlontong #premanbarbar #kontenhiburan #ngakak",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -139,7 +128,7 @@
       "nama": "OMPINGG",
       "channel_id": "UCFdbaTWyvuZqUtZFrpw3i2w",
       "jumlah": 2,
-      "views": 27374996,
+      "views": 32281516,
       "kategori": "Hiburan",
       "contoh": "emak kesal ojan yang beruntung",
       "streamer": false,
@@ -147,12 +136,12 @@
       "bahasa": "id"
     },
     {
-      "nama": "Artisan Farmer",
-      "channel_id": "UCHlza3i49ChpfbZDCXDmelg",
+      "nama": "Dunia Ucok",
+      "channel_id": "UC1a2tMDPqn5dp9TuP5RRTnQ",
       "jumlah": 2,
-      "views": 25014846,
+      "views": 32090288,
       "kategori": "Hiburan",
-      "contoh": "Lucunya Gadis Kecil Ini Bernyanyi \"Komando Latihan Pertempuran\" 🥺",
+      "contoh": "Ucok Mencari pemadam🧯",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -161,7 +150,7 @@
       "nama": "Alasan Menarik",
       "channel_id": "UCOIn-xZfa-3kgiQe5X79X3g",
       "jumlah": 2,
-      "views": 24664836,
+      "views": 28298770,
       "kategori": "Hiburan",
       "contoh": "Malah Keterusan 😂",
       "streamer": false,
@@ -169,37 +158,38 @@
       "bahasa": "id"
     },
     {
-      "nama": "Bagus_Visual",
-      "channel_id": "UCqNkfL7OmCA6J_hYD-eudaQ",
+      "nama": "Adam Hidayat",
+      "channel_id": "UCy9vIXQKi6VvvUWg4icClnA",
       "jumlah": 2,
-      "views": 22253074,
+      "views": 27800878,
       "kategori": "Hiburan",
-      "contoh": "Hahaha mampuss lo kena prank pedd😂 #trending # #harusberanda #funny #memecringe #comedy #subrek",
+      "contoh": "AZKA BERANI DATENG KERUMAH BUAT KETEMU MOA❗️TERNYATA MALAH DI TOLAK MOA😱",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Artisan Farmer",
+      "channel_id": "UCHlza3i49ChpfbZDCXDmelg",
+      "jumlah": 2,
+      "views": 25019334,
+      "kategori": "Hiburan",
+      "contoh": "Lucunya Gadis Kecil Ini Bernyanyi \"Komando Latihan Pertempuran\" 🥺",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
     }
   ],
   "topik_gaming": [
-    "roblox",
-    "creator",
-    "rumble",
     "flash",
-    "minecraft",
-    "ourastore"
+    "creator",
+    "roblox",
+    "rumble",
+    "ourastore",
+    "minecraft"
   ],
-  "jumlah_video": 150,
+  "jumlah_video": 149,
   "teratas": [
-    {
-      "id": "PfFIPDvhRTc",
-      "judul": "She Thought It Was The End 😂🔥",
-      "channel": "Degree Editz ",
-      "channel_id": "UCnsc6duQ_gtSBJq8WAe12RA",
-      "kategori": "Komedi",
-      "live": false,
-      "bahasa": "en",
-      "views": 115350708
-    },
     {
       "id": "Hf7GJxZNo3c",
       "judul": "Little girl uses her savings to rescue a mouse trapped in an arcade game",
@@ -208,17 +198,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 115052858
-    },
-    {
-      "id": "Y39JLAG061I",
-      "judul": "#funny #comedy #parenting #memes",
-      "channel": "Paleaae Faster",
-      "channel_id": "UCoLENgpy7QpYVRDrcEsXJpA",
-      "kategori": "Komedi",
-      "live": false,
-      "bahasa": "en",
-      "views": 95320808
+      "views": 142059973
     },
     {
       "id": "hGP3VBb9-hw",
@@ -228,7 +208,27 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 87329332
+      "views": 141892856
+    },
+    {
+      "id": "Y39JLAG061I",
+      "judul": "#funny #comedy #parenting #memes",
+      "channel": "Paleaae Faster",
+      "channel_id": "UCoLENgpy7QpYVRDrcEsXJpA",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "en",
+      "views": 135428029
+    },
+    {
+      "id": "Y39JLAG061I",
+      "judul": "#funny #comedy #parenting #memes",
+      "channel": "Paleaae Faster",
+      "channel_id": "UCoLENgpy7QpYVRDrcEsXJpA",
+      "kategori": "Komedi",
+      "live": false,
+      "bahasa": "en",
+      "views": 135428029
     },
     {
       "id": "cMkrUFxsECA",
@@ -238,17 +238,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "de",
-      "views": 51942237
-    },
-    {
-      "id": "LKjajblPJ94",
-      "judul": "funny video 🐕🐕🐕",
-      "channel": "mahi teja 009",
-      "channel_id": "UCQSyVTljQueCoWWohvTQ12A",
-      "kategori": "Komedi",
-      "live": false,
-      "bahasa": "en",
-      "views": 49257902
+      "views": 54932741
     },
     {
       "id": "zRUiSy-yTaI",
@@ -258,37 +248,47 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 47285215
+      "views": 54887673
     },
     {
-      "id": "lroPzk46lmY",
-      "judul": "#funny #dog #fall 😅",
-      "channel": "Masud",
-      "channel_id": "UCYSXfivCP-FiAX4j8wPvEJw",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "zx",
-      "views": 39179835
-    },
-    {
-      "id": "KFXM4yEbM0M",
-      "judul": "Bà Nội đã sơ cứu cho Ông  😂#shorts",
-      "channel": "cau tam",
-      "channel_id": "UCkW7iTNdbj-RsJm3AIE9RNg",
-      "kategori": "Komedi",
-      "live": false,
-      "bahasa": "vi",
-      "views": 37244626
-    },
-    {
-      "id": "cV41SZ1lI10",
-      "judul": "#aesthetic",
-      "channel": "Velo",
-      "channel_id": "UCtUhEtdh9j1_ApgwqGtxurQ",
+      "id": "kkzCwrJuuAU",
+      "judul": "Этот пингвин меня уже достал, ему давно пора на север",
+      "channel": "profootballmems",
+      "channel_id": "UCHHe_EaXjJ8b_m8tKFmz-VA",
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 35423399
+      "views": 53885026
+    },
+    {
+      "id": "bUHeby5I5v8",
+      "judul": "DON'T CHECK THE SOUND 😭😭",
+      "channel": "Avenziqo Z",
+      "channel_id": "UC5q1V8YUoxb81N_aaqjT2cg",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "en",
+      "views": 34556819
+    },
+    {
+      "id": "bUHeby5I5v8",
+      "judul": "DON'T CHECK THE SOUND 😭😭",
+      "channel": "Avenziqo Z",
+      "channel_id": "UC5q1V8YUoxb81N_aaqjT2cg",
+      "kategori": "Komedi",
+      "live": false,
+      "bahasa": "en",
+      "views": 34556819
+    },
+    {
+      "id": "YJ6MBae2ODE",
+      "judul": "GTA 6 Without Breaking Any Laws!",
+      "channel": "MrBeast Gaming",
+      "channel_id": "UCIPPMRA040LQr5QPyJEbmXA",
+      "kategori": "Gaming",
+      "live": false,
+      "bahasa": "en",
+      "views": 30973358
     }
   ]
 }
