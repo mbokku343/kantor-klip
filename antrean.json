@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "HyHwj6t3zgc",
-      "streamer": "Rakai",
-      "judul": "Rakai & Reece Sleep Over (FULL STREAM)",
-      "url": "https://www.youtube.com/watch?v=HyHwj6t3zgc",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-05T14:00:23+00:00",
-      "ditemukan": "2026-12-05T14:19:05Z",
-      "status": "baru"
-    },
-    {
       "id": "6T1MkAtOQZ0",
       "streamer": "Nastasia Deline",
       "judul": "PUBGM FLASH CREATOR RUMBLE DAY 1 #FLASHCREATORRUMBLE #OURASTORE",
@@ -519,6 +508,17 @@
       "bahasa": "id",
       "terbit": "2026-12-06T15:15:04+00:00",
       "ditemukan": "2026-12-06T15:56:02Z",
+      "status": "baru"
+    },
+    {
+      "id": "nCrAwu1DVkk",
+      "streamer": "Nastasia Deline",
+      "judul": "PUBGM FLASH CREATOR RUMBLE DAY 2 #FLASHCREATORRUMBLE #OURASTORE",
+      "url": "https://www.youtube.com/watch?v=nCrAwu1DVkk",
+      "format": "face916",
+      "bahasa": null,
+      "terbit": "2026-12-06T16:07:06+00:00",
+      "ditemukan": "2026-12-06T16:57:14Z",
       "status": "baru"
     },
     {
@@ -914,7 +914,6 @@
     }
   ],
   "terlihat": {
-    "NptE6nOdcwA": "2026-11-25T15:20:08+00:00",
     "EUyzKaqHfwc": "2026-11-25T16:00:03+00:00",
     "fJdEOJoJHHE": "2026-11-25T16:29:55+00:00",
     "id9xZsTIklk": "2026-11-25T16:49:45+00:00",
@@ -1313,6 +1312,7 @@
     "JqrnyJro1LY": "2026-12-06T12:54:08+00:00",
     "exIIDP7VL2o": "2026-12-06T14:20:38+00:00",
     "BEdegM9UBjE": "2026-12-06T14:33:59+00:00",
-    "gIjBQNS_6I0": "2026-12-06T15:15:04+00:00"
+    "gIjBQNS_6I0": "2026-12-06T15:15:04+00:00",
+    "nCrAwu1DVkk": "2026-12-06T16:07:06+00:00"
   }
 }
