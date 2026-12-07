@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "FqdVE89M8OM",
-      "streamer": "Antarixa",
-      "judul": "LIVE MALAM SAMA OPAH #8",
-      "url": "https://www.youtube.com/watch?v=FqdVE89M8OM",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-05T21:21:44+00:00",
-      "ditemukan": "2026-12-05T23:52:14Z",
-      "status": "baru"
-    },
-    {
-      "id": "OcMxgOzy4QM",
-      "streamer": "Slebew Gaming",
-      "judul": "YOK SUBUH SUBUH GTA 6",
-      "url": "https://www.youtube.com/watch?v=OcMxgOzy4QM",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-05T21:46:01+00:00",
-      "ditemukan": "2026-12-05T21:55:41Z",
-      "status": "baru"
-    },
-    {
       "id": "PwsBRiwOB7E",
       "streamer": "Fanum",
       "judul": "🌴 CHAPTER 4 🌴 85% 🌴 E4T",
@@ -511,6 +489,17 @@
       "status": "baru"
     },
     {
+      "id": "9D-Is4vJWc8",
+      "streamer": "Rakai",
+      "judul": "REECE LAST DAY",
+      "url": "https://www.youtube.com/watch?v=9D-Is4vJWc8",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-06T21:48:55+00:00",
+      "ditemukan": "2026-12-07T01:25:39Z",
+      "status": "baru"
+    },
+    {
       "id": "X1mlfbJJNdw",
       "streamer": "Fanum",
       "judul": "🌴 CHAPTER 5 🌴 90% 🌴 E4T",
@@ -519,6 +508,17 @@
       "bahasa": "en",
       "terbit": "2026-12-06T22:41:11+00:00",
       "ditemukan": "2026-12-06T23:53:39Z",
+      "status": "baru"
+    },
+    {
+      "id": "GcLYjLWolEI",
+      "streamer": "RayAsianBoy",
+      "judul": "BUYING FURNITURE FOR THE NEW CRIB WITH RAKAI 🏠",
+      "url": "https://www.youtube.com/watch?v=GcLYjLWolEI",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-07T00:08:44+00:00",
+      "ditemukan": "2026-12-07T01:25:39Z",
       "status": "baru"
     },
     {
@@ -914,8 +914,6 @@
     }
   ],
   "terlihat": {
-    "wNxaU5bguVI": "2026-11-25T19:19:58+00:00",
-    "n-SkWdtL6vU": "2026-11-25T19:58:35+00:00",
     "avQTRhS7yQQ": "2026-11-25T20:07:19+00:00",
     "zN5Wrv3Aut0": "2026-11-25T20:58:46+00:00",
     "Ulp8-q_Ju7U": "2026-11-25T21:00:20+00:00",
@@ -1313,6 +1311,8 @@
     "ScDvx60D37s": "2026-12-06T19:01:30+00:00",
     "0zrrW69-UgQ": "2026-12-06T19:01:48+00:00",
     "PtBobuLBfVA": "2026-12-06T21:00:04+00:00",
-    "X1mlfbJJNdw": "2026-12-06T22:41:11+00:00"
+    "9D-Is4vJWc8": "2026-12-06T21:48:55+00:00",
+    "X1mlfbJJNdw": "2026-12-06T22:41:11+00:00",
+    "GcLYjLWolEI": "2026-12-07T00:08:44+00:00"
   }
 }
