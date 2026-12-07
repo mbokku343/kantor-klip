@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "QpdRWzfWpL8",
-      "streamer": "Agent 00",
-      "judul": "Hunting Down Atlanta’s Most Wanted Criminals..",
-      "url": "https://www.youtube.com/watch?v=QpdRWzfWpL8",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-06T17:10:16+00:00",
-      "ditemukan": "2026-12-06T17:54:17Z",
-      "status": "baru"
-    },
-    {
-      "id": "ScDvx60D37s",
-      "streamer": "Slebew Gaming",
-      "judul": "Salinan dari LIVE GTA 6 98% OTW ENDING",
-      "url": "https://www.youtube.com/watch?v=ScDvx60D37s",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-06T19:01:30+00:00",
-      "ditemukan": "2026-12-06T20:01:40Z",
-      "status": "baru"
-    },
-    {
-      "id": "0zrrW69-UgQ",
-      "streamer": "Slebew Gaming",
-      "judul": "Salinan dari LIVE GTA 6 98% OTW ENDING",
-      "url": "https://www.youtube.com/watch?v=0zrrW69-UgQ",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-06T19:01:48+00:00",
-      "ditemukan": "2026-12-06T20:01:40Z",
-      "status": "baru"
-    },
-    {
       "id": "9D-Is4vJWc8",
       "streamer": "Rakai",
       "judul": "REECE LAST DAY",
@@ -519,6 +486,39 @@
       "bahasa": "en",
       "terbit": "2026-12-07T17:19:03+00:00",
       "ditemukan": "2026-12-07T18:12:08Z",
+      "status": "baru"
+    },
+    {
+      "id": "rkWuumbbcm0",
+      "streamer": "Kai Cenat",
+      "judul": "Watching Every Marvel Movie On Stream",
+      "url": "https://www.youtube.com/watch?v=rkWuumbbcm0",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-07T19:32:29+00:00",
+      "ditemukan": "2026-12-07T22:12:02Z",
+      "status": "baru"
+    },
+    {
+      "id": "l46JDWAEHUw",
+      "streamer": "Agent 00",
+      "judul": "I Got Banned From Emma AI..",
+      "url": "https://www.youtube.com/watch?v=l46JDWAEHUw",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-07T21:11:15+00:00",
+      "ditemukan": "2026-12-07T22:12:05Z",
+      "status": "baru"
+    },
+    {
+      "id": "SlLnfqcIc7c",
+      "streamer": "Kai Cenat",
+      "judul": "Road To Doomsday | Official Trailer",
+      "url": "https://www.youtube.com/watch?v=SlLnfqcIc7c",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-07T21:25:07+00:00",
+      "ditemukan": "2026-12-07T22:12:02Z",
       "status": "baru"
     },
     {
@@ -914,10 +914,6 @@
     }
   ],
   "terlihat": {
-    "OnEcX4f-BxQ": "2026-11-27T00:23:28+00:00",
-    "YtdZ22MzFBI": "2026-11-27T00:24:06+00:00",
-    "oNRrPoFKQVg": "2026-11-27T00:24:18+00:00",
-    "175PJI9sB6w": "2026-11-27T00:24:54+00:00",
     "yrM-E9LQE70": "2026-11-27T00:25:06+00:00",
     "-K4U_6RH3i0": "2026-11-27T02:40:00+00:00",
     "xJFxnFEeI1w": "2026-11-27T03:17:07+00:00",
@@ -1312,7 +1308,11 @@
     "UTOQe_CnpJ4": "2026-12-07T17:19:03+00:00",
     "R-n1wdtKdLo": "2026-12-07T17:38:57+00:00",
     "2T6571A0qZo": "2026-12-07T19:00:33+00:00",
+    "rkWuumbbcm0": "2026-12-07T19:32:29+00:00",
     "uaM1vnqLTxo": "2026-12-07T20:50:29+00:00",
-    "Tzs1WEgElug": "2026-12-07T21:00:33+00:00"
+    "Tzs1WEgElug": "2026-12-07T21:00:33+00:00",
+    "l46JDWAEHUw": "2026-12-07T21:11:15+00:00",
+    "SlLnfqcIc7c": "2026-12-07T21:25:07+00:00",
+    "zWphtlXZfIc": "2026-12-07T21:57:46+00:00"
   }
 }
