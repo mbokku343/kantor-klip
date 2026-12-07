@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "PwsBRiwOB7E",
-      "streamer": "Fanum",
-      "judul": "🌴 CHAPTER 4 🌴 85% 🌴 E4T",
-      "url": "https://www.youtube.com/watch?v=PwsBRiwOB7E",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-05T22:07:14+00:00",
-      "ditemukan": "2026-12-05T22:54:06Z",
-      "status": "baru"
-    },
-    {
       "id": "uOw9hlP44jI",
       "streamer": "RayAsianBoy",
       "judul": "🏠 NEW CRIB 🏠 NEW SETUP 🏠 NEW CHAPTER 🏠",
@@ -519,6 +508,17 @@
       "bahasa": "en",
       "terbit": "2026-12-07T00:08:44+00:00",
       "ditemukan": "2026-12-07T01:25:39Z",
+      "status": "baru"
+    },
+    {
+      "id": "TFXo_VvIlTI",
+      "streamer": "Antarixa",
+      "judul": "GAWAT!! ENDING BARU?? - MALAM SAMA OPAH",
+      "url": "https://www.youtube.com/watch?v=TFXo_VvIlTI",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-07T02:31:30+00:00",
+      "ditemukan": "2026-12-07T03:09:42Z",
       "status": "baru"
     },
     {
@@ -914,7 +914,6 @@
     }
   ],
   "terlihat": {
-    "avQTRhS7yQQ": "2026-11-25T20:07:19+00:00",
     "zN5Wrv3Aut0": "2026-11-25T20:58:46+00:00",
     "Ulp8-q_Ju7U": "2026-11-25T21:00:20+00:00",
     "abvv5V1Q6qE": "2026-11-26T00:10:29+00:00",
@@ -1313,6 +1312,7 @@
     "PtBobuLBfVA": "2026-12-06T21:00:04+00:00",
     "9D-Is4vJWc8": "2026-12-06T21:48:55+00:00",
     "X1mlfbJJNdw": "2026-12-06T22:41:11+00:00",
-    "GcLYjLWolEI": "2026-12-07T00:08:44+00:00"
+    "GcLYjLWolEI": "2026-12-07T00:08:44+00:00",
+    "TFXo_VvIlTI": "2026-12-07T02:31:30+00:00"
   }
 }
