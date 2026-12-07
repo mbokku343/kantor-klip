@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "tmYrYweOdj8",
-      "streamer": "Agent 00",
-      "judul": "ENDING STREAM AS SOON AS I MAKE AN UNHEALTHY DECISION",
-      "url": "https://www.youtube.com/watch?v=tmYrYweOdj8",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-06T01:14:26+00:00",
-      "ditemukan": "2026-12-06T02:59:30Z",
-      "status": "baru"
-    },
-    {
       "id": "IAw65bNEskw",
       "streamer": "RayAsianBoy",
       "judul": "Why Kai Cenat Gave Up On Everybody BUT Me…",
@@ -519,6 +508,17 @@
       "bahasa": "en",
       "terbit": "2026-12-07T04:56:32+00:00",
       "ditemukan": "2026-12-07T06:26:55Z",
+      "status": "baru"
+    },
+    {
+      "id": "XnqPCrtx1Hg",
+      "streamer": "Antarixa",
+      "judul": "MALAM SAMA AKAK #1",
+      "url": "https://www.youtube.com/watch?v=XnqPCrtx1Hg",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-07T08:20:41+00:00",
+      "ditemukan": "2026-12-07T08:53:35Z",
       "status": "baru"
     },
     {
@@ -914,8 +914,6 @@
     }
   ],
   "terlihat": {
-    "Y7PPzKj6kTQ": "2026-11-26T10:07:01+00:00",
-    "kvtHpr6F_BU": "2026-11-26T11:23:05+00:00",
     "5OiuUBXwyvo": "2026-11-26T11:28:42+00:00",
     "8XFsoXTt1PE": "2026-11-26T12:16:14+00:00",
     "wfpsP_bhEwY": "2026-11-26T13:23:39+00:00",
@@ -1313,6 +1311,8 @@
     "5RoERZmwges": "2026-12-07T05:00:15+00:00",
     "9x75WjqLmjw": "2026-12-07T05:06:06+00:00",
     "SX1hyvLztxY": "2026-12-07T06:00:13+00:00",
-    "yNv4HWPNQPw": "2026-12-07T06:09:14+00:00"
+    "yNv4HWPNQPw": "2026-12-07T06:09:14+00:00",
+    "5g2jr3-O-vY": "2026-12-07T07:30:57+00:00",
+    "XnqPCrtx1Hg": "2026-12-07T08:20:41+00:00"
   }
 }
