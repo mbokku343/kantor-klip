@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "CUEelySxXn4",
-      "streamer": "Antarixa",
-      "judul": "MALAM SAMA OPAH #9",
-      "url": "https://www.youtube.com/watch?v=CUEelySxXn4",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-06T08:31:08+00:00",
-      "ditemukan": "2026-12-06T09:00:06Z",
-      "status": "baru"
-    },
-    {
-      "id": "Jo7XatBiScA",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=Jo7XatBiScA",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-06T11:42:33+00:00",
-      "ditemukan": "2026-12-06T11:56:49Z",
-      "status": "baru"
-    },
-    {
       "id": "wtkMnJetXxw",
       "streamer": "DeanKT",
       "judul": "B2F ALPHA FINAL DAY ⚔️ FLASH CREATOR RUMBLE BY OURASTORE ⚔️ DEANKT SKYSKUUY JANQODIR ONIGIRILDA ⚔️",
@@ -519,6 +497,28 @@
       "bahasa": "id",
       "terbit": "2026-12-07T09:03:17+00:00",
       "ditemukan": "2026-12-07T10:29:27Z",
+      "status": "baru"
+    },
+    {
+      "id": "JGUdZA5nMQg",
+      "streamer": "Slebew Gaming",
+      "judul": "LIVE SORE HARI MAIN BULLY",
+      "url": "https://www.youtube.com/watch?v=JGUdZA5nMQg",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-07T10:32:05+00:00",
+      "ditemukan": "2026-12-07T12:10:39Z",
+      "status": "baru"
+    },
+    {
+      "id": "Y-sgJE8-ZR4",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=Y-sgJE8-ZR4",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-07T11:48:42+00:00",
+      "ditemukan": "2026-12-07T12:10:41Z",
       "status": "baru"
     },
     {
@@ -914,9 +914,6 @@
     }
   ],
   "terlihat": {
-    "wfpsP_bhEwY": "2026-11-26T13:23:39+00:00",
-    "HIRXO7AMWRE": "2026-11-26T16:00:10+00:00",
-    "t499iOznzS4": "2026-11-26T16:06:59+00:00",
     "_39y6XfDb4I": "2026-11-26T16:09:06+00:00",
     "9QcLVm5fY3c": "2026-11-26T16:09:42+00:00",
     "l1Df7df0Kz8": "2026-11-26T16:12:05+00:00",
@@ -1313,6 +1310,9 @@
     "yNv4HWPNQPw": "2026-12-07T06:09:14+00:00",
     "5g2jr3-O-vY": "2026-12-07T07:30:57+00:00",
     "XnqPCrtx1Hg": "2026-12-07T08:20:41+00:00",
-    "NdpBPU38nT4": "2026-12-07T09:03:17+00:00"
+    "NdpBPU38nT4": "2026-12-07T09:03:17+00:00",
+    "JGUdZA5nMQg": "2026-12-07T10:32:05+00:00",
+    "56haP2YaTBQ": "2026-12-07T11:00:33+00:00",
+    "Y-sgJE8-ZR4": "2026-12-07T11:48:42+00:00"
   }
 }
