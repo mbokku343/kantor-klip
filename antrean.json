@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "IAw65bNEskw",
-      "streamer": "RayAsianBoy",
-      "judul": "Why Kai Cenat Gave Up On Everybody BUT Me…",
-      "url": "https://www.youtube.com/watch?v=IAw65bNEskw",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-06T02:37:16+00:00",
-      "ditemukan": "2026-12-06T02:59:29Z",
-      "status": "baru"
-    },
-    {
-      "id": "i0CVvKuBvVM",
-      "streamer": "Antarixa",
-      "judul": "Throw Banana For Monkeys",
-      "url": "https://www.youtube.com/watch?v=i0CVvKuBvVM",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-06T06:23:48+00:00",
-      "ditemukan": "2026-12-06T07:22:01Z",
-      "status": "baru"
-    },
-    {
       "id": "CUEelySxXn4",
       "streamer": "Antarixa",
       "judul": "MALAM SAMA OPAH #9",
@@ -467,6 +445,17 @@
       "status": "baru"
     },
     {
+      "id": "DsT5ukdmwcs",
+      "streamer": "IShowSpeed",
+      "judul": "irl stream in China 🇨🇳",
+      "url": "https://www.youtube.com/watch?v=DsT5ukdmwcs",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-07T01:38:32+00:00",
+      "ditemukan": "2026-12-07T10:29:25Z",
+      "status": "baru"
+    },
+    {
       "id": "TFXo_VvIlTI",
       "streamer": "Antarixa",
       "judul": "GAWAT!! ENDING BARU?? - MALAM SAMA OPAH",
@@ -519,6 +508,17 @@
       "bahasa": "id",
       "terbit": "2026-12-07T08:20:41+00:00",
       "ditemukan": "2026-12-07T08:53:35Z",
+      "status": "baru"
+    },
+    {
+      "id": "NdpBPU38nT4",
+      "streamer": "Antarixa",
+      "judul": "MALAM SAMA OPAH #10",
+      "url": "https://www.youtube.com/watch?v=NdpBPU38nT4",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-07T09:03:17+00:00",
+      "ditemukan": "2026-12-07T10:29:27Z",
       "status": "baru"
     },
     {
@@ -914,8 +914,6 @@
     }
   ],
   "terlihat": {
-    "5OiuUBXwyvo": "2026-11-26T11:28:42+00:00",
-    "8XFsoXTt1PE": "2026-11-26T12:16:14+00:00",
     "wfpsP_bhEwY": "2026-11-26T13:23:39+00:00",
     "HIRXO7AMWRE": "2026-11-26T16:00:10+00:00",
     "t499iOznzS4": "2026-11-26T16:06:59+00:00",
@@ -1303,6 +1301,7 @@
     "9D-Is4vJWc8": "2026-12-06T21:48:55+00:00",
     "X1mlfbJJNdw": "2026-12-06T22:41:11+00:00",
     "GcLYjLWolEI": "2026-12-07T00:08:44+00:00",
+    "DsT5ukdmwcs": "2026-12-07T01:38:32+00:00",
     "TFXo_VvIlTI": "2026-12-07T02:31:30+00:00",
     "3a-YN_Qvpdw": "2026-12-07T04:24:51+00:00",
     "FtqbI6olYl4": "2026-12-07T04:27:24+00:00",
@@ -1313,6 +1312,7 @@
     "SX1hyvLztxY": "2026-12-07T06:00:13+00:00",
     "yNv4HWPNQPw": "2026-12-07T06:09:14+00:00",
     "5g2jr3-O-vY": "2026-12-07T07:30:57+00:00",
-    "XnqPCrtx1Hg": "2026-12-07T08:20:41+00:00"
+    "XnqPCrtx1Hg": "2026-12-07T08:20:41+00:00",
+    "NdpBPU38nT4": "2026-12-07T09:03:17+00:00"
   }
 }
