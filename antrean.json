@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "2bmPBA2ePjY",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=2bmPBA2ePjY",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-06T16:45:07+00:00",
-      "ditemukan": "2026-12-06T17:54:17Z",
-      "status": "baru"
-    },
-    {
       "id": "QpdRWzfWpL8",
       "streamer": "Agent 00",
       "judul": "Hunting Down Atlanta’s Most Wanted Criminals..",
@@ -519,6 +508,17 @@
       "bahasa": "en",
       "terbit": "2026-12-07T17:01:09+00:00",
       "ditemukan": "2026-12-07T17:12:05Z",
+      "status": "baru"
+    },
+    {
+      "id": "UTOQe_CnpJ4",
+      "streamer": "Agent 00",
+      "judul": "Conspiracy Theorists Were Right All Along..",
+      "url": "https://www.youtube.com/watch?v=UTOQe_CnpJ4",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-07T17:19:03+00:00",
+      "ditemukan": "2026-12-07T18:12:08Z",
       "status": "baru"
     },
     {
@@ -914,8 +914,6 @@
     }
   ],
   "terlihat": {
-    "VxClmOaeDnw": "2026-11-26T19:32:04+00:00",
-    "YKKFD6SraV4": "2026-11-26T21:00:21+00:00",
     "NVvsGc7_8og": "2026-11-26T21:19:25+00:00",
     "Mx2mmPIxv-4": "2026-11-26T21:32:41+00:00",
     "cLf7P50lHpg": "2026-11-27T00:23:06+00:00",
@@ -1313,6 +1311,8 @@
     "9mpVcmvK4DY": "2026-12-07T16:37:51+00:00",
     "-rtwfpcz55c": "2026-12-07T17:00:06+00:00",
     "FzjBQf1cVpI": "2026-12-07T17:00:40+00:00",
-    "9C6tilg1sP8": "2026-12-07T17:01:09+00:00"
+    "9C6tilg1sP8": "2026-12-07T17:01:09+00:00",
+    "UTOQe_CnpJ4": "2026-12-07T17:19:03+00:00",
+    "R-n1wdtKdLo": "2026-12-07T17:38:57+00:00"
   }
 }
