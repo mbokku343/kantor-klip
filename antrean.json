@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "DsT5ukdmwcs",
-      "streamer": "IShowSpeed",
-      "judul": "irl stream in China 🇨🇳",
-      "url": "https://www.youtube.com/watch?v=DsT5ukdmwcs",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-07T01:38:32+00:00",
-      "ditemukan": "2026-12-07T10:29:25Z",
-      "status": "baru"
-    },
-    {
       "id": "TFXo_VvIlTI",
       "streamer": "Antarixa",
       "judul": "GAWAT!! ENDING BARU?? - MALAM SAMA OPAH",
@@ -519,6 +508,17 @@
       "bahasa": null,
       "terbit": "2026-12-08T03:44:38+00:00",
       "ditemukan": "2026-12-08T04:17:04Z",
+      "status": "baru"
+    },
+    {
+      "id": "qduKmDWOyCw",
+      "streamer": "Antarixa",
+      "judul": "MALAM SAMA JARJIT #1",
+      "url": "https://www.youtube.com/watch?v=qduKmDWOyCw",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-08T06:36:54+00:00",
+      "ditemukan": "2026-12-08T07:30:13Z",
       "status": "baru"
     },
     {
@@ -914,11 +914,6 @@
     }
   ],
   "terlihat": {
-    "ueQiqWFK9_4": "2026-11-27T08:28:24+00:00",
-    "bHDqlyvlnk4": "2026-11-27T08:30:05+00:00",
-    "DJ2Sndjw6tk": "2026-11-27T09:30:17+00:00",
-    "FNsbBaUpNMQ": "2026-11-27T09:38:10+00:00",
-    "fW5_oisM3Is": "2026-11-27T10:30:30+00:00",
     "dQWOTC-6o8k": "2026-11-27T11:12:00+00:00",
     "NjrBgreGUNM": "2026-11-27T11:27:02+00:00",
     "qebZUReenEQ": "2026-11-27T12:25:58+00:00",
@@ -1313,6 +1308,11 @@
     "Whbn1r8NtLA": "2026-12-08T00:36:45+00:00",
     "E0UhhtuUKJ0": "2026-12-08T02:43:43+00:00",
     "FhpEyLk6AXw": "2026-12-08T03:44:38+00:00",
-    "Ii62BT8uO8I": "2026-12-08T04:48:03+00:00"
+    "Ii62BT8uO8I": "2026-12-08T04:48:03+00:00",
+    "qD6nXhNg_L0": "2026-12-08T06:00:38+00:00",
+    "fRFCkeigLIY": "2026-12-08T06:06:16+00:00",
+    "nRzIWCAb-qI": "2026-12-08T06:36:36+00:00",
+    "qduKmDWOyCw": "2026-12-08T06:36:54+00:00",
+    "mkPOonlyx-w": "2026-12-08T06:37:11+00:00"
   }
 }
