@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "3a-YN_Qvpdw",
-      "streamer": "RayAsianBoy",
-      "judul": "Rakai Got Arrested In Front Of Me..",
-      "url": "https://www.youtube.com/watch?v=3a-YN_Qvpdw",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-07T04:24:51+00:00",
-      "ditemukan": "2026-12-07T06:26:53Z",
-      "status": "baru"
-    },
-    {
       "id": "FtqbI6olYl4",
       "streamer": "Rakai",
       "judul": "i got arrested...",
@@ -519,6 +508,17 @@
       "bahasa": "id",
       "terbit": "2026-12-08T08:35:11+00:00",
       "ditemukan": "2026-12-08T09:20:04Z",
+      "status": "baru"
+    },
+    {
+      "id": "1U8L4tdW9UY",
+      "streamer": "Nastasia Deline",
+      "judul": "JADI BOSS BOSSAN WATERBOOM",
+      "url": "https://www.youtube.com/watch?v=1U8L4tdW9UY",
+      "format": "face916",
+      "bahasa": null,
+      "terbit": "2026-12-08T10:54:25+00:00",
+      "ditemukan": "2026-12-08T11:08:04Z",
       "status": "baru"
     },
     {
@@ -914,9 +914,6 @@
     }
   ],
   "terlihat": {
-    "NjrBgreGUNM": "2026-11-27T11:27:02+00:00",
-    "qebZUReenEQ": "2026-11-27T12:25:58+00:00",
-    "IJiSzYehzsg": "2026-11-27T12:41:02+00:00",
     "ddQZAhCq5CY": "2026-11-27T13:00:27+00:00",
     "Ve890zQDKhI": "2026-11-27T13:14:44+00:00",
     "ua7RVNbVrPE": "2026-11-27T13:34:17+00:00",
@@ -1270,6 +1267,7 @@
     "X1mlfbJJNdw": "2026-12-06T22:41:11+00:00",
     "GcLYjLWolEI": "2026-12-07T00:08:44+00:00",
     "DsT5ukdmwcs": "2026-12-07T01:38:32+00:00",
+    "iqaqNA77Vj0": "2026-12-07T01:43:59+00:00",
     "TFXo_VvIlTI": "2026-12-07T02:31:30+00:00",
     "3a-YN_Qvpdw": "2026-12-07T04:24:51+00:00",
     "FtqbI6olYl4": "2026-12-07T04:27:24+00:00",
@@ -1313,6 +1311,8 @@
     "nRzIWCAb-qI": "2026-12-08T06:36:36+00:00",
     "qduKmDWOyCw": "2026-12-08T06:36:54+00:00",
     "mkPOonlyx-w": "2026-12-08T06:37:11+00:00",
-    "eFrNgTW3MDI": "2026-12-08T08:35:11+00:00"
+    "eFrNgTW3MDI": "2026-12-08T08:35:11+00:00",
+    "wksjnqaaIVg": "2026-12-08T10:50:33+00:00",
+    "1U8L4tdW9UY": "2026-12-08T10:54:25+00:00"
   }
 }
