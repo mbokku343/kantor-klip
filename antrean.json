@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "GcLYjLWolEI",
-      "streamer": "RayAsianBoy",
-      "judul": "BUYING FURNITURE FOR THE NEW CRIB WITH RAKAI 🏠",
-      "url": "https://www.youtube.com/watch?v=GcLYjLWolEI",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-07T00:08:44+00:00",
-      "ditemukan": "2026-12-07T01:25:39Z",
-      "status": "baru"
-    },
-    {
       "id": "DsT5ukdmwcs",
       "streamer": "IShowSpeed",
       "judul": "irl stream in China 🇨🇳",
@@ -519,6 +508,17 @@
       "bahasa": "id",
       "terbit": "2026-12-08T02:43:43+00:00",
       "ditemukan": "2026-12-08T03:08:02Z",
+      "status": "baru"
+    },
+    {
+      "id": "FhpEyLk6AXw",
+      "streamer": "Slebew Gaming",
+      "judul": "😱 INI GAME ATAU FILM?! Spider-Man 2 DLSS 5 Bikin MELONGO!",
+      "url": "https://www.youtube.com/watch?v=FhpEyLk6AXw",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-08T03:44:38+00:00",
+      "ditemukan": "2026-12-08T04:17:04Z",
       "status": "baru"
     },
     {
@@ -914,7 +914,6 @@
     }
   ],
   "terlihat": {
-    "v_qstnuhG1I": "2026-11-27T05:17:30+00:00",
     "OdM1CIGSfIU": "2026-11-27T08:11:43+00:00",
     "ueQiqWFK9_4": "2026-11-27T08:28:24+00:00",
     "bHDqlyvlnk4": "2026-11-27T08:30:05+00:00",
@@ -1313,6 +1312,7 @@
     "zWphtlXZfIc": "2026-12-07T21:57:46+00:00",
     "TtrQoH9ppgg": "2026-12-07T23:09:19+00:00",
     "Whbn1r8NtLA": "2026-12-08T00:36:45+00:00",
-    "E0UhhtuUKJ0": "2026-12-08T02:43:43+00:00"
+    "E0UhhtuUKJ0": "2026-12-08T02:43:43+00:00",
+    "FhpEyLk6AXw": "2026-12-08T03:44:38+00:00"
   }
 }
