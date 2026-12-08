@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "9D-Is4vJWc8",
-      "streamer": "Rakai",
-      "judul": "REECE LAST DAY",
-      "url": "https://www.youtube.com/watch?v=9D-Is4vJWc8",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-06T21:48:55+00:00",
-      "ditemukan": "2026-12-07T01:25:39Z",
-      "status": "baru"
-    },
-    {
       "id": "X1mlfbJJNdw",
       "streamer": "Fanum",
       "judul": "🌴 CHAPTER 5 🌴 90% 🌴 E4T",
@@ -519,6 +508,17 @@
       "bahasa": "en",
       "terbit": "2026-12-07T21:25:07+00:00",
       "ditemukan": "2026-12-07T22:12:02Z",
+      "status": "baru"
+    },
+    {
+      "id": "Whbn1r8NtLA",
+      "streamer": "Kai Cenat",
+      "judul": "Thank You❤️",
+      "url": "https://www.youtube.com/watch?v=Whbn1r8NtLA",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-08T00:36:45+00:00",
+      "ditemukan": "2026-12-08T01:27:05Z",
       "status": "baru"
     },
     {
@@ -914,7 +914,6 @@
     }
   ],
   "terlihat": {
-    "-K4U_6RH3i0": "2026-11-27T02:40:00+00:00",
     "xJFxnFEeI1w": "2026-11-27T03:17:07+00:00",
     "v_qstnuhG1I": "2026-11-27T05:17:30+00:00",
     "OdM1CIGSfIU": "2026-11-27T08:11:43+00:00",
@@ -1313,6 +1312,7 @@
     "l46JDWAEHUw": "2026-12-07T21:11:15+00:00",
     "SlLnfqcIc7c": "2026-12-07T21:25:07+00:00",
     "zWphtlXZfIc": "2026-12-07T21:57:46+00:00",
-    "TtrQoH9ppgg": "2026-12-07T23:09:19+00:00"
+    "TtrQoH9ppgg": "2026-12-07T23:09:19+00:00",
+    "Whbn1r8NtLA": "2026-12-08T00:36:45+00:00"
   }
 }
