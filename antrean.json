@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "X1mlfbJJNdw",
-      "streamer": "Fanum",
-      "judul": "🌴 CHAPTER 5 🌴 90% 🌴 E4T",
-      "url": "https://www.youtube.com/watch?v=X1mlfbJJNdw",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-06T22:41:11+00:00",
-      "ditemukan": "2026-12-06T23:53:39Z",
-      "status": "baru"
-    },
-    {
       "id": "GcLYjLWolEI",
       "streamer": "RayAsianBoy",
       "judul": "BUYING FURNITURE FOR THE NEW CRIB WITH RAKAI 🏠",
@@ -519,6 +508,17 @@
       "bahasa": "en",
       "terbit": "2026-12-08T00:36:45+00:00",
       "ditemukan": "2026-12-08T01:27:05Z",
+      "status": "baru"
+    },
+    {
+      "id": "E0UhhtuUKJ0",
+      "streamer": "Ade Setiawan",
+      "judul": "otw ke hamduy namun adel ON TIME",
+      "url": "https://www.youtube.com/watch?v=E0UhhtuUKJ0",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-08T02:43:43+00:00",
+      "ditemukan": "2026-12-08T03:08:02Z",
       "status": "baru"
     },
     {
@@ -914,7 +914,6 @@
     }
   ],
   "terlihat": {
-    "xJFxnFEeI1w": "2026-11-27T03:17:07+00:00",
     "v_qstnuhG1I": "2026-11-27T05:17:30+00:00",
     "OdM1CIGSfIU": "2026-11-27T08:11:43+00:00",
     "ueQiqWFK9_4": "2026-11-27T08:28:24+00:00",
@@ -1313,6 +1312,7 @@
     "SlLnfqcIc7c": "2026-12-07T21:25:07+00:00",
     "zWphtlXZfIc": "2026-12-07T21:57:46+00:00",
     "TtrQoH9ppgg": "2026-12-07T23:09:19+00:00",
-    "Whbn1r8NtLA": "2026-12-08T00:36:45+00:00"
+    "Whbn1r8NtLA": "2026-12-08T00:36:45+00:00",
+    "E0UhhtuUKJ0": "2026-12-08T02:43:43+00:00"
   }
 }
