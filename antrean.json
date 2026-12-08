@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "UTOQe_CnpJ4",
-      "streamer": "Agent 00",
-      "judul": "Conspiracy Theorists Were Right All Along..",
-      "url": "https://www.youtube.com/watch?v=UTOQe_CnpJ4",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-07T17:19:03+00:00",
-      "ditemukan": "2026-12-07T18:12:08Z",
-      "status": "baru"
-    },
-    {
-      "id": "rkWuumbbcm0",
-      "streamer": "Kai Cenat",
-      "judul": "Watching Every Marvel Movie On Stream",
-      "url": "https://www.youtube.com/watch?v=rkWuumbbcm0",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-07T19:32:29+00:00",
-      "ditemukan": "2026-12-07T22:12:02Z",
-      "status": "baru"
-    },
-    {
       "id": "l46JDWAEHUw",
       "streamer": "Agent 00",
       "judul": "I Got Banned From Emma AI..",
@@ -508,6 +486,28 @@
       "bahasa": "en",
       "terbit": "2026-12-08T17:00:26+00:00",
       "ditemukan": "2026-12-08T18:00:52Z",
+      "status": "baru"
+    },
+    {
+      "id": "NqY_ixVT6Ak",
+      "streamer": "Kai Cenat",
+      "judul": "Road To Doomsday | Behind The Scenes",
+      "url": "https://www.youtube.com/watch?v=NqY_ixVT6Ak",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-08T18:00:29+00:00",
+      "ditemukan": "2026-12-08T19:11:11Z",
+      "status": "baru"
+    },
+    {
+      "id": "CMUYKcJaqto",
+      "streamer": "Agent 00",
+      "judul": "Hunting Down an Armed Cop Killer..",
+      "url": "https://www.youtube.com/watch?v=CMUYKcJaqto",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-08T18:18:09+00:00",
+      "ditemukan": "2026-12-08T19:11:12Z",
       "status": "baru"
     },
     {
@@ -915,9 +915,6 @@
     }
   ],
   "terlihat": {
-    "-qhFIFlwsAw": "2026-11-27T23:00:15+00:00",
-    "voH_x5DQxCE": "2026-11-28T03:05:09+00:00",
-    "pfcXFwj8Ubg": "2026-11-28T05:00:24+00:00",
     "K4zOvAbc1XA": "2026-11-28T05:04:04+00:00",
     "9ryPz2y-tV4": "2026-11-28T05:40:40+00:00",
     "L-yKu_RGQQw": "2026-11-28T09:23:31+00:00",
@@ -1314,6 +1311,9 @@
     "tUY2qSP7mHY": "2026-12-08T15:00:38+00:00",
     "9e5EyqicHdY": "2026-12-08T16:22:38+00:00",
     "eHcpeu_SGuI": "2026-12-08T16:46:44+00:00",
-    "z5qgIZC9UqE": "2026-12-08T17:00:26+00:00"
+    "z5qgIZC9UqE": "2026-12-08T17:00:26+00:00",
+    "NqY_ixVT6Ak": "2026-12-08T18:00:29+00:00",
+    "CMUYKcJaqto": "2026-12-08T18:18:09+00:00",
+    "ixu7YKY8t9E": "2026-12-08T19:00:10+00:00"
   }
 }
