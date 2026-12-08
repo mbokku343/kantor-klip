@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "9mpVcmvK4DY",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=9mpVcmvK4DY",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-07T16:37:51+00:00",
-      "ditemukan": "2026-12-07T17:12:05Z",
-      "status": "baru"
-    },
-    {
-      "id": "-rtwfpcz55c",
-      "streamer": "Slebew Gaming",
-      "judul": "LIVE MALAM HARI MAIN BULLY",
-      "url": "https://www.youtube.com/watch?v=-rtwfpcz55c",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-07T17:00:06+00:00",
-      "ditemukan": "2026-12-07T17:12:04Z",
-      "status": "baru"
-    },
-    {
-      "id": "9C6tilg1sP8",
-      "streamer": "TheBurntPeanut",
-      "judul": "Our Toughest Loss Yet | Rob Run",
-      "url": "https://www.youtube.com/watch?v=9C6tilg1sP8",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-07T17:01:09+00:00",
-      "ditemukan": "2026-12-07T17:12:05Z",
-      "status": "baru"
-    },
-    {
       "id": "UTOQe_CnpJ4",
       "streamer": "Agent 00",
       "judul": "Conspiracy Theorists Were Right All Along..",
@@ -508,6 +475,39 @@
       "bahasa": "id",
       "terbit": "2026-12-08T15:00:38+00:00",
       "ditemukan": "2026-12-08T15:16:12Z",
+      "status": "baru"
+    },
+    {
+      "id": "9e5EyqicHdY",
+      "streamer": "Luthfi Halimawan",
+      "judul": "GETAMPED NIGHT",
+      "url": "https://www.youtube.com/watch?v=9e5EyqicHdY",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-08T16:22:38+00:00",
+      "ditemukan": "2026-12-08T18:00:49Z",
+      "status": "baru"
+    },
+    {
+      "id": "eHcpeu_SGuI",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=eHcpeu_SGuI",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-08T16:46:44+00:00",
+      "ditemukan": "2026-12-08T18:00:51Z",
+      "status": "baru"
+    },
+    {
+      "id": "z5qgIZC9UqE",
+      "streamer": "TheBurntPeanut",
+      "judul": "Peanut Starts A Revolutionary War | ROB RUN",
+      "url": "https://www.youtube.com/watch?v=z5qgIZC9UqE",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-08T17:00:26+00:00",
+      "ditemukan": "2026-12-08T18:00:52Z",
       "status": "baru"
     },
     {
@@ -915,9 +915,6 @@
     }
   ],
   "terlihat": {
-    "cIP7foUraNc": "2026-11-27T19:41:37+00:00",
-    "0Wpk_6q1UqM": "2026-11-27T20:09:42+00:00",
-    "tqd6iXrW12w": "2026-11-27T21:00:06+00:00",
     "-qhFIFlwsAw": "2026-11-27T23:00:15+00:00",
     "voH_x5DQxCE": "2026-11-28T03:05:09+00:00",
     "pfcXFwj8Ubg": "2026-11-28T05:00:24+00:00",
@@ -1314,6 +1311,9 @@
     "plWU-patIkY": "2026-12-08T14:02:57+00:00",
     "JJZW0tU1jQ8": "2026-12-08T14:53:23+00:00",
     "WdjF-1MRk8Q": "2026-12-08T15:00:30+00:00",
-    "tUY2qSP7mHY": "2026-12-08T15:00:38+00:00"
+    "tUY2qSP7mHY": "2026-12-08T15:00:38+00:00",
+    "9e5EyqicHdY": "2026-12-08T16:22:38+00:00",
+    "eHcpeu_SGuI": "2026-12-08T16:46:44+00:00",
+    "z5qgIZC9UqE": "2026-12-08T17:00:26+00:00"
   }
 }
