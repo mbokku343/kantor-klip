@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "XnqPCrtx1Hg",
-      "streamer": "Antarixa",
-      "judul": "MALAM SAMA AKAK #1",
-      "url": "https://www.youtube.com/watch?v=XnqPCrtx1Hg",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-07T08:20:41+00:00",
-      "ditemukan": "2026-12-07T08:53:35Z",
-      "status": "baru"
-    },
-    {
-      "id": "NdpBPU38nT4",
-      "streamer": "Antarixa",
-      "judul": "MALAM SAMA OPAH #10",
-      "url": "https://www.youtube.com/watch?v=NdpBPU38nT4",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-07T09:03:17+00:00",
-      "ditemukan": "2026-12-07T10:29:27Z",
-      "status": "baru"
-    },
-    {
       "id": "JGUdZA5nMQg",
       "streamer": "Slebew Gaming",
       "judul": "LIVE SORE HARI MAIN BULLY",
@@ -519,6 +497,28 @@
       "bahasa": "id",
       "terbit": "2026-12-08T12:11:30+00:00",
       "ditemukan": "2026-12-08T12:14:08Z",
+      "status": "baru"
+    },
+    {
+      "id": "rt8qVZoInkE",
+      "streamer": "Luthfi Halimawan",
+      "judul": "XXGANK FULL TEAM HORROR! - DEATH DEALER",
+      "url": "https://www.youtube.com/watch?v=rt8qVZoInkE",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-08T12:19:33+00:00",
+      "ditemukan": "2026-12-08T13:32:22Z",
+      "status": "baru"
+    },
+    {
+      "id": "fnuIouEGaEo",
+      "streamer": "DeanKT",
+      "judul": "BERPERANG MELAWAN POHON KEMBALI - TREE HATES YOU",
+      "url": "https://www.youtube.com/watch?v=fnuIouEGaEo",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-08T13:06:13+00:00",
+      "ditemukan": "2026-12-08T13:32:21Z",
       "status": "baru"
     },
     {
@@ -914,8 +914,6 @@
     }
   ],
   "terlihat": {
-    "oLJlAeuVQgU": "2026-11-27T17:17:14+00:00",
-    "RjQFiu51ArE": "2026-11-27T18:27:22+00:00",
     "Qi_ySF2S3ms": "2026-11-27T18:50:48+00:00",
     "_YyxT4nDrD8": "2026-11-27T19:00:19+00:00",
     "YjNXmFwhy34": "2026-11-27T19:12:12+00:00",
@@ -1313,6 +1311,8 @@
     "_UkN3P-hFa8": "2026-12-08T11:22:30+00:00",
     "OZcJDHbQoV4": "2026-12-08T11:23:26+00:00",
     "iK0g9h4ZZ4o": "2026-12-08T11:43:34+00:00",
-    "bcFTyL1KjDs": "2026-12-08T12:11:30+00:00"
+    "bcFTyL1KjDs": "2026-12-08T12:11:30+00:00",
+    "rt8qVZoInkE": "2026-12-08T12:19:33+00:00",
+    "fnuIouEGaEo": "2026-12-08T13:06:13+00:00"
   }
 }
