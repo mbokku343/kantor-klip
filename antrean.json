@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "QtJcqKclDtI",
-      "streamer": "MiawAug",
-      "judul": "Lohh Ada Kakak Rose Menjadi Musuh - Malam Sama Ayam Roblox",
-      "url": "https://www.youtube.com/watch?v=QtJcqKclDtI",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-07T15:15:14+00:00",
-      "ditemukan": "2026-12-07T17:12:06Z",
-      "status": "baru"
-    },
-    {
       "id": "9mpVcmvK4DY",
       "streamer": "FEBY KURNIAWAN",
       "judul": "jalan - jalan di jalur extreme",
@@ -497,6 +486,17 @@
       "bahasa": null,
       "terbit": "2026-12-08T14:53:23+00:00",
       "ditemukan": "2026-12-08T15:16:12Z",
+      "status": "baru"
+    },
+    {
+      "id": "WdjF-1MRk8Q",
+      "streamer": "MiawAug",
+      "judul": "Tamat Sudah Chapter 3 - Malam Sama Ayam Roblox",
+      "url": "https://www.youtube.com/watch?v=WdjF-1MRk8Q",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-08T15:00:30+00:00",
+      "ditemukan": "2026-12-08T16:24:16Z",
       "status": "baru"
     },
     {
@@ -915,8 +915,6 @@
     }
   ],
   "terlihat": {
-    "dPwW0GtJV2k": "2026-11-27T19:34:35+00:00",
-    "gnss7Lm99G8": "2026-11-27T19:38:47+00:00",
     "cIP7foUraNc": "2026-11-27T19:41:37+00:00",
     "0Wpk_6q1UqM": "2026-11-27T20:09:42+00:00",
     "tqd6iXrW12w": "2026-11-27T21:00:06+00:00",
@@ -983,6 +981,7 @@
     "k1a9C11imZ8": "2026-11-29T20:25:53+00:00",
     "pEtkQRhvsZM": "2026-11-29T21:00:20+00:00",
     "qQJOO56kds0": "2026-11-29T21:22:17+00:00",
+    "YjNXmFwhy34": "2026-11-29T21:39:29+00:00",
     "M4zv8gyNZXs": "2026-11-29T21:45:11+00:00",
     "IoukQQO4LJE": "2026-11-29T22:43:00+00:00",
     "tTdLJUn7UOQ": "2026-11-30T00:02:23+00:00",
@@ -1314,6 +1313,7 @@
     "YXtrDoixAao": "2026-12-08T14:00:58+00:00",
     "plWU-patIkY": "2026-12-08T14:02:57+00:00",
     "JJZW0tU1jQ8": "2026-12-08T14:53:23+00:00",
+    "WdjF-1MRk8Q": "2026-12-08T15:00:30+00:00",
     "tUY2qSP7mHY": "2026-12-08T15:00:38+00:00"
   }
 }
