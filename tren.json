@@ -1,90 +1,90 @@
 {
-  "diperbarui": "2026-12-07T23:21:49Z",
+  "diperbarui": "2026-12-08T23:18:31Z",
   "calon_streamer": [
     {
-      "nama": "MrBeast Gaming",
-      "channel_id": "UCIPPMRA040LQr5QPyJEbmXA",
+      "nama": "Dagar",
+      "channel_id": "UCEs5MQjXJq27-X2vgdwtYDw",
       "jumlah": 1,
-      "views": 42865737,
+      "views": 2382149,
       "kategori": "Gaming",
-      "contoh": "GTA 6 Without Breaking Any Laws!",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "en"
-    },
-    {
-      "nama": "Nacho",
-      "channel_id": "UC8EkcHOycB94lHDkbAPSnQA",
-      "jumlah": 1,
-      "views": 1946474,
-      "kategori": "Gaming",
-      "contoh": "Hice un BÚNKER Anti ARAÑAS en Minecraft!",
+      "contoh": "Adoptado por FAMILIA SONIC REALISTA en Minecraft!",
       "streamer": true,
       "ada_live": false,
       "bahasa": "es"
     },
     {
+      "nama": "T2F JELLY95",
+      "channel_id": "UCtp_gZUmgQfceEjuDOw-vZQ",
+      "jumlah": 1,
+      "views": 2169296,
+      "kategori": "Gaming",
+      "contoh": "KABUR NENEK DAN KAK ROS JADI HANTU",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
       "nama": "arled city",
       "channel_id": "UCc7J32to6dDMI2jJcHYH2DA",
       "jumlah": 1,
-      "views": 1892005,
+      "views": 2154100,
       "kategori": "Gaming",
-      "contoh": "rina tamaki kembali menjadi streamer horor, tapi diganggu terus!! SAKURA SCHOOL SIMULATOR",
+      "contoh": "Taiga kembali stream horor disekitar kawasan kota! SAKURA SCHOOL SIMULATOR",
       "streamer": true,
       "ada_live": false,
       "bahasa": "en"
     },
     {
-      "nama": "cherry",
-      "channel_id": "UC0cw-zZ5oO4QQzcFlsLPo6A",
+      "nama": "Dunia Hana Blox",
+      "channel_id": "UC2hOob8KY3b1Ql_FeZMusuA",
       "jumlah": 1,
-      "views": 1431103,
+      "views": 1169620,
       "kategori": "Gaming",
-      "contoh": "RUMAH OPAH KEBANJIRAN | ROBLOX",
+      "contoh": "🔴 LIVE MALAM SAMA NENEK! Bisa Kabur dari Rumah Opah? 😱 | Night With Opah Roblox",
       "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Abi Yuricho",
-      "channel_id": "UCJ6mw6xMzTcA3waLIbTuBog",
-      "jumlah": 1,
-      "views": 1430777,
-      "kategori": "Gaming",
-      "contoh": "MISTERI IPIN MENINGGAL Part 10",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "modinner",
-      "channel_id": "UCecYCrt85AJiDSNT8sXOH7g",
-      "jumlah": 1,
-      "views": 1026757,
-      "kategori": "Gaming",
-      "contoh": "KITA BERTAHAN HIDUP DARI KEJARAN ANOMALI KAKAK DI MALAM HARI 😱 | ROBLOX MALAM SAMA KAKAK",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Vincent Tristan",
-      "channel_id": "UCKVJCB7zSTRcS6Dl70fV1bg",
-      "jumlah": 1,
-      "views": 755878,
-      "kategori": "Gaming",
-      "contoh": "TROLLS CANT BREAK THIS TOWER 4? - ROBLOX",
-      "streamer": true,
-      "ada_live": false,
+      "ada_live": true,
       "bahasa": "id"
     },
     {
       "nama": "RineeLoyyy",
       "channel_id": "UCZLwf6USyWJXkdMIEWnKVpw",
       "jumlah": 1,
-      "views": 716799,
+      "views": 764902,
       "kategori": "Gaming",
-      "contoh": "DAY 61 (2) MARATHON ROAD TO 1000 IMMORTAL, SEMANGAT!!",
+      "contoh": "SCRIM - BATTLE OF IMMORTAL!",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "PUBG MOBILE Indonesia",
+      "channel_id": "UCkB_AwGXxPAKdahxGHpeC4Q",
+      "jumlah": 1,
+      "views": 696091,
+      "kategori": "Gaming",
+      "contoh": "PUBG MOBILE | FLASH CREATOR RUMBLE – FINAL BATTLE: Perebutan Takhta Juara! | DAY 2",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Kementerian Kegelapan",
+      "channel_id": "UCRnL2AzosvIgCoPwOhFYe7w",
+      "jumlah": 1,
+      "views": 396363,
+      "kategori": "Gaming",
+      "contoh": "GIBRAN MABAR GTA 6: WELCOME TO IKN CITY!",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Dunia Budi Roblox",
+      "channel_id": "UCJ9v-fDARn2Vyl1TX9PfVyA",
+      "jumlah": 1,
+      "views": 372597,
+      "kategori": "Gaming",
+      "contoh": "Yuta Mio Balap Mobil Di Jalur Extreme Penuh Lumpur, Baby Celine Jatuh Ke Jurang? | ROBLOX",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
@@ -92,12 +92,34 @@
   ],
   "kreator_hiburan_trending": [
     {
-      "nama": "Avenziqo Z",
-      "channel_id": "UC5q1V8YUoxb81N_aaqjT2cg",
+      "nama": "mitti ke Hero ",
+      "channel_id": "UCK9Pt7hl8nN_kb1uAP4l0Ig",
       "jumlah": 2,
-      "views": 76297194,
+      "views": 178939212,
       "kategori": "Hiburan",
-      "contoh": "DON'T CHECK THE SOUND 😭😭",
+      "contoh": "funny video",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "hi"
+    },
+    {
+      "nama": "Golden Paws",
+      "channel_id": "UCcO9IcvKI2GPVDoUopVKlLQ",
+      "jumlah": 2,
+      "views": 164408340,
+      "kategori": "Hiburan",
+      "contoh": "#funny #challenge #comedy",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "en"
+    },
+    {
+      "nama": "kool",
+      "channel_id": "UCZAM0FHeheYD31r2J2NeoAw",
+      "jumlah": 2,
+      "views": 67656718,
+      "kategori": "Hiburan",
+      "contoh": "He thought he was safe… until the paint roller came out 💀#funny #shorts #comedy",
       "streamer": false,
       "ada_live": false,
       "bahasa": "en"
@@ -106,20 +128,9 @@
       "nama": "K-milaTV",
       "channel_id": "UCRHjv5iA-51-vPUEJA_4fPw",
       "jumlah": 2,
-      "views": 42707892,
+      "views": 45837006,
       "kategori": "Hiburan",
       "contoh": "Cewek ini punya perostan canggih‼️😂",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Dunia Ucok",
-      "channel_id": "UC1a2tMDPqn5dp9TuP5RRTnQ",
-      "jumlah": 2,
-      "views": 37560610,
-      "kategori": "Hiburan",
-      "contoh": "Ucok Mencari pemadam🧯",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -128,7 +139,7 @@
       "nama": "OMPINGG",
       "channel_id": "UCFdbaTWyvuZqUtZFrpw3i2w",
       "jumlah": 2,
-      "views": 35584680,
+      "views": 39116532,
       "kategori": "Hiburan",
       "contoh": "emak kesal ojan yang beruntung",
       "streamer": false,
@@ -139,7 +150,7 @@
       "nama": "Alasan Menarik",
       "channel_id": "UCOIn-xZfa-3kgiQe5X79X3g",
       "jumlah": 2,
-      "views": 31422010,
+      "views": 33733838,
       "kategori": "Hiburan",
       "contoh": "Malah Keterusan 😂",
       "streamer": false,
@@ -150,7 +161,7 @@
       "nama": "Adam Hidayat",
       "channel_id": "UCy9vIXQKi6VvvUWg4icClnA",
       "jumlah": 2,
-      "views": 28866860,
+      "views": 30362600,
       "kategori": "Hiburan",
       "contoh": "AZKA BERANI DATENG KERUMAH BUAT KETEMU MOA❗️TERNYATA MALAH DI TOLAK MOA😱",
       "streamer": false,
@@ -161,34 +172,23 @@
       "nama": "KITZVE",
       "channel_id": "UCsG8TheOeU2yca5dfu9EzZw",
       "jumlah": 2,
-      "views": 22616750,
+      "views": 24613546,
       "kategori": "Hiburan",
       "contoh": "Saat Jam Kosong, Kelas Berubah Jadi Bis 😂",
       "streamer": false,
       "ada_live": false,
       "bahasa": "zx"
-    },
-    {
-      "nama": "Mommy Toons",
-      "channel_id": "UCTFLNP7i0_9DR2NPWsFoCFw",
-      "jumlah": 2,
-      "views": 20768910,
-      "kategori": "Hiburan",
-      "contoh": "ADA-ADA AJA KELAKUAN ANAK ANJING | Mommy Toons #dog #cutedog #cat #cats #cutecat #funny #comedy",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
     }
   ],
   "topik_gaming": [
     "roblox",
-    "flash",
-    "rumble",
-    "creator",
-    "rumah",
-    "anomali"
+    "minecraft",
+    "ourastore",
+    "scrim",
+    "yuta",
+    "mio"
   ],
-  "jumlah_video": 150,
+  "jumlah_video": 151,
   "teratas": [
     {
       "id": "hGP3VBb9-hw",
@@ -198,37 +198,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 183279592
-    },
-    {
-      "id": "Hf7GJxZNo3c",
-      "judul": "Little girl uses her savings to rescue a mouse trapped in an arcade game",
-      "channel": "Kanshi Khunte",
-      "channel_id": "UC_ZODN-lCQklJJdKAeN6T8A",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 150450957
-    },
-    {
-      "id": "Y39JLAG061I",
-      "judul": "#funny #comedy #parenting #memes",
-      "channel": "Paleaae Faster",
-      "channel_id": "UCoLENgpy7QpYVRDrcEsXJpA",
-      "kategori": "Komedi",
-      "live": false,
-      "bahasa": "en",
-      "views": 139223345
-    },
-    {
-      "id": "cMkrUFxsECA",
-      "judul": "Das beste Gefühl für Eltern ist zu wissen, dass ihr Kind auch unterwegs vorbereitet ist. 🥺🐧❤️ Mit",
-      "channel": "Pingualert",
-      "channel_id": "UChsvxFjLFJIKA1lmnWax8Yg",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "de",
-      "views": 57162146
+      "views": 219259897
     },
     {
       "id": "yHeKiFMx_PM",
@@ -238,7 +208,57 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "hi",
-      "views": 56566309
+      "views": 98160239
+    },
+    {
+      "id": "VaRKZgKC6xY",
+      "judul": "funny video",
+      "channel": "mitti ke Hero ",
+      "channel_id": "UCK9Pt7hl8nN_kb1uAP4l0Ig",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "hi",
+      "views": 89469606
+    },
+    {
+      "id": "VaRKZgKC6xY",
+      "judul": "funny video",
+      "channel": "mitti ke Hero ",
+      "channel_id": "UCK9Pt7hl8nN_kb1uAP4l0Ig",
+      "kategori": "Komedi",
+      "live": false,
+      "bahasa": "hi",
+      "views": 89469606
+    },
+    {
+      "id": "WvMrs4XU5rk",
+      "judul": "#funny #challenge #comedy",
+      "channel": "Golden Paws",
+      "channel_id": "UCcO9IcvKI2GPVDoUopVKlLQ",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "en",
+      "views": 82204170
+    },
+    {
+      "id": "WvMrs4XU5rk",
+      "judul": "#funny #challenge #comedy",
+      "channel": "Golden Paws",
+      "channel_id": "UCcO9IcvKI2GPVDoUopVKlLQ",
+      "kategori": "Komedi",
+      "live": false,
+      "bahasa": "en",
+      "views": 82204170
+    },
+    {
+      "id": "cMkrUFxsECA",
+      "judul": "Das beste Gefühl für Eltern ist zu wissen, dass ihr Kind auch unterwegs vorbereitet ist. 🥺🐧❤️ Mit",
+      "channel": "Pingualert",
+      "channel_id": "UChsvxFjLFJIKA1lmnWax8Yg",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "de",
+      "views": 59691760
     },
     {
       "id": "JoJL4XXaZYs",
@@ -248,37 +268,17 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "ru",
-      "views": 46850687
+      "views": 48453721
     },
     {
-      "id": "YJ6MBae2ODE",
-      "judul": "GTA 6 Without Breaking Any Laws!",
-      "channel": "MrBeast Gaming",
-      "channel_id": "UCIPPMRA040LQr5QPyJEbmXA",
-      "kategori": "Gaming",
-      "live": false,
-      "bahasa": "en",
-      "views": 42865737
-    },
-    {
-      "id": "bUHeby5I5v8",
-      "judul": "DON'T CHECK THE SOUND 😭😭",
-      "channel": "Avenziqo Z",
-      "channel_id": "UC5q1V8YUoxb81N_aaqjT2cg",
+      "id": "LuBDNW3OSu8",
+      "judul": "#funny #chihuahua",
+      "channel": "MAHMUD TALUKDAR",
+      "channel_id": "UCnPmNmF3tnxVbTNPVpjkOyg",
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 38148597
-    },
-    {
-      "id": "bUHeby5I5v8",
-      "judul": "DON'T CHECK THE SOUND 😭😭",
-      "channel": "Avenziqo Z",
-      "channel_id": "UC5q1V8YUoxb81N_aaqjT2cg",
-      "kategori": "Komedi",
-      "live": false,
-      "bahasa": "en",
-      "views": 38148597
+      "views": 47545318
     },
     {
       "id": "FmxBZhwFY_k",
@@ -288,7 +288,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 29602848
+      "views": 40511187
     }
   ]
 }
