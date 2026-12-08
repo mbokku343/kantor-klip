@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "FtqbI6olYl4",
-      "streamer": "Rakai",
-      "judul": "i got arrested...",
-      "url": "https://www.youtube.com/watch?v=FtqbI6olYl4",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-07T04:27:24+00:00",
-      "ditemukan": "2026-12-07T06:26:55Z",
-      "status": "baru"
-    },
-    {
-      "id": "P2U4ohfO0kw",
-      "streamer": "Rakai",
-      "judul": "I Bought Reece A CHANEL Bag 🔥👜!",
-      "url": "https://www.youtube.com/watch?v=P2U4ohfO0kw",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-07T04:56:32+00:00",
-      "ditemukan": "2026-12-07T06:26:55Z",
-      "status": "baru"
-    },
-    {
       "id": "XnqPCrtx1Hg",
       "streamer": "Antarixa",
       "judul": "MALAM SAMA AKAK #1",
@@ -519,6 +497,28 @@
       "bahasa": null,
       "terbit": "2026-12-08T10:54:25+00:00",
       "ditemukan": "2026-12-08T11:08:04Z",
+      "status": "baru"
+    },
+    {
+      "id": "iK0g9h4ZZ4o",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=iK0g9h4ZZ4o",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-08T11:43:34+00:00",
+      "ditemukan": "2026-12-08T12:14:08Z",
+      "status": "baru"
+    },
+    {
+      "id": "bcFTyL1KjDs",
+      "streamer": "Ghifamus NFX",
+      "judul": "🔴 LIVE | MISTERI KERAN DIRUMAH OPAH?!!😱 #robloxindonesia #ghifamusnfx #shorts",
+      "url": "https://www.youtube.com/watch?v=bcFTyL1KjDs",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-08T12:11:30+00:00",
+      "ditemukan": "2026-12-08T12:14:08Z",
       "status": "baru"
     },
     {
@@ -914,11 +914,6 @@
     }
   ],
   "terlihat": {
-    "ddQZAhCq5CY": "2026-11-27T13:00:27+00:00",
-    "Ve890zQDKhI": "2026-11-27T13:14:44+00:00",
-    "ua7RVNbVrPE": "2026-11-27T13:34:17+00:00",
-    "lgB74W39Y_A": "2026-11-27T15:31:44+00:00",
-    "smRUDCmsx-k": "2026-11-27T16:53:39+00:00",
     "oLJlAeuVQgU": "2026-11-27T17:17:14+00:00",
     "RjQFiu51ArE": "2026-11-27T18:27:22+00:00",
     "Qi_ySF2S3ms": "2026-11-27T18:50:48+00:00",
@@ -1313,6 +1308,11 @@
     "mkPOonlyx-w": "2026-12-08T06:37:11+00:00",
     "eFrNgTW3MDI": "2026-12-08T08:35:11+00:00",
     "wksjnqaaIVg": "2026-12-08T10:50:33+00:00",
-    "1U8L4tdW9UY": "2026-12-08T10:54:25+00:00"
+    "1U8L4tdW9UY": "2026-12-08T10:54:25+00:00",
+    "_wP5pqmQxxs": "2026-12-08T11:00:20+00:00",
+    "_UkN3P-hFa8": "2026-12-08T11:22:30+00:00",
+    "OZcJDHbQoV4": "2026-12-08T11:23:26+00:00",
+    "iK0g9h4ZZ4o": "2026-12-08T11:43:34+00:00",
+    "bcFTyL1KjDs": "2026-12-08T12:11:30+00:00"
   }
 }
