@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "UxEn47IDKW4",
-      "streamer": "Rakai",
-      "judul": "HANGING W/ THE BROS",
-      "url": "https://www.youtube.com/watch?v=UxEn47IDKW4",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-08T23:12:57+00:00",
-      "ditemukan": "2026-12-09T00:10:25Z",
-      "status": "baru"
-    },
-    {
-      "id": "t4IV9GZFwTs",
-      "streamer": "RayAsianBoy",
-      "judul": "SHOPPING FOR RAKAI FIRST CAR MADI BIRTHDAY🎉",
-      "url": "https://www.youtube.com/watch?v=t4IV9GZFwTs",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-08T23:30:33+00:00",
-      "ditemukan": "2026-12-09T00:10:24Z",
-      "status": "baru"
-    },
-    {
-      "id": "6DiAjfL3AXY",
-      "streamer": "TheBurntPeanut",
-      "judul": "🔴LIVE | NEW FORTNITE FIRST PERSON | w/ John & Kona | HALF & HALF STREAM | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=6DiAjfL3AXY",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-09T00:05:05+00:00",
-      "ditemukan": "2026-12-09T00:10:25Z",
-      "status": "baru"
-    },
-    {
       "id": "Cx5tgY6LKm8",
       "streamer": "Rakai",
       "judul": "I Went Car Shopping For The First Time 👀🚗!",
@@ -497,6 +464,39 @@
       "bahasa": "en",
       "terbit": "2026-12-09T17:08:51+00:00",
       "ditemukan": "2026-12-09T17:40:59Z",
+      "status": "baru"
+    },
+    {
+      "id": "pHkasEQIynU",
+      "streamer": "Rakai",
+      "judul": "⭐️CLICK⭐️HERE⭐️NOW⭐️EARLY⭐️STREAM⭐️w/AGENT",
+      "url": "https://www.youtube.com/watch?v=pHkasEQIynU",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-09T19:15:47+00:00",
+      "ditemukan": "2026-12-09T20:33:59Z",
+      "status": "baru"
+    },
+    {
+      "id": "1iSn4Dco2LA",
+      "streamer": "RayAsianBoy",
+      "judul": "CAR SHOPPING WITH RAKAI AND AGENT 🏓",
+      "url": "https://www.youtube.com/watch?v=1iSn4Dco2LA",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-09T19:35:33+00:00",
+      "ditemukan": "2026-12-09T20:33:57Z",
+      "status": "baru"
+    },
+    {
+      "id": "yT2MuKI1azo",
+      "streamer": "Nastasia Deline",
+      "judul": "EH KANGEN ZUZUR",
+      "url": "https://www.youtube.com/watch?v=yT2MuKI1azo",
+      "format": "face916",
+      "bahasa": null,
+      "terbit": "2026-12-09T19:38:09+00:00",
+      "ditemukan": "2026-12-09T20:33:58Z",
       "status": "baru"
     },
     {
@@ -916,10 +916,6 @@
     }
   ],
   "terlihat": {
-    "VuwAkKj1cDo": "2026-11-29T18:08:10+00:00",
-    "Cv6PMq0y74Q": "2026-11-29T18:12:19+00:00",
-    "FqsOxDalo6U": "2026-11-29T18:23:31+00:00",
-    "KWGa69phlNY": "2026-11-29T18:33:23+00:00",
     "mLeiKV4MqHg": "2026-11-29T18:44:30+00:00",
     "7d6NkoWD4J0": "2026-11-29T19:00:17+00:00",
     "ZJxDrGS_p-M": "2026-11-29T20:17:13+00:00",
@@ -1173,6 +1169,7 @@
     "FqdVE89M8OM": "2026-12-05T21:21:44+00:00",
     "OcMxgOzy4QM": "2026-12-05T21:46:01+00:00",
     "PwsBRiwOB7E": "2026-12-05T22:07:14+00:00",
+    "QmZBXwcLokc": "2026-12-05T22:20:45+00:00",
     "uOw9hlP44jI": "2026-12-05T22:21:13+00:00",
     "4x_1Nn0dX28": "2026-12-06T00:05:38+00:00",
     "MX1XKB8fbjk": "2026-12-06T00:52:32+00:00",
@@ -1315,6 +1312,9 @@
     "zlKRSCJDL7s": "2026-12-09T16:51:05+00:00",
     "1gXN7r41Cq4": "2026-12-09T16:51:40+00:00",
     "SrD9Yc8QkA8": "2026-12-09T17:08:51+00:00",
-    "axDxBVfc2rI": "2026-12-09T19:00:12+00:00"
+    "axDxBVfc2rI": "2026-12-09T19:00:12+00:00",
+    "pHkasEQIynU": "2026-12-09T19:15:47+00:00",
+    "1iSn4Dco2LA": "2026-12-09T19:35:33+00:00",
+    "yT2MuKI1azo": "2026-12-09T19:38:09+00:00"
   }
 }
