@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "FhpEyLk6AXw",
-      "streamer": "Slebew Gaming",
-      "judul": "😱 INI GAME ATAU FILM?! Spider-Man 2 DLSS 5 Bikin MELONGO!",
-      "url": "https://www.youtube.com/watch?v=FhpEyLk6AXw",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-08T03:44:38+00:00",
-      "ditemukan": "2026-12-08T04:17:04Z",
-      "status": "baru"
-    },
-    {
       "id": "qduKmDWOyCw",
       "streamer": "Antarixa",
       "judul": "MALAM SAMA JARJIT #1",
@@ -508,6 +497,17 @@
       "bahasa": "en",
       "terbit": "2026-12-09T00:05:05+00:00",
       "ditemukan": "2026-12-09T00:10:25Z",
+      "status": "baru"
+    },
+    {
+      "id": "Cx5tgY6LKm8",
+      "streamer": "Rakai",
+      "judul": "I Went Car Shopping For The First Time 👀🚗!",
+      "url": "https://www.youtube.com/watch?v=Cx5tgY6LKm8",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-09T02:50:21+00:00",
+      "ditemukan": "2026-12-09T03:25:27Z",
       "status": "baru"
     },
     {
@@ -915,7 +915,6 @@
     }
   ],
   "terlihat": {
-    "ZKPZlCUjmhI": "2026-11-28T19:00:32+00:00",
     "fO4hjjvfKDM": "2026-11-28T19:59:36+00:00",
     "qAeoJAJ-2Rk": "2026-11-28T21:00:10+00:00",
     "LMuYtlBEnbM": "2026-11-28T21:25:13+00:00",
@@ -1314,6 +1313,7 @@
     "8rqpBp1O0b8": "2026-12-08T22:00:17+00:00",
     "UxEn47IDKW4": "2026-12-08T23:12:57+00:00",
     "t4IV9GZFwTs": "2026-12-08T23:30:33+00:00",
-    "6DiAjfL3AXY": "2026-12-09T00:05:05+00:00"
+    "6DiAjfL3AXY": "2026-12-09T00:05:05+00:00",
+    "Cx5tgY6LKm8": "2026-12-09T02:50:21+00:00"
   }
 }
