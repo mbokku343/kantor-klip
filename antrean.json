@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "tUY2qSP7mHY",
-      "streamer": "DeanKT",
-      "judul": "RIZKY FEBIAN AJA MEMBER MASA KALIAN ENGGA.. GTA 6",
-      "url": "https://www.youtube.com/watch?v=tUY2qSP7mHY",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-08T15:00:38+00:00",
-      "ditemukan": "2026-12-08T15:16:12Z",
-      "status": "baru"
-    },
-    {
-      "id": "9e5EyqicHdY",
-      "streamer": "Luthfi Halimawan",
-      "judul": "GETAMPED NIGHT",
-      "url": "https://www.youtube.com/watch?v=9e5EyqicHdY",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-08T16:22:38+00:00",
-      "ditemukan": "2026-12-08T18:00:49Z",
-      "status": "baru"
-    },
-    {
       "id": "eHcpeu_SGuI",
       "streamer": "FEBY KURNIAWAN",
       "judul": "jalan - jalan di jalur extreme",
@@ -497,6 +475,28 @@
       "bahasa": "id",
       "terbit": "2026-12-09T13:12:10+00:00",
       "ditemukan": "2026-12-09T13:49:30Z",
+      "status": "baru"
+    },
+    {
+      "id": "A7I8AzFPu74",
+      "streamer": "DeanKT",
+      "judul": "AKU MENDAPATKAN MOBIL PAUL WALKER 1995 MITSUBISHI.. GTA 6",
+      "url": "https://www.youtube.com/watch?v=A7I8AzFPu74",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-09T15:00:40+00:00",
+      "ditemukan": "2026-12-09T15:50:36Z",
+      "status": "baru"
+    },
+    {
+      "id": "ZL1IvVG0Vdo",
+      "streamer": "Luthfi Halimawan",
+      "judul": "XXGARUT VS O2H DI VOLLEY! - JUST VOLLEYBALL",
+      "url": "https://www.youtube.com/watch?v=ZL1IvVG0Vdo",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-09T15:48:20+00:00",
+      "ditemukan": "2026-12-09T15:50:37Z",
       "status": "baru"
     },
     {
@@ -916,9 +916,6 @@
     }
   ],
   "terlihat": {
-    "CAjhAu_c9uc": "2026-11-29T13:52:31+00:00",
-    "t2t7RVDCRec": "2026-11-29T14:16:18+00:00",
-    "ZJxDrGS_p-M": "2026-11-29T14:31:29+00:00",
     "3wGdgzabq0g": "2026-11-29T14:43:03+00:00",
     "d5hPWZGjYLs": "2026-11-29T15:04:48+00:00",
     "d40KZtuxkis": "2026-11-29T16:28:38+00:00",
@@ -1001,6 +998,7 @@
     "gNDd1X9qXKk": "2026-12-01T12:50:40+00:00",
     "XumJ-gfQUMs": "2026-12-01T13:44:21+00:00",
     "Px7Xii_uuBw": "2026-12-01T14:00:24+00:00",
+    "9RfQEfvtPnM": "2026-12-01T14:15:46+00:00",
     "EKADHM5EJjU": "2026-12-01T15:00:04+00:00",
     "axVjjziKRew": "2026-12-01T15:15:46+00:00",
     "aJHZ15vm_VA": "2026-12-01T15:30:10+00:00",
@@ -1315,6 +1313,8 @@
     "yZYdD6A6cX4": "2026-12-09T12:05:19+00:00",
     "JgjVW9gcDqY": "2026-12-09T12:23:13+00:00",
     "d6YY9x-xn-Q": "2026-12-09T12:26:50+00:00",
-    "3RN3rnXjsq8": "2026-12-09T13:12:10+00:00"
+    "3RN3rnXjsq8": "2026-12-09T13:12:10+00:00",
+    "A7I8AzFPu74": "2026-12-09T15:00:40+00:00",
+    "ZL1IvVG0Vdo": "2026-12-09T15:48:20+00:00"
   }
 }
