@@ -3,10 +3,10 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-09T08:09:35Z"
+      "sampai": "2026-12-09T10:13:57Z"
     },
-    "ringkasan": "Cek 23 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-09T07:57:35Z",
+    "ringkasan": "4 VOD baru dari Antarixa, Dunia Hana Blox, RayAsianBoy.",
+    "diperbarui": "2026-12-09T10:01:57Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -15,11 +15,6 @@
     ],
     "menunggu": [
       "40 VOD menunggu: buka Colab → Kerjakan antrean"
-    ],
-    "mendesak": [
-      "Windah Basudara: HTTP Error 503: Service Unavailable",
-      "Kai Cenat: HTTP Error 503: Service Unavailable",
-      "RayAsianBoy: HTTP Error 503: Service Unavailable"
     ]
   },
   "klip": {
