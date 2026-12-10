@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "SrD9Yc8QkA8",
-      "streamer": "Agent 00",
-      "judul": "Car shopping with Rakai + Receiving my new car + big announcement",
-      "url": "https://www.youtube.com/watch?v=SrD9Yc8QkA8",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-09T17:08:51+00:00",
-      "ditemukan": "2026-12-09T17:40:59Z",
-      "status": "baru"
-    },
-    {
-      "id": "pHkasEQIynU",
-      "streamer": "Rakai",
-      "judul": "⭐️CLICK⭐️HERE⭐️NOW⭐️EARLY⭐️STREAM⭐️w/AGENT",
-      "url": "https://www.youtube.com/watch?v=pHkasEQIynU",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-09T19:15:47+00:00",
-      "ditemukan": "2026-12-09T20:33:59Z",
-      "status": "baru"
-    },
-    {
-      "id": "1iSn4Dco2LA",
-      "streamer": "RayAsianBoy",
-      "judul": "CAR SHOPPING WITH RAKAI AND AGENT 🏓",
-      "url": "https://www.youtube.com/watch?v=1iSn4Dco2LA",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-09T19:35:33+00:00",
-      "ditemukan": "2026-12-09T20:33:57Z",
-      "status": "baru"
-    },
-    {
       "id": "yT2MuKI1azo",
       "streamer": "Nastasia Deline",
       "judul": "EH KANGEN ZUZUR",
@@ -486,6 +453,39 @@
       "bahasa": "en",
       "terbit": "2026-12-10T14:19:12+00:00",
       "ditemukan": "2026-12-10T15:56:02Z",
+      "status": "baru"
+    },
+    {
+      "id": "mW1qkBstHnU",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=mW1qkBstHnU",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-10T16:48:31+00:00",
+      "ditemukan": "2026-12-10T17:45:56Z",
+      "status": "baru"
+    },
+    {
+      "id": "zwVwuP2yIlI",
+      "streamer": "TheBurntPeanut",
+      "judul": "Peanut’s Friends BETRAYED Him! | Rob Run",
+      "url": "https://www.youtube.com/watch?v=zwVwuP2yIlI",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-10T17:04:26+00:00",
+      "ditemukan": "2026-12-10T17:45:56Z",
+      "status": "baru"
+    },
+    {
+      "id": "9AlrK9vevvY",
+      "streamer": "Agent 00",
+      "judul": "Conspiracy Theorists Were Right AGAIN..",
+      "url": "https://www.youtube.com/watch?v=9AlrK9vevvY",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-10T17:08:09+00:00",
+      "ditemukan": "2026-12-10T17:45:54Z",
       "status": "baru"
     },
     {
@@ -917,11 +917,6 @@
     }
   ],
   "terlihat": {
-    "u79WrZ5JFik": "2026-11-30T21:00:33+00:00",
-    "qg4CaXQpXB4": "2026-11-30T21:01:35+00:00",
-    "Mv2T4N_LgCI": "2026-11-30T21:09:16+00:00",
-    "z9kJZyf2ISU": "2026-11-30T21:35:04+00:00",
-    "juBsK0GBrag": "2026-11-30T22:25:42+00:00",
     "97vdAmNGbXw": "2026-12-01T00:10:46+00:00",
     "NvavDMG-JSw": "2026-12-01T00:16:37+00:00",
     "xworQwMJMWs": "2026-12-01T03:51:20+00:00",
@@ -1316,6 +1311,11 @@
     "L1KA210V0no": "2026-12-10T13:03:51+00:00",
     "BbqDpddYo1g": "2026-12-10T14:08:01+00:00",
     "hUkThOSbLeM": "2026-12-10T14:15:30+00:00",
-    "wlTV4bN2jeA": "2026-12-10T14:19:12+00:00"
+    "wlTV4bN2jeA": "2026-12-10T14:19:12+00:00",
+    "-B-Kqg2-gvo": "2026-12-10T16:00:33+00:00",
+    "gR7H0xyTaX8": "2026-12-10T16:18:33+00:00",
+    "mW1qkBstHnU": "2026-12-10T16:48:31+00:00",
+    "zwVwuP2yIlI": "2026-12-10T17:04:26+00:00",
+    "9AlrK9vevvY": "2026-12-10T17:08:09+00:00"
   }
 }
