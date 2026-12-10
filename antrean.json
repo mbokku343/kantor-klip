@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "7kWKSYR7jBQ",
-      "streamer": "Nastasia Deline",
-      "judul": "EH KANGEN ZUZUR",
-      "url": "https://www.youtube.com/watch?v=7kWKSYR7jBQ",
-      "format": "face916",
-      "bahasa": null,
-      "terbit": "2026-12-09T11:45:20+00:00",
-      "ditemukan": "2026-12-09T13:49:30Z",
-      "status": "baru"
-    },
-    {
-      "id": "q0mY0wb0kIA",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=q0mY0wb0kIA",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-09T11:48:48+00:00",
-      "ditemukan": "2026-12-09T13:49:32Z",
-      "status": "baru"
-    },
-    {
-      "id": "yZYdD6A6cX4",
-      "streamer": "Andra ST",
-      "judul": "BUNDLE ABANG ABANGAN WEEKEND RUNNER OLD RILIS LAGI! GUA KASIH BOCORAN EVENT OLD YANG BAKAL KELUAR😱",
-      "url": "https://www.youtube.com/watch?v=yZYdD6A6cX4",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-09T12:05:19+00:00",
-      "ditemukan": "2026-12-09T13:49:33Z",
-      "status": "baru"
-    },
-    {
       "id": "JgjVW9gcDqY",
       "streamer": "Yurika Roblox",
       "judul": "live main bareng tamatin semua map horror roblox bantu tamatin ya guys #roblox #shorts  #horror",
@@ -497,6 +464,39 @@
       "bahasa": "id",
       "terbit": "2026-12-10T05:44:19+00:00",
       "ditemukan": "2026-12-10T06:56:13Z",
+      "status": "baru"
+    },
+    {
+      "id": "ctQ3YQS8UQc",
+      "streamer": "Antarixa",
+      "judul": "MALAM SAMA OPAH #13",
+      "url": "https://www.youtube.com/watch?v=ctQ3YQS8UQc",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-10T08:19:38+00:00",
+      "ditemukan": "2026-12-10T09:21:08Z",
+      "status": "baru"
+    },
+    {
+      "id": "UP1uGTsAHtc",
+      "streamer": "Ade Setiawan",
+      "judul": "IRL YTTA",
+      "url": "https://www.youtube.com/watch?v=UP1uGTsAHtc",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-10T08:35:12+00:00",
+      "ditemukan": "2026-12-10T09:21:05Z",
+      "status": "baru"
+    },
+    {
+      "id": "IaKnceqiLMQ",
+      "streamer": "Ade Setiawan",
+      "judul": "IRL YTTA",
+      "url": "https://www.youtube.com/watch?v=IaKnceqiLMQ",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-10T08:35:37+00:00",
+      "ditemukan": "2026-12-10T09:21:05Z",
       "status": "baru"
     },
     {
@@ -916,9 +916,6 @@
     }
   ],
   "terlihat": {
-    "ehUGbykGkjk": "2026-11-30T05:34:02+00:00",
-    "_FbAH5Or5ns": "2026-11-30T05:35:36+00:00",
-    "V50Rye_GtBc": "2026-11-30T05:57:27+00:00",
     "IDrpuUSQtns": "2026-11-30T11:05:59+00:00",
     "u0WJE5KhU9M": "2026-11-30T11:14:34+00:00",
     "yIt-G2gHmwI": "2026-11-30T11:21:11+00:00",
@@ -1315,6 +1312,9 @@
     "geUGCu2bMZI": "2026-12-10T05:16:55+00:00",
     "gYqjUWtIlYQ": "2026-12-10T05:44:19+00:00",
     "jns941rNpXA": "2026-12-10T05:51:07+00:00",
-    "bjzoNgGIo7s": "2026-12-10T06:35:22+00:00"
+    "bjzoNgGIo7s": "2026-12-10T06:35:22+00:00",
+    "ctQ3YQS8UQc": "2026-12-10T08:19:38+00:00",
+    "UP1uGTsAHtc": "2026-12-10T08:35:12+00:00",
+    "IaKnceqiLMQ": "2026-12-10T08:35:37+00:00"
   }
 }
