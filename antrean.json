@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "UfAZVNTRmIY",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=UfAZVNTRmIY",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-09T16:46:43+00:00",
-      "ditemukan": "2026-12-09T17:41:01Z",
-      "status": "baru"
-    },
-    {
-      "id": "zlKRSCJDL7s",
-      "streamer": "Luthfi Halimawan",
-      "judul": "Nungguin @GLHFSon  OL",
-      "url": "https://www.youtube.com/watch?v=zlKRSCJDL7s",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-09T16:51:05+00:00",
-      "ditemukan": "2026-12-09T17:40:58Z",
-      "status": "baru"
-    },
-    {
-      "id": "1gXN7r41Cq4",
-      "streamer": "Brando Chill Games",
-      "judul": "SESUAI JANJI MENCARI ENDING.... Five Hearts Under One Roof 2",
-      "url": "https://www.youtube.com/watch?v=1gXN7r41Cq4",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-09T16:51:40+00:00",
-      "ditemukan": "2026-12-09T17:40:58Z",
-      "status": "baru"
-    },
-    {
       "id": "SrD9Yc8QkA8",
       "streamer": "Agent 00",
       "judul": "Car shopping with Rakai + Receiving my new car + big announcement",
@@ -486,6 +453,39 @@
       "bahasa": "id",
       "terbit": "2026-12-10T12:37:58+00:00",
       "ditemukan": "2026-12-10T13:57:49Z",
+      "status": "baru"
+    },
+    {
+      "id": "BbqDpddYo1g",
+      "streamer": "Luthfi Halimawan",
+      "judul": "BIKIN PIRAMID SAMA XXGARUT! - HOW THEY BUILT THE PYRAMIDS",
+      "url": "https://www.youtube.com/watch?v=BbqDpddYo1g",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-10T14:08:01+00:00",
+      "ditemukan": "2026-12-10T15:56:03Z",
+      "status": "baru"
+    },
+    {
+      "id": "hUkThOSbLeM",
+      "streamer": "MiawAug",
+      "judul": "Kok Jadi Jarit Yah Wkwk - Malam Sama Jarjit Roblox",
+      "url": "https://www.youtube.com/watch?v=hUkThOSbLeM",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-10T14:15:30+00:00",
+      "ditemukan": "2026-12-10T15:56:05Z",
+      "status": "baru"
+    },
+    {
+      "id": "wlTV4bN2jeA",
+      "streamer": "Kai Cenat",
+      "judul": "Watching Every Marvel Movie On Stream: The Avengers (2012)",
+      "url": "https://www.youtube.com/watch?v=wlTV4bN2jeA",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-10T14:19:12+00:00",
+      "ditemukan": "2026-12-10T15:56:02Z",
       "status": "baru"
     },
     {
@@ -917,9 +917,6 @@
     }
   ],
   "terlihat": {
-    "1WWDTsOVT1g": "2026-11-30T18:30:21+00:00",
-    "0fhajB4CBQI": "2026-11-30T19:00:25+00:00",
-    "yIt-G2gHmwI": "2026-11-30T20:37:33+00:00",
     "u79WrZ5JFik": "2026-11-30T21:00:33+00:00",
     "qg4CaXQpXB4": "2026-11-30T21:01:35+00:00",
     "Mv2T4N_LgCI": "2026-11-30T21:09:16+00:00",
@@ -1316,6 +1313,9 @@
     "m_PnRwcEXMM": "2026-12-10T12:14:25+00:00",
     "krHcN8X3pOY": "2026-12-10T12:37:58+00:00",
     "pfF7w7DEVik": "2026-12-10T12:55:37+00:00",
-    "L1KA210V0no": "2026-12-10T13:03:51+00:00"
+    "L1KA210V0no": "2026-12-10T13:03:51+00:00",
+    "BbqDpddYo1g": "2026-12-10T14:08:01+00:00",
+    "hUkThOSbLeM": "2026-12-10T14:15:30+00:00",
+    "wlTV4bN2jeA": "2026-12-10T14:19:12+00:00"
   }
 }
