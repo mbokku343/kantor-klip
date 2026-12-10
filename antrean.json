@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "aD5OvmhDeG0",
-      "streamer": "Antarixa",
-      "judul": "MALAM SAMA OPAH #12",
-      "url": "https://www.youtube.com/watch?v=aD5OvmhDeG0",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-09T08:28:31+00:00",
-      "ditemukan": "2026-12-09T10:01:57Z",
-      "status": "baru"
-    },
-    {
       "id": "sL1-ZXjlefw",
       "streamer": "MiawAug",
       "judul": "Game Horror Viral Di Roblox - Cerita Horror The Hob",
@@ -497,6 +486,17 @@
       "bahasa": "en",
       "terbit": "2026-12-10T00:14:15+00:00",
       "ditemukan": "2026-12-10T00:18:52Z",
+      "status": "baru"
+    },
+    {
+      "id": "4DcowuWJ9bk",
+      "streamer": "Yurika Roblox",
+      "judul": "live main bareng tamatin semua map horror roblox bantu tamatin ya guys #roblox #shorts  #horror",
+      "url": "https://www.youtube.com/watch?v=4DcowuWJ9bk",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-10T04:22:18+00:00",
+      "ditemukan": "2026-12-10T04:56:47Z",
       "status": "baru"
     },
     {
@@ -916,7 +916,6 @@
     }
   ],
   "terlihat": {
-    "jKtk6w4Mugo": "2026-11-30T00:43:25+00:00",
     "2EFPBHXqPbI": "2026-11-30T03:27:05+00:00",
     "nBlNhzdHTHM": "2026-11-30T04:03:12+00:00",
     "2JHgAH_Kvlc": "2026-11-30T05:19:08+00:00",
@@ -1315,6 +1314,7 @@
     "c_stYCfxF9Q": "2026-12-09T23:48:55+00:00",
     "P82f5w-nuV0": "2026-12-09T23:49:26+00:00",
     "iDbl5ArSn0k": "2026-12-09T23:50:32+00:00",
-    "cIemY4b_-Yk": "2026-12-10T00:14:15+00:00"
+    "cIemY4b_-Yk": "2026-12-10T00:14:15+00:00",
+    "4DcowuWJ9bk": "2026-12-10T04:22:18+00:00"
   }
 }
