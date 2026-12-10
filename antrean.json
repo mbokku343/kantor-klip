@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "DPTwVVl-u_o",
-      "streamer": "RayAsianBoy",
-      "judul": "Ray & Agent Help Rakai Buy His FIRST Car! 🔥 (Lamborghini Urus)",
-      "url": "https://www.youtube.com/watch?v=DPTwVVl-u_o",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-09T23:09:24+00:00",
-      "ditemukan": "2026-12-10T00:18:49Z",
-      "status": "baru"
-    },
-    {
       "id": "pPNSb9DlTFM",
       "streamer": "Rakai",
       "judul": "I Went Car Shopping With Agent 🚗🔥!",
@@ -486,6 +475,17 @@
       "bahasa": null,
       "terbit": "2026-12-10T19:36:36+00:00",
       "ditemukan": "2026-12-10T21:28:35Z",
+      "status": "baru"
+    },
+    {
+      "id": "iD-PTIrZeXI",
+      "streamer": "Kai Cenat",
+      "judul": "Trying Avengers Gadgets In Real Life!",
+      "url": "https://www.youtube.com/watch?v=iD-PTIrZeXI",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-10T22:57:06+00:00",
+      "ditemukan": "2026-12-10T23:33:37Z",
       "status": "baru"
     },
     {
@@ -917,9 +917,6 @@
     }
   ],
   "terlihat": {
-    "Ch72AZFqZQc": "2026-12-01T04:03:51+00:00",
-    "-UWtl_yaYhE": "2026-12-01T04:30:29+00:00",
-    "T9-Wve0N0cQ": "2026-12-01T04:34:23+00:00",
     "Guc_toIsSxk": "2026-12-01T05:42:30+00:00",
     "pLpsQA29UbY": "2026-12-01T05:54:27+00:00",
     "ZPofeNu3FXw": "2026-12-01T07:15:36+00:00",
@@ -1183,6 +1180,7 @@
     "5g2jr3-O-vY": "2026-12-07T07:30:57+00:00",
     "XnqPCrtx1Hg": "2026-12-07T08:20:41+00:00",
     "NdpBPU38nT4": "2026-12-07T09:03:17+00:00",
+    "XPEBEd90bAk": "2026-12-07T10:19:47+00:00",
     "JGUdZA5nMQg": "2026-12-07T10:32:05+00:00",
     "XZ5qSZBnDKk": "2026-12-07T10:50:33+00:00",
     "56haP2YaTBQ": "2026-12-07T11:00:33+00:00",
@@ -1316,6 +1314,8 @@
     "USEl4dN7gMA": "2026-12-10T19:00:09+00:00",
     "XwyR_3kFAas": "2026-12-10T19:00:38+00:00",
     "cnfGRFuyBGo": "2026-12-10T19:36:36+00:00",
-    "G_6u4QQDCgM": "2026-12-10T21:00:15+00:00"
+    "G_6u4QQDCgM": "2026-12-10T21:00:15+00:00",
+    "ItHOQzMKmSQ": "2026-12-10T22:00:31+00:00",
+    "iD-PTIrZeXI": "2026-12-10T22:57:06+00:00"
   }
 }
