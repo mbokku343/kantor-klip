@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "pPNSb9DlTFM",
-      "streamer": "Rakai",
-      "judul": "I Went Car Shopping With Agent 🚗🔥!",
-      "url": "https://www.youtube.com/watch?v=pPNSb9DlTFM",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-09T23:09:33+00:00",
-      "ditemukan": "2026-12-10T00:18:51Z",
-      "status": "baru"
-    },
-    {
-      "id": "c_stYCfxF9Q",
-      "streamer": "Kai Cenat",
-      "judul": "Revealing My Custom Built Avengers Room!",
-      "url": "https://www.youtube.com/watch?v=c_stYCfxF9Q",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-09T23:48:55+00:00",
-      "ditemukan": "2026-12-10T00:18:49Z",
-      "status": "baru"
-    },
-    {
-      "id": "cIemY4b_-Yk",
-      "streamer": "TheBurntPeanut",
-      "judul": "🔴LIVE | THE BURNT DINOSAUR | ME AND MY RAPTOR FAMILY | THE ISLE w/ HUTCH | RARRRRRRH | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=cIemY4b_-Yk",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-10T00:14:15+00:00",
-      "ditemukan": "2026-12-10T00:18:52Z",
-      "status": "baru"
-    },
-    {
       "id": "4DcowuWJ9bk",
       "streamer": "Yurika Roblox",
       "judul": "live main bareng tamatin semua map horror roblox bantu tamatin ya guys #roblox #shorts  #horror",
@@ -486,6 +453,39 @@
       "bahasa": "en",
       "terbit": "2026-12-10T22:57:06+00:00",
       "ditemukan": "2026-12-10T23:33:37Z",
+      "status": "baru"
+    },
+    {
+      "id": "rGAhS42KRjk",
+      "streamer": "TheBurntPeanut",
+      "judul": "🔴LIVE | NEW ROB RUN UPDATE | ROB RUN CHALLENGE (NO CLAN/LIGHT GAMBLING) | JOHN/DRAC | #BUNGULATE",
+      "url": "https://www.youtube.com/watch?v=rGAhS42KRjk",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-10T23:58:39+00:00",
+      "ditemukan": "2026-12-11T01:49:31Z",
+      "status": "baru"
+    },
+    {
+      "id": "eUnkNXm-wsQ",
+      "streamer": "Luthfi Halimawan",
+      "judul": "Restream The Game Awards 2026",
+      "url": "https://www.youtube.com/watch?v=eUnkNXm-wsQ",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-10T23:59:57+00:00",
+      "ditemukan": "2026-12-11T01:49:30Z",
+      "status": "baru"
+    },
+    {
+      "id": "1JWxIeUI05U",
+      "streamer": "Rakai",
+      "judul": "NEW CAR REVEAL",
+      "url": "https://www.youtube.com/watch?v=1JWxIeUI05U",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-11T01:42:59+00:00",
+      "ditemukan": "2026-12-11T01:49:30Z",
       "status": "baru"
     },
     {
@@ -917,9 +917,6 @@
     }
   ],
   "terlihat": {
-    "Guc_toIsSxk": "2026-12-01T05:42:30+00:00",
-    "pLpsQA29UbY": "2026-12-01T05:54:27+00:00",
-    "ZPofeNu3FXw": "2026-12-01T07:15:36+00:00",
     "gS-ptNxyoe8": "2026-12-01T07:15:46+00:00",
     "s-tNDcSDxQM": "2026-12-01T07:16:12+00:00",
     "Th8dyBzLW9g": "2026-12-01T07:16:30+00:00",
@@ -1316,6 +1313,9 @@
     "cnfGRFuyBGo": "2026-12-10T19:36:36+00:00",
     "G_6u4QQDCgM": "2026-12-10T21:00:15+00:00",
     "ItHOQzMKmSQ": "2026-12-10T22:00:31+00:00",
-    "iD-PTIrZeXI": "2026-12-10T22:57:06+00:00"
+    "iD-PTIrZeXI": "2026-12-10T22:57:06+00:00",
+    "rGAhS42KRjk": "2026-12-10T23:58:39+00:00",
+    "eUnkNXm-wsQ": "2026-12-10T23:59:57+00:00",
+    "1JWxIeUI05U": "2026-12-11T01:42:59+00:00"
   }
 }
