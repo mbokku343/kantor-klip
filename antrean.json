@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "iD-PTIrZeXI",
-      "streamer": "Kai Cenat",
-      "judul": "Trying Avengers Gadgets In Real Life!",
-      "url": "https://www.youtube.com/watch?v=iD-PTIrZeXI",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-10T22:57:06+00:00",
-      "ditemukan": "2026-12-10T23:33:37Z",
-      "status": "baru"
-    },
-    {
-      "id": "rGAhS42KRjk",
-      "streamer": "TheBurntPeanut",
-      "judul": "🔴LIVE | NEW ROB RUN UPDATE | ROB RUN CHALLENGE (NO CLAN/LIGHT GAMBLING) | JOHN/DRAC | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=rGAhS42KRjk",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-10T23:58:39+00:00",
-      "ditemukan": "2026-12-11T01:49:31Z",
-      "status": "baru"
-    },
-    {
-      "id": "eUnkNXm-wsQ",
-      "streamer": "Luthfi Halimawan",
-      "judul": "Restream The Game Awards 2026",
-      "url": "https://www.youtube.com/watch?v=eUnkNXm-wsQ",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-10T23:59:57+00:00",
-      "ditemukan": "2026-12-11T01:49:30Z",
-      "status": "baru"
-    },
-    {
       "id": "1JWxIeUI05U",
       "streamer": "Rakai",
       "judul": "NEW CAR REVEAL",
@@ -486,6 +453,28 @@
       "bahasa": "id",
       "terbit": "2026-12-11T12:45:05+00:00",
       "ditemukan": "2026-12-11T13:50:46Z",
+      "status": "baru"
+    },
+    {
+      "id": "g1LgdThAru8",
+      "streamer": "MiawAug",
+      "judul": "Temukan Anomali Di Kereta - Find The Anomaly Roblox",
+      "url": "https://www.youtube.com/watch?v=g1LgdThAru8",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-11T14:15:26+00:00",
+      "ditemukan": "2026-12-11T15:46:23Z",
+      "status": "baru"
+    },
+    {
+      "id": "TUJPXDmtuhg",
+      "streamer": "DeanKT",
+      "judul": "AKHIRNYA KING HAMDAN RESMI WISUDA & TAMATIN KULIAH - DEANKT VLOG",
+      "url": "https://www.youtube.com/watch?v=TUJPXDmtuhg",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-11T15:00:07+00:00",
+      "ditemukan": "2026-12-11T15:46:06Z",
       "status": "baru"
     },
     {
@@ -914,13 +903,21 @@
       "ditemukan": "2026-12-10T13:57:46Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "0o9xzr2a5wU",
+      "streamer": "Windah Basudara",
+      "judul": "HOROR VIRAL PALING MENGERIKAN DI ROBLOX.... Cerita Horor The Hob",
+      "url": "https://www.youtube.com/watch?v=0o9xzr2a5wU",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-11T15:19:21+00:00",
+      "ditemukan": "2026-12-11T15:46:00Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "zSuk12YzkYE": "2026-12-01T16:48:24+00:00",
-    "ef-5VuqfDnM": "2026-12-01T17:00:13+00:00",
-    "KT8mTl5zpsM": "2026-12-01T17:15:48+00:00",
-    "WTg1vy_ZREQ": "2026-12-01T17:33:54+00:00",
     "uFjIdZfzNCA": "2026-12-01T17:54:55+00:00",
     "gNDd1X9qXKk": "2026-12-01T18:44:04+00:00",
     "iax6y1F4BN8": "2026-12-01T19:00:39+00:00",
@@ -1282,6 +1279,7 @@
     "mW1qkBstHnU": "2026-12-10T16:48:31+00:00",
     "zwVwuP2yIlI": "2026-12-10T17:04:26+00:00",
     "9AlrK9vevvY": "2026-12-10T17:08:09+00:00",
+    "xuiRj4M1lfI": "2026-12-10T18:13:18+00:00",
     "USEl4dN7gMA": "2026-12-10T19:00:09+00:00",
     "XwyR_3kFAas": "2026-12-10T19:00:38+00:00",
     "cnfGRFuyBGo": "2026-12-10T19:36:36+00:00",
@@ -1316,6 +1314,9 @@
     "4grrjEiT9Vo": "2026-12-11T11:43:55+00:00",
     "ahSQzRdcykA": "2026-12-11T11:44:34+00:00",
     "hJ6gh4pI54M": "2026-12-11T11:59:29+00:00",
-    "1uFnb792aXs": "2026-12-11T12:45:05+00:00"
+    "1uFnb792aXs": "2026-12-11T12:45:05+00:00",
+    "g1LgdThAru8": "2026-12-11T14:15:26+00:00",
+    "TUJPXDmtuhg": "2026-12-11T15:00:07+00:00",
+    "0o9xzr2a5wU": "2026-12-11T15:19:21+00:00"
   }
 }
