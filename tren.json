@@ -1,44 +1,11 @@
 {
-  "diperbarui": "2026-12-10T23:39:44Z",
+  "diperbarui": "2026-12-11T23:26:29Z",
   "calon_streamer": [
-    {
-      "nama": "T2F JELLY95",
-      "channel_id": "UCtp_gZUmgQfceEjuDOw-vZQ",
-      "jumlah": 1,
-      "views": 2576264,
-      "kategori": "Gaming",
-      "contoh": "IPIN HILANG DI KUBURAN - upin&upin universe drama",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "arled city",
-      "channel_id": "UCc7J32to6dDMI2jJcHYH2DA",
-      "jumlah": 1,
-      "views": 1878905,
-      "kategori": "Gaming",
-      "contoh": "kembali lagi bersama streamer horor taiga si pemberani! SAKURA SCHOOL SIMULATOR",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "en"
-    },
-    {
-      "nama": "Dagar",
-      "channel_id": "UCEs5MQjXJq27-X2vgdwtYDw",
-      "jumlah": 1,
-      "views": 1811755,
-      "kategori": "Gaming",
-      "contoh": "Pasé de TREN POBRE a TREN MILLONARIO en Minecraft!",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "es"
-    },
     {
       "nama": "TIARA GAMING",
       "channel_id": "UCIxC-chZGItaBBXlj9NOWzw",
       "jumlah": 1,
-      "views": 1252462,
+      "views": 2473528,
       "kategori": "Gaming",
       "contoh": "Live petualangan upin ipin bantu aku cari jejak nenek gayung #shorts #trending #viral #upinipin",
       "streamer": true,
@@ -46,45 +13,78 @@
       "bahasa": "id"
     },
     {
-      "nama": "Maizen Galaxy",
-      "channel_id": "UCaxTgzWUH_fTB5ZQOOmpcHQ",
+      "nama": "arled city",
+      "channel_id": "UCc7J32to6dDMI2jJcHYH2DA",
       "jumlah": 1,
-      "views": 1051806,
+      "views": 2426168,
       "kategori": "Gaming",
-      "contoh": "JJ and Mikey Trapped Inside MIKEY Girl and JJ Girl! But She CAUGHT them in Minecraft - Maizen",
+      "contoh": "taiga si streamer horor dibuat ketakutan oleh makhluk ini! SAKURA SCHOOL SIMULATOR",
       "streamer": true,
       "ada_live": false,
       "bahasa": "en"
     },
     {
-      "nama": "RineeLoyyy",
-      "channel_id": "UCZLwf6USyWJXkdMIEWnKVpw",
+      "nama": "T2F JELLY95",
+      "channel_id": "UCtp_gZUmgQfceEjuDOw-vZQ",
       "jumlah": 1,
-      "views": 908592,
+      "views": 2346496,
       "kategori": "Gaming",
-      "contoh": "DAY 64 (1) MARATHON ROAD TO 1000 IMMORTAL, SEMANGAT!!",
+      "contoh": "UPIN IPIN UNIVERSE NENEK GAYUNG - episode baru",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
     },
     {
-      "nama": "Silver",
-      "channel_id": "UCXs61Ndm1-67HwDZR70g8pQ",
+      "nama": "Nacho",
+      "channel_id": "UC8EkcHOycB94lHDkbAPSnQA",
       "jumlah": 1,
-      "views": 822488,
+      "views": 1483552,
       "kategori": "Gaming",
-      "contoh": "Bacon Became a NINJA to Get MARRIED in Steal an Egg",
+      "contoh": "Encontramos ARMAS Super OP Bajo TIERRA en Minecraft!",
       "streamer": true,
       "ada_live": false,
-      "bahasa": "en"
+      "bahasa": "es"
     },
     {
-      "nama": "Mister Cempreng Gaming",
-      "channel_id": "UCXIcTfEIGpnNRxfntpWRL7g",
+      "nama": "PUBG MOBILE Indonesia",
+      "channel_id": "UCkB_AwGXxPAKdahxGHpeC4Q",
       "jumlah": 1,
-      "views": 524239,
+      "views": 1071485,
       "kategori": "Gaming",
-      "contoh": "Game Ragdoll Paling Realistis!",
+      "contoh": "[ID] 2026 PMGC Grand Finals | Day 1 | PUBG MOBILE Global Championship",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Team RRQ",
+      "channel_id": "UCsE7IVpsU-jk6vAdBP9ZREg",
+      "jumlah": 1,
+      "views": 1018808,
+      "kategori": "Gaming",
+      "contoh": "PRIA INI AKAN ADA DI RRQ HOSHI MUSIM DEPAN",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Dunia Hara",
+      "channel_id": "UC98_dcRWqBOF8tGrvRnaWmQ",
+      "jumlah": 1,
+      "views": 432119,
+      "kategori": "Gaming",
+      "contoh": "Hantu Titut Telepon Jam 3 Pagi 😱 | Yuta di Telpon Hantu Titut Sampai Gila | Dunia Hara",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "skyskuuy",
+      "channel_id": "UCSN8rL9Wj267CxCHIsm9GNA",
+      "jumlah": 1,
+      "views": 382295,
+      "kategori": "Gaming",
+      "contoh": "WATCH PARTY PMGC TURKEY DAY 1 WITH @onigirilda @JAN_QODIR #PUBGMOBILE",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
@@ -92,21 +92,10 @@
   ],
   "kreator_hiburan_trending": [
     {
-      "nama": "mitti ke Hero ",
-      "channel_id": "UCK9Pt7hl8nN_kb1uAP4l0Ig",
-      "jumlah": 2,
-      "views": 346911148,
-      "kategori": "Hiburan",
-      "contoh": "funny video",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "hi"
-    },
-    {
       "nama": "TêteàClaques ",
       "channel_id": "UCE59TUl0BzY8LI5F90-uFbA",
       "jumlah": 2,
-      "views": 141458948,
+      "views": 141518170,
       "kategori": "Hiburan",
       "contoh": "Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX » 👋 #melenchon",
       "streamer": false,
@@ -114,21 +103,21 @@
       "bahasa": "fr"
     },
     {
-      "nama": "K-milaTV",
-      "channel_id": "UCRHjv5iA-51-vPUEJA_4fPw",
+      "nama": "اسامه الخولاني",
+      "channel_id": "UCNxpSqwb60H0keUCoauR-Tg",
       "jumlah": 2,
-      "views": 50325130,
+      "views": 75584910,
       "kategori": "Hiburan",
-      "contoh": "Cewek ini punya perostan canggih‼️😂",
+      "contoh": "قربنا نوصل . . 😍❤️",
       "streamer": false,
       "ada_live": false,
-      "bahasa": "id"
+      "bahasa": "ar"
     },
     {
       "nama": "OMPINGG",
       "channel_id": "UCFdbaTWyvuZqUtZFrpw3i2w",
       "jumlah": 2,
-      "views": 45811608,
+      "views": 47730326,
       "kategori": "Hiburan",
       "contoh": "emak kesal ojan yang beruntung",
       "streamer": false,
@@ -136,45 +125,56 @@
       "bahasa": "id"
     },
     {
-      "nama": "Alasan Menarik",
-      "channel_id": "UCOIn-xZfa-3kgiQe5X79X3g",
+      "nama": "sampurna12",
+      "channel_id": "UClvHWVpas2VCtvFHhHH7-0A",
       "jumlah": 2,
-      "views": 38179900,
+      "views": 25037386,
       "kategori": "Hiburan",
-      "contoh": "Malah Keterusan 😂",
+      "contoh": "Kalian mau masuk surga atau neraka?",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
+    },
+    {
+      "nama": "KITZVE",
+      "channel_id": "UCsG8TheOeU2yca5dfu9EzZw",
+      "jumlah": 2,
+      "views": 24960588,
+      "kategori": "Hiburan",
+      "contoh": "Saat Jam Kosong, Kelas Berubah Jadi Bis 😂",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "zx"
     },
     {
       "nama": "Adam Hidayat",
       "channel_id": "UCy9vIXQKi6VvvUWg4icClnA",
       "jumlah": 2,
-      "views": 32429902,
+      "views": 21465175,
       "kategori": "Hiburan",
-      "contoh": "AZKA BERANI DATENG KERUMAH BUAT KETEMU MOA❗️TERNYATA MALAH DI TOLAK MOA😱",
+      "contoh": "SOSOK JIN HITAM MUNCUL KEMBALI❗️ADAM GAPERNAH KAPOK SELALU MAIN PERMAINAN JADUL😱",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
     },
     {
-      "nama": "Bukan Murid Teladan",
-      "channel_id": "UCkGm4mo6C50frf19oJA65gQ",
+      "nama": "arkaa_s",
+      "channel_id": "UCMIrlR1jStPAH-KVQbGUGRA",
       "jumlah": 2,
-      "views": 29317250,
+      "views": 20579324,
       "kategori": "Hiburan",
-      "contoh": "Virus hihu di sekolah",
+      "contoh": "Kakiku ilang satu | arkaa_s",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
     },
     {
-      "nama": "Mommy Toons",
-      "channel_id": "UCTFLNP7i0_9DR2NPWsFoCFw",
+      "nama": "Dhot Design",
+      "channel_id": "UCA_fIuIBkjjO5IfK50Iqs7w",
       "jumlah": 2,
-      "views": 26097514,
+      "views": 19929910,
       "kategori": "Hiburan",
-      "contoh": "ADA-ADA AJA KELAKUAN ANAK ANJING | Mommy Toons #dog #cutedog #cat #cats #cutecat #funny #comedy",
+      "contoh": "Terompet Tahun Lama PART 1 - Dhot Design",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -182,11 +182,11 @@
   ],
   "topik_gaming": [
     "roblox",
-    "dunia",
     "yuta",
+    "pmgc",
     "minecraft",
-    "paling",
-    "rumah"
+    "mio",
+    "grand"
   ],
   "jumlah_video": 150,
   "teratas": [
@@ -198,27 +198,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 297692571
-    },
-    {
-      "id": "VaRKZgKC6xY",
-      "judul": "funny video",
-      "channel": "mitti ke Hero ",
-      "channel_id": "UCK9Pt7hl8nN_kb1uAP4l0Ig",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "hi",
-      "views": 173455574
-    },
-    {
-      "id": "VaRKZgKC6xY",
-      "judul": "funny video",
-      "channel": "mitti ke Hero ",
-      "channel_id": "UCK9Pt7hl8nN_kb1uAP4l0Ig",
-      "kategori": "Komedi",
-      "live": false,
-      "bahasa": "hi",
-      "views": 173455574
+      "views": 333134781
     },
     {
       "id": "yHeKiFMx_PM",
@@ -227,8 +207,8 @@
       "channel_id": "UCiFjI4onpP1zoU78aQ2elzQ",
       "kategori": "Hiburan",
       "live": false,
-      "bahasa": "hi",
-      "views": 143115461
+      "bahasa": "en",
+      "views": 143468812
     },
     {
       "id": "WvMrs4XU5rk",
@@ -238,7 +218,7 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 116581012
+      "views": 133756173
     },
     {
       "id": "LuBDNW3OSu8",
@@ -248,27 +228,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 78724571
-    },
-    {
-      "id": "9Cm2VWA0K-s",
-      "judul": "Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX » 👋 #melenchon",
-      "channel": "TêteàClaques ",
-      "channel_id": "UCE59TUl0BzY8LI5F90-uFbA",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "fr",
-      "views": 70729474
-    },
-    {
-      "id": "9Cm2VWA0K-s",
-      "judul": "Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX » 👋 #melenchon",
-      "channel": "TêteàClaques ",
-      "channel_id": "UCE59TUl0BzY8LI5F90-uFbA",
-      "kategori": "Komedi",
-      "live": false,
-      "bahasa": "fr",
-      "views": 70729474
+      "views": 104077086
     },
     {
       "id": "NqKHp09ywF4",
@@ -278,17 +238,57 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 62674531
+      "views": 77043627
     },
     {
-      "id": "JoJL4XXaZYs",
-      "judul": "#aesthetic",
-      "channel": "Velo",
-      "channel_id": "UCtUhEtdh9j1_ApgwqGtxurQ",
+      "id": "9Cm2VWA0K-s",
+      "judul": "Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX » 👋 #melenchon",
+      "channel": "TêteàClaques ",
+      "channel_id": "UCE59TUl0BzY8LI5F90-uFbA",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "fr",
+      "views": 70759085
+    },
+    {
+      "id": "9Cm2VWA0K-s",
+      "judul": "Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX » 👋 #melenchon",
+      "channel": "TêteàClaques ",
+      "channel_id": "UCE59TUl0BzY8LI5F90-uFbA",
+      "kategori": "Komedi",
+      "live": false,
+      "bahasa": "fr",
+      "views": 70759085
+    },
+    {
+      "id": "0h792vBsa0w",
+      "judul": "Kitty saved  🌭🐱",
+      "channel": " Anka_ Gold",
+      "channel_id": "UCtq2es9Umj9x8Wrjvt8IcEQ",
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 48694274
+      "views": 57687998
+    },
+    {
+      "id": "khOENgWAYcs",
+      "judul": "What my GF expects me to do when she calls 🫡🤣",
+      "channel": "Cadel and Mia",
+      "channel_id": "UCGvGMmyEWp9hxDqmfLJbpkQ",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "en",
+      "views": 40979925
+    },
+    {
+      "id": "xCCUlf1MOoI",
+      "judul": "#shorts #Spider-Man #Spider-Man: Brand New Day",
+      "channel": "Spider-Man Story",
+      "channel_id": "UCccr_TZpHGbC1RCVb0eJj2g",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "vi",
+      "views": 39181695
     }
   ]
 }
