@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "wlTV4bN2jeA",
-      "streamer": "Kai Cenat",
-      "judul": "Watching Every Marvel Movie On Stream: The Avengers (2012)",
-      "url": "https://www.youtube.com/watch?v=wlTV4bN2jeA",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-10T14:19:12+00:00",
-      "ditemukan": "2026-12-10T15:56:02Z",
-      "status": "baru"
-    },
-    {
       "id": "mW1qkBstHnU",
       "streamer": "FEBY KURNIAWAN",
       "judul": "jalan - jalan di jalur extreme",
@@ -486,6 +475,17 @@
       "bahasa": "id",
       "terbit": "2026-12-11T09:27:22+00:00",
       "ditemukan": "2026-12-11T09:57:38Z",
+      "status": "baru"
+    },
+    {
+      "id": "Ek3rhuy4PA0",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=Ek3rhuy4PA0",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-11T11:37:49+00:00",
+      "ditemukan": "2026-12-11T11:43:19Z",
       "status": "baru"
     },
     {
@@ -917,13 +917,9 @@
     }
   ],
   "terlihat": {
-    "R8qAK6u_o9Y": "2026-12-01T12:31:45+00:00",
-    "1CPGCTpgfHk": "2026-12-01T12:40:50+00:00",
-    "gNDd1X9qXKk": "2026-12-01T12:50:40+00:00",
-    "XumJ-gfQUMs": "2026-12-01T13:44:21+00:00",
-    "Px7Xii_uuBw": "2026-12-01T14:00:24+00:00",
     "9RfQEfvtPnM": "2026-12-01T14:15:46+00:00",
     "EKADHM5EJjU": "2026-12-01T15:00:04+00:00",
+    "XC0hZI1LUVQ": "2026-12-01T15:12:41+00:00",
     "axVjjziKRew": "2026-12-01T15:15:46+00:00",
     "aJHZ15vm_VA": "2026-12-01T15:30:10+00:00",
     "d1SM0HX0Bzg": "2026-12-01T15:32:07+00:00",
@@ -993,6 +989,7 @@
     "BF_umXt52Fs": "2026-12-03T13:12:12+00:00",
     "bkw_SAwdoZU": "2026-12-03T13:16:55+00:00",
     "UDuyO3v2dr0": "2026-12-03T13:26:42+00:00",
+    "JONyZqTdaBA": "2026-12-03T13:53:39+00:00",
     "TLgGrOVYcR0": "2026-12-03T14:11:11+00:00",
     "FWJVFJXMqPU": "2026-12-03T14:23:03+00:00",
     "oYVcLtrkzjA": "2026-12-03T14:48:26+00:00",
@@ -1316,6 +1313,9 @@
     "DEELI-o78XI": "2026-12-11T06:44:53+00:00",
     "LPsX1ETY2zA": "2026-12-11T08:20:16+00:00",
     "auyI2ALj6SE": "2026-12-11T08:31:26+00:00",
-    "qR_0tR16BPc": "2026-12-11T09:27:22+00:00"
+    "qR_0tR16BPc": "2026-12-11T09:27:22+00:00",
+    "zGFwkdoAIac": "2026-12-11T09:47:33+00:00",
+    "nFmXXfYbltc": "2026-12-11T11:00:34+00:00",
+    "Ek3rhuy4PA0": "2026-12-11T11:37:49+00:00"
   }
 }
