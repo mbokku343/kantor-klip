@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "1JWxIeUI05U",
-      "streamer": "Rakai",
-      "judul": "NEW CAR REVEAL",
-      "url": "https://www.youtube.com/watch?v=1JWxIeUI05U",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-11T01:42:59+00:00",
-      "ditemukan": "2026-12-11T01:49:30Z",
-      "status": "baru"
-    },
-    {
-      "id": "xhqFwzmd8AI",
-      "streamer": "Antarixa",
-      "judul": "ANIME PIXEL ROBLOX",
-      "url": "https://www.youtube.com/watch?v=xhqFwzmd8AI",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-11T02:34:26+00:00",
-      "ditemukan": "2026-12-11T03:48:54Z",
-      "status": "baru"
-    },
-    {
       "id": "3VMsQE33hJY",
       "streamer": "Rakai",
       "judul": "I BOUGHT A $250,000 LAMBORGHINI URUS AT 18! 🔥",
@@ -475,6 +453,28 @@
       "bahasa": "id",
       "terbit": "2026-12-11T15:00:07+00:00",
       "ditemukan": "2026-12-11T15:46:06Z",
+      "status": "baru"
+    },
+    {
+      "id": "t4TR9Aonx78",
+      "streamer": "TheBurntPeanut",
+      "judul": "We Attempt The World Record WIN STREAK",
+      "url": "https://www.youtube.com/watch?v=t4TR9Aonx78",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-11T17:00:12+00:00",
+      "ditemukan": "2026-12-11T17:42:33Z",
+      "status": "baru"
+    },
+    {
+      "id": "E0qr5zkGorg",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=E0qr5zkGorg",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-11T17:03:11+00:00",
+      "ditemukan": "2026-12-11T17:42:33Z",
       "status": "baru"
     },
     {
@@ -918,13 +918,9 @@
     }
   ],
   "terlihat": {
-    "uFjIdZfzNCA": "2026-12-01T17:54:55+00:00",
-    "gNDd1X9qXKk": "2026-12-01T18:44:04+00:00",
-    "iax6y1F4BN8": "2026-12-01T19:00:39+00:00",
-    "R8qAK6u_o9Y": "2026-12-01T19:09:49+00:00",
-    "P52UFYniEGE": "2026-12-01T19:43:53+00:00",
     "IoRT0AYD_4w": "2026-12-01T21:00:27+00:00",
     "GzLkROs-vVg": "2026-12-01T22:29:10+00:00",
+    "KT8mTl5zpsM": "2026-12-01T23:55:49+00:00",
     "1MrHsrJxJDY": "2026-12-02T00:07:15+00:00",
     "SdGTCBOz_IA": "2026-12-02T00:10:23+00:00",
     "UPujHLbY1Nk": "2026-12-02T03:01:04+00:00",
@@ -1317,6 +1313,10 @@
     "1uFnb792aXs": "2026-12-11T12:45:05+00:00",
     "g1LgdThAru8": "2026-12-11T14:15:26+00:00",
     "TUJPXDmtuhg": "2026-12-11T15:00:07+00:00",
-    "0o9xzr2a5wU": "2026-12-11T15:19:21+00:00"
+    "0o9xzr2a5wU": "2026-12-11T15:19:21+00:00",
+    "OeRNjoUDxjI": "2026-12-11T16:00:08+00:00",
+    "t4TR9Aonx78": "2026-12-11T17:00:12+00:00",
+    "E0qr5zkGorg": "2026-12-11T17:03:11+00:00",
+    "BnS459nfY_I": "2026-12-11T17:25:40+00:00"
   }
 }
