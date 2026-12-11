@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "3VMsQE33hJY",
-      "streamer": "Rakai",
-      "judul": "I BOUGHT A $250,000 LAMBORGHINI URUS AT 18! 🔥",
-      "url": "https://www.youtube.com/watch?v=3VMsQE33hJY",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-11T04:02:42+00:00",
-      "ditemukan": "2026-12-11T05:51:27Z",
-      "status": "baru"
-    },
-    {
-      "id": "wVE_tbuJvGU",
-      "streamer": "Rakai",
-      "judul": "Rakai & Fanum’s First Night As LAMBROS! 🔥",
-      "url": "https://www.youtube.com/watch?v=wVE_tbuJvGU",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-11T05:11:37+00:00",
-      "ditemukan": "2026-12-11T05:51:27Z",
-      "status": "baru"
-    },
-    {
-      "id": "-610hC_MAsc",
-      "streamer": "Slebew Gaming",
-      "judul": "GW BELI AKUN YANG BISA AKSES SEMUA SKIN GRATIS DI FORTNITE",
-      "url": "https://www.youtube.com/watch?v=-610hC_MAsc",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-11T05:19:38+00:00",
-      "ditemukan": "2026-12-11T05:51:26Z",
-      "status": "baru"
-    },
-    {
       "id": "HUm0WBTc4pQ",
       "streamer": "Antarixa",
       "judul": "MALAM SAMA ABANG SALEH #1",
@@ -475,6 +442,39 @@
       "bahasa": "id",
       "terbit": "2026-12-11T17:03:11+00:00",
       "ditemukan": "2026-12-11T17:42:33Z",
+      "status": "baru"
+    },
+    {
+      "id": "YCfmYLW3zoQ",
+      "streamer": "TheBurntPeanut",
+      "judul": "🔴LIVE | !MarvelRivals Season 11.5 huge update | mercs & Sym | #MarvelRivalsSeasonUpdate #Dracula #ad",
+      "url": "https://www.youtube.com/watch?v=YCfmYLW3zoQ",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-11T21:25:28+00:00",
+      "ditemukan": "2026-12-11T23:19:37Z",
+      "status": "baru"
+    },
+    {
+      "id": "cgVFfKq6Py0",
+      "streamer": "Kai Cenat",
+      "judul": "Watching Every Marvel Movie On Stream: The Fantastic Four First Steps (2025)",
+      "url": "https://www.youtube.com/watch?v=cgVFfKq6Py0",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-11T21:47:21+00:00",
+      "ditemukan": "2026-12-11T23:19:32Z",
+      "status": "baru"
+    },
+    {
+      "id": "Th3Q9bSTAsc",
+      "streamer": "RayAsianBoy",
+      "judul": "WE BACK 🔥 CONTROVERSIAL HOT TAKES 🔥 LIT STREAM 🔥",
+      "url": "https://www.youtube.com/watch?v=Th3Q9bSTAsc",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-11T22:19:57+00:00",
+      "ditemukan": "2026-12-11T23:19:33Z",
       "status": "baru"
     },
     {
@@ -918,11 +918,6 @@
     }
   ],
   "terlihat": {
-    "1MrHsrJxJDY": "2026-12-02T00:07:15+00:00",
-    "SdGTCBOz_IA": "2026-12-02T00:10:23+00:00",
-    "UPujHLbY1Nk": "2026-12-02T03:01:04+00:00",
-    "Ewaiesh-OHU": "2026-12-02T04:00:18+00:00",
-    "L2cF4wuu7W4": "2026-12-02T04:23:12+00:00",
     "x9Akw89EOlM": "2026-12-02T05:00:05+00:00",
     "pnju4Yhff0M": "2026-12-02T06:22:56+00:00",
     "4on-V3AabFc": "2026-12-02T06:59:31+00:00",
@@ -1317,6 +1312,11 @@
     "BnS459nfY_I": "2026-12-11T17:25:40+00:00",
     "AZa6hI3jIeo": "2026-12-11T19:00:31+00:00",
     "poVbWQKtDRQ": "2026-12-11T20:01:00+00:00",
-    "xW3PwL4CaO4": "2026-12-11T21:00:15+00:00"
+    "xW3PwL4CaO4": "2026-12-11T21:00:15+00:00",
+    "YCfmYLW3zoQ": "2026-12-11T21:25:28+00:00",
+    "cgVFfKq6Py0": "2026-12-11T21:47:21+00:00",
+    "vvX0Eb_mILg": "2026-12-11T22:00:02+00:00",
+    "Th3Q9bSTAsc": "2026-12-11T22:19:57+00:00",
+    "Q2eulQkjLXE": "2026-12-11T23:00:31+00:00"
   }
 }
