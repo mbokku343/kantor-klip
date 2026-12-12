@@ -3,10 +3,10 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-12T07:56:20Z"
+      "sampai": "2026-12-12T09:45:32Z"
     },
-    "ringkasan": "Cek 23 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-12T07:44:20Z",
+    "ringkasan": "6 VOD baru dari Ade Setiawan, Antarixa, Dunia Hana Blox, Yurika Roblox.",
+    "diperbarui": "2026-12-12T09:33:32Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -15,11 +15,6 @@
     ],
     "menunggu": [
       "40 VOD menunggu: buka Colab → Kerjakan antrean"
-    ],
-    "mendesak": [
-      "Windah Basudara: HTTP Error 503: Service Unavailable",
-      "IShowSpeed: HTTP Error 503: Service Unavailable",
-      "Kai Cenat: HTTP Error 503: Service Unavailable"
     ]
   },
   "klip": {
