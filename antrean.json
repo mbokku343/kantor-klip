@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "E0qr5zkGorg",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=E0qr5zkGorg",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-11T17:03:11+00:00",
-      "ditemukan": "2026-12-11T17:42:33Z",
-      "status": "baru"
-    },
-    {
-      "id": "EvQsm3loY4I",
-      "streamer": "Kai Cenat",
-      "judul": "MEETING THE AVENGERS ON STREAM",
-      "url": "https://www.youtube.com/watch?v=EvQsm3loY4I",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-11T19:49:09+00:00",
-      "ditemukan": "2026-12-12T18:09:47Z",
-      "status": "baru"
-    },
-    {
-      "id": "YCfmYLW3zoQ",
-      "streamer": "TheBurntPeanut",
-      "judul": "🔴LIVE | !MarvelRivals Season 11.5 huge update | mercs & Sym | #MarvelRivalsSeasonUpdate #Dracula #ad",
-      "url": "https://www.youtube.com/watch?v=YCfmYLW3zoQ",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-11T21:25:28+00:00",
-      "ditemukan": "2026-12-11T23:19:37Z",
-      "status": "baru"
-    },
-    {
       "id": "cgVFfKq6Py0",
       "streamer": "Kai Cenat",
       "judul": "Watching Every Marvel Movie On Stream: The Fantastic Four First Steps (2025)",
@@ -464,6 +431,39 @@
       "bahasa": "en",
       "terbit": "2026-12-12T15:26:42+00:00",
       "ditemukan": "2026-12-12T16:18:42Z",
+      "status": "baru"
+    },
+    {
+      "id": "XuBSSMQ0j1A",
+      "streamer": "Agent 00",
+      "judul": "JORDAN SPACE JAM EVENT + 50K STOCKX GIVEAWAY",
+      "url": "https://www.youtube.com/watch?v=XuBSSMQ0j1A",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-12T19:17:21+00:00",
+      "ditemukan": "2026-12-12T21:16:30Z",
+      "status": "baru"
+    },
+    {
+      "id": "o7RZhs3tSPo",
+      "streamer": "Kai Cenat",
+      "judul": "I FINALLY MET THE AVENGERS",
+      "url": "https://www.youtube.com/watch?v=o7RZhs3tSPo",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-12T20:03:26+00:00",
+      "ditemukan": "2026-12-12T21:16:27Z",
+      "status": "baru"
+    },
+    {
+      "id": "uhZpnBcCRZc",
+      "streamer": "Nastasia Deline",
+      "judul": "NGAPAIN IYAH",
+      "url": "https://www.youtube.com/watch?v=uhZpnBcCRZc",
+      "format": "face916",
+      "bahasa": null,
+      "terbit": "2026-12-12T20:11:55+00:00",
+      "ditemukan": "2026-12-12T21:16:29Z",
       "status": "baru"
     },
     {
@@ -919,10 +919,6 @@
     }
   ],
   "terlihat": {
-    "oU6kClvLPm8": "2026-12-03T02:40:52+00:00",
-    "gKfbGrg1YYc": "2026-12-03T02:56:01+00:00",
-    "eoY_8EhAKUI": "2026-12-03T03:27:29+00:00",
-    "Qf795JHM2w8": "2026-12-03T04:21:50+00:00",
     "lTHxpvz71Uk": "2026-12-03T04:41:38+00:00",
     "Vtl3qGbBxB8": "2026-12-03T04:54:46+00:00",
     "SbvfcLwG2uw": "2026-12-03T07:56:39+00:00",
@@ -1318,6 +1314,10 @@
     "B9_AxPHglNg": "2026-12-12T15:26:42+00:00",
     "rODAtJnYGuI": "2026-12-12T16:00:27+00:00",
     "cBwhyGL6Q_g": "2026-12-12T17:48:59+00:00",
-    "wUGx_jfuc90": "2026-12-12T17:53:38+00:00"
+    "wUGx_jfuc90": "2026-12-12T17:53:38+00:00",
+    "XuBSSMQ0j1A": "2026-12-12T19:17:21+00:00",
+    "o7RZhs3tSPo": "2026-12-12T20:03:26+00:00",
+    "uhZpnBcCRZc": "2026-12-12T20:11:55+00:00",
+    "Z-zmFoMQih0": "2026-12-12T20:22:12+00:00"
   }
 }
