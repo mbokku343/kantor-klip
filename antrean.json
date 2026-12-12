@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "t4TR9Aonx78",
-      "streamer": "TheBurntPeanut",
-      "judul": "We Attempt The World Record WIN STREAK",
-      "url": "https://www.youtube.com/watch?v=t4TR9Aonx78",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-11T17:00:12+00:00",
-      "ditemukan": "2026-12-11T17:42:33Z",
-      "status": "baru"
-    },
-    {
       "id": "E0qr5zkGorg",
       "streamer": "FEBY KURNIAWAN",
       "judul": "jalan - jalan di jalur extreme",
@@ -288,6 +277,17 @@
       "bahasa": "id",
       "terbit": "2026-12-11T17:03:11+00:00",
       "ditemukan": "2026-12-11T17:42:33Z",
+      "status": "baru"
+    },
+    {
+      "id": "EvQsm3loY4I",
+      "streamer": "Kai Cenat",
+      "judul": "MEETING THE AVENGERS ON STREAM",
+      "url": "https://www.youtube.com/watch?v=EvQsm3loY4I",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-11T19:49:09+00:00",
+      "ditemukan": "2026-12-12T18:09:47Z",
       "status": "baru"
     },
     {
@@ -919,9 +919,6 @@
     }
   ],
   "terlihat": {
-    "SbvfcLwG2uw": "2026-12-03T00:15:52+00:00",
-    "aoqKT5-1JVQ": "2026-12-03T00:34:42+00:00",
-    "8B1JMMghDEg": "2026-12-03T00:47:51+00:00",
     "9iqweWCf_iU": "2026-12-03T02:40:50+00:00",
     "oU6kClvLPm8": "2026-12-03T02:40:52+00:00",
     "gKfbGrg1YYc": "2026-12-03T02:56:01+00:00",
@@ -1286,6 +1283,7 @@
     "E0qr5zkGorg": "2026-12-11T17:03:11+00:00",
     "BnS459nfY_I": "2026-12-11T17:25:40+00:00",
     "AZa6hI3jIeo": "2026-12-11T19:00:31+00:00",
+    "EvQsm3loY4I": "2026-12-11T19:49:09+00:00",
     "poVbWQKtDRQ": "2026-12-11T20:01:00+00:00",
     "xW3PwL4CaO4": "2026-12-11T21:00:15+00:00",
     "YCfmYLW3zoQ": "2026-12-11T21:25:28+00:00",
@@ -1318,6 +1316,8 @@
     "he9tjx0oxs0": "2026-12-12T14:00:19+00:00",
     "SxcySJl5EJY": "2026-12-12T15:00:14+00:00",
     "B9_AxPHglNg": "2026-12-12T15:26:42+00:00",
-    "rODAtJnYGuI": "2026-12-12T16:00:27+00:00"
+    "rODAtJnYGuI": "2026-12-12T16:00:27+00:00",
+    "cBwhyGL6Q_g": "2026-12-12T17:48:59+00:00",
+    "wUGx_jfuc90": "2026-12-12T17:53:38+00:00"
   }
 }
