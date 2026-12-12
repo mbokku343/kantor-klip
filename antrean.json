@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "Ek3rhuy4PA0",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=Ek3rhuy4PA0",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-11T11:37:49+00:00",
-      "ditemukan": "2026-12-11T11:43:19Z",
-      "status": "baru"
-    },
-    {
       "id": "4grrjEiT9Vo",
       "streamer": "Andra ST",
       "judul": "KALIAN WAJIB SPIN BUNDLE PENDEKAR RAJAWALI INI! GUA KASIH TRIK HOKINYA AMA ADA ANIMASI SILUMAN NAGA",
@@ -475,6 +464,17 @@
       "bahasa": "id",
       "terbit": "2026-12-12T08:36:52+00:00",
       "ditemukan": "2026-12-12T09:33:32Z",
+      "status": "baru"
+    },
+    {
+      "id": "xTBW50s9SxM",
+      "streamer": "IShowSpeed",
+      "judul": "irl stream in China 🇨🇳 (English Subtitles)",
+      "url": "https://www.youtube.com/watch?v=xTBW50s9SxM",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-12T09:13:21+00:00",
+      "ditemukan": "2026-12-12T11:16:19Z",
       "status": "baru"
     },
     {
@@ -918,15 +918,11 @@
     }
   ],
   "terlihat": {
-    "9MkfxPLRs1w": "2026-12-02T15:00:20+00:00",
-    "XxoF0t3Q4JQ": "2026-12-02T15:00:23+00:00",
-    "uZuYond5xq8": "2026-12-02T15:30:37+00:00",
-    "54taxSOlLe0": "2026-12-02T16:07:26+00:00",
-    "IAoIu9vW1ZY": "2026-12-02T16:27:35+00:00",
-    "8JDIUicNOtc": "2026-12-02T17:01:05+00:00",
-    "tUkaLTzJj1o": "2026-12-02T19:00:09+00:00",
     "ZLp0oUbcgcY": "2026-12-02T19:03:57+00:00",
+    "E75X5f6Hwho": "2026-12-02T19:21:40+00:00",
+    "WxGUzi-4QcQ": "2026-12-02T19:54:29+00:00",
     "qE2hvqUhBkM": "2026-12-02T19:56:51+00:00",
+    "Q_TwDPtH9aM": "2026-12-02T20:40:19+00:00",
     "nsH9rL717sE": "2026-12-02T21:00:07+00:00",
     "8tXOdT2E5-8": "2026-12-02T22:15:20+00:00",
     "0gOl3P3IVf4": "2026-12-02T23:00:04+00:00",
@@ -1317,6 +1313,10 @@
     "ejgx3B-15Vg": "2026-12-12T07:19:39+00:00",
     "x81HN6VmA2w": "2026-12-12T08:31:57+00:00",
     "Xd0zFG9xmYQ": "2026-12-12T08:36:52+00:00",
-    "x_KtnKszrZc": "2026-12-12T09:00:04+00:00"
+    "x_KtnKszrZc": "2026-12-12T09:00:04+00:00",
+    "xTBW50s9SxM": "2026-12-12T09:13:21+00:00",
+    "PeCuGv91yaw": "2026-12-12T09:32:41+00:00",
+    "voOPilXadrU": "2026-12-12T10:00:10+00:00",
+    "WfRTN9S3iFY": "2026-12-12T10:58:57+00:00"
   }
 }
