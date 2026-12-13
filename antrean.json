@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "dz7-uuRyP_4",
-      "streamer": "T2F JELLY95",
-      "judul": "PETUALANGAN UPIN IPIN - LIVE BANTU AKU MENCARI MISTERI NENEK GAYUNG#upinipin #shorts #horror #live",
-      "url": "https://www.youtube.com/watch?v=dz7-uuRyP_4",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-13T00:50:52+00:00",
-      "ditemukan": "2026-12-13T01:57:36Z",
-      "status": "baru"
-    },
-    {
-      "id": "HHk02IlndeI",
-      "streamer": "Antarixa",
-      "judul": "THROW BANANA FOR MONKEYS",
-      "url": "https://www.youtube.com/watch?v=HHk02IlndeI",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-13T01:47:04+00:00",
-      "ditemukan": "2026-12-13T01:57:36Z",
-      "status": "baru"
-    },
-    {
-      "id": "7JOA9sM2vXk",
-      "streamer": "T2F JELLY95",
-      "judul": "LIVE ROBLOX - BANTU AKU TAMATIN SEMUA MAP HORROR DURIAN RUNTUH GUYS #roblox  #shorts #horror #live",
-      "url": "https://www.youtube.com/watch?v=7JOA9sM2vXk",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-13T04:49:52+00:00",
-      "ditemukan": "2026-12-13T06:12:12Z",
-      "status": "baru"
-    },
-    {
       "id": "tDymNpxYHdU",
       "streamer": "Dunia Hana Blox",
       "judul": "🔴 LIVE Naik Tower SQUISHY!! Custom Needoh Tower Roblox | Yuk Mabar!",
@@ -420,6 +387,39 @@
       "bahasa": "en",
       "terbit": "2026-12-13T16:28:41+00:00",
       "ditemukan": "2026-12-13T17:18:31Z",
+      "status": "baru"
+    },
+    {
+      "id": "nxeM6zJBWzQ",
+      "streamer": "TheBurntPeanut",
+      "judul": "GTA 6 IS OVER!",
+      "url": "https://www.youtube.com/watch?v=nxeM6zJBWzQ",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-13T18:02:10+00:00",
+      "ditemukan": "2026-12-13T19:21:22Z",
+      "status": "baru"
+    },
+    {
+      "id": "a-_5udKpb7I",
+      "streamer": "Agent 00",
+      "judul": "REACTS + CO-HOSTING R6 TOURNI + PREPARING FOR AVENGERS DOOMSDAY",
+      "url": "https://www.youtube.com/watch?v=a-_5udKpb7I",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-13T18:25:54+00:00",
+      "ditemukan": "2026-12-13T19:21:19Z",
+      "status": "baru"
+    },
+    {
+      "id": "rpOa68x1fVo",
+      "streamer": "Nastasia Deline",
+      "judul": "GBSA BOBO STREAM BENTAR",
+      "url": "https://www.youtube.com/watch?v=rpOa68x1fVo",
+      "format": "face916",
+      "bahasa": null,
+      "terbit": "2026-12-13T18:33:47+00:00",
+      "ditemukan": "2026-12-13T19:21:17Z",
       "status": "baru"
     },
     {
@@ -923,10 +923,6 @@
     }
   ],
   "terlihat": {
-    "C0gr33to9ks": "2026-12-04T06:04:53+00:00",
-    "rgTMqGQVjRQ": "2026-12-04T07:02:04+00:00",
-    "Buy_twFMaSA": "2026-12-04T08:01:00+00:00",
-    "c8MSuilzX8Y": "2026-12-04T08:06:42+00:00",
     "8Hwj3wuzvGk": "2026-12-04T08:37:11+00:00",
     "8nozYON6yTs": "2026-12-04T08:58:36+00:00",
     "ZBiLpv_7Pq0": "2026-12-04T09:41:41+00:00",
@@ -1322,6 +1318,10 @@
     "jojxY6VGixI": "2026-12-13T13:15:28+00:00",
     "Pln4K3AkYJU": "2026-12-13T14:00:13+00:00",
     "Kas20VwOSkw": "2026-12-13T16:00:11+00:00",
-    "bR0eP0IW-sI": "2026-12-13T16:28:41+00:00"
+    "bR0eP0IW-sI": "2026-12-13T16:28:41+00:00",
+    "nxeM6zJBWzQ": "2026-12-13T18:02:10+00:00",
+    "a-_5udKpb7I": "2026-12-13T18:25:54+00:00",
+    "rpOa68x1fVo": "2026-12-13T18:33:47+00:00",
+    "EB5W4Jt1PQo": "2026-12-13T19:00:07+00:00"
   }
 }
