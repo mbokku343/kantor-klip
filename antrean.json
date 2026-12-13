@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "EnqVvJ6PExE",
-      "streamer": "TheBurntPeanut",
-      "judul": "🔴LIVE | CLASSIC Party Games Night! | Backyard Baseball | Hutch x John x Kona + MORE | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=EnqVvJ6PExE",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-13T00:00:07+00:00",
-      "ditemukan": "2026-12-13T01:57:35Z",
-      "status": "baru"
-    },
-    {
       "id": "dz7-uuRyP_4",
       "streamer": "T2F JELLY95",
       "judul": "PETUALANGAN UPIN IPIN - LIVE BANTU AKU MENCARI MISTERI NENEK GAYUNG#upinipin #shorts #horror #live",
@@ -420,6 +409,17 @@
       "bahasa": "id",
       "terbit": "2026-12-13T14:00:13+00:00",
       "ditemukan": "2026-12-13T15:18:47Z",
+      "status": "baru"
+    },
+    {
+      "id": "bR0eP0IW-sI",
+      "streamer": "Fanum",
+      "judul": "i opened one piece cards for the first time…",
+      "url": "https://www.youtube.com/watch?v=bR0eP0IW-sI",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-13T16:28:41+00:00",
+      "ditemukan": "2026-12-13T17:18:31Z",
       "status": "baru"
     },
     {
@@ -923,8 +923,6 @@
     }
   ],
   "terlihat": {
-    "tbALazxWR8w": "2026-12-04T05:33:47+00:00",
-    "53n3x9McSzg": "2026-12-04T06:02:31+00:00",
     "C0gr33to9ks": "2026-12-04T06:04:53+00:00",
     "rgTMqGQVjRQ": "2026-12-04T07:02:04+00:00",
     "Buy_twFMaSA": "2026-12-04T08:01:00+00:00",
@@ -1322,6 +1320,8 @@
     "kUR_LqVDmmw": "2026-12-13T12:39:46+00:00",
     "XaAFBv16zcM": "2026-12-13T12:54:59+00:00",
     "jojxY6VGixI": "2026-12-13T13:15:28+00:00",
-    "Pln4K3AkYJU": "2026-12-13T14:00:13+00:00"
+    "Pln4K3AkYJU": "2026-12-13T14:00:13+00:00",
+    "Kas20VwOSkw": "2026-12-13T16:00:11+00:00",
+    "bR0eP0IW-sI": "2026-12-13T16:28:41+00:00"
   }
 }
