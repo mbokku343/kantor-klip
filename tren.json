@@ -1,55 +1,66 @@
 {
-  "diperbarui": "2026-12-13T23:19:36Z",
+  "diperbarui": "2026-12-14T23:38:47Z",
   "calon_streamer": [
     {
-      "nama": "TIARA GAMING",
-      "channel_id": "UCIxC-chZGItaBBXlj9NOWzw",
+      "nama": "Dagar",
+      "channel_id": "UCEs5MQjXJq27-X2vgdwtYDw",
       "jumlah": 1,
-      "views": 2377515,
+      "views": 2078212,
       "kategori": "Gaming",
-      "contoh": "DENDAM NENEK GAYUNG! - upin ipin universe episode baru",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Nacho",
-      "channel_id": "UC8EkcHOycB94lHDkbAPSnQA",
-      "jumlah": 1,
-      "views": 1964458,
-      "kategori": "Gaming",
-      "contoh": "Encontramos TELÉFONOS POBRES vs RICOS en Minecraft!",
+      "contoh": "TSUNAMI ELEMENTAL vs BUNKER APOCALÍPTICO en Minecraft!",
       "streamer": true,
       "ada_live": false,
       "bahasa": "es"
     },
     {
+      "nama": "TIARA GAMING",
+      "channel_id": "UCIxC-chZGItaBBXlj9NOWzw",
+      "jumlah": 1,
+      "views": 2052541,
+      "kategori": "Gaming",
+      "contoh": "Live petualangan upin ipin bantu aku cari jejak nenek gayung #shorts #trending #viral #upinipin",
+      "streamer": true,
+      "ada_live": true,
+      "bahasa": "id"
+    },
+    {
       "nama": "My Zilol",
       "channel_id": "UCSxnCSAqCPUXGj3qa0F_wSg",
       "jumlah": 1,
-      "views": 1876671,
+      "views": 1179519,
       "kategori": "Gaming",
-      "contoh": "MISTERI HANTU POCONG 3 - SAKURA SCHOOL SIMULATOR",
+      "contoh": "MISTERI HANTU POCONG 4 - SAKURA SCHOOL SIMULATOR",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
     },
     {
-      "nama": "Egha Wiratama",
-      "channel_id": "UCu9qln4U3M7ZhK_Dwr9jclw",
+      "nama": "bnos gaming",
+      "channel_id": "UCpMgMW_PWRktTUr6EPzE-Pw",
       "jumlah": 1,
-      "views": 1458121,
+      "views": 1177958,
       "kategori": "Gaming",
-      "contoh": "ADA MISTERI HANTU JEMBATAN MERAH TERBARU - Sakura School Simulator",
+      "contoh": "SOREE YAMAL MAIN GAME PS2 DOWNHILL #DOWNHILLDOMINATION #shorts #fyp",
       "streamer": true,
       "ada_live": false,
-      "bahasa": "id"
+      "bahasa": "zx"
+    },
+    {
+      "nama": "PoPo BNG",
+      "channel_id": "UCs8nKeda014mVKOm1niUVSQ",
+      "jumlah": 1,
+      "views": 1123046,
+      "kategori": "Gaming",
+      "contoh": "Triple Flatbed Truck McQueen   Transportation with Truck   Pothole vs Car #121   BeamNG Drive",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "en"
     },
     {
       "nama": "PUBG MOBILE Indonesia",
       "channel_id": "UCkB_AwGXxPAKdahxGHpeC4Q",
       "jumlah": 1,
-      "views": 1084813,
+      "views": 1118612,
       "kategori": "Gaming",
       "contoh": "[ID] 2026 PMGC Grand Finals | Day 3 | PUBG MOBILE Global Championship",
       "streamer": true,
@@ -57,37 +68,26 @@
       "bahasa": "id"
     },
     {
-      "nama": "Team RRQ",
-      "channel_id": "UCsE7IVpsU-jk6vAdBP9ZREg",
-      "jumlah": 1,
-      "views": 1083729,
-      "kategori": "Gaming",
-      "contoh": "PRIA INI AKAN ADA DI RRQ HOSHI MUSIM DEPAN",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Ash Kramat",
-      "channel_id": "UCqZ4_81VmPvYWItNslN8Syw",
-      "jumlah": 1,
-      "views": 1030633,
-      "kategori": "Gaming",
-      "contoh": "🔴 [LIVE ROBLOX] Roblox Pagi #roblox #robloxindonesia",
-      "streamer": true,
-      "ada_live": true,
-      "bahasa": "id"
-    },
-    {
       "nama": "Zoomy",
       "channel_id": "UCJnH5Ph5O1EZhKiKiNgH9IA",
       "jumlah": 1,
-      "views": 760813,
+      "views": 738970,
       "kategori": "Gaming",
-      "contoh": "ANGEL BACON Snucks Into DEMON GIRLS Server!",
+      "contoh": "BACON Turns Into a OWNER In Steal an Egg!",
       "streamer": true,
       "ada_live": false,
       "bahasa": "en"
+    },
+    {
+      "nama": "Skylar",
+      "channel_id": "UCYYmyFEmfxsBdcm0M7IKdAg",
+      "jumlah": 1,
+      "views": 656337,
+      "kategori": "Gaming",
+      "contoh": "MENGEJAR HIGHESTRANK END SEASON",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
     }
   ],
   "kreator_hiburan_trending": [
@@ -95,7 +95,7 @@
       "nama": "اسامه الخولاني",
       "channel_id": "UCNxpSqwb60H0keUCoauR-Tg",
       "jumlah": 2,
-      "views": 103257736,
+      "views": 115178312,
       "kategori": "Hiburan",
       "contoh": "قربنا نوصل . . 😍❤️",
       "streamer": false,
@@ -103,23 +103,23 @@
       "bahasa": "ar"
     },
     {
-      "nama": "Bolt TM Shorts",
-      "channel_id": "UCg7uPyhhqnxZNdzX3w2aieg",
+      "nama": "Abil Fatan Key",
+      "channel_id": "UC_ZOTUKElo6eYCGKFYZKvmA",
       "jumlah": 2,
-      "views": 27619186,
+      "views": 31971108,
       "kategori": "Hiburan",
-      "contoh": "Ternyata Begini Hasil Latihan Sejak Kecil..😂",
+      "contoh": "KETIKA KEYSHA BIKIN KACAU⁉️",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
     },
     {
-      "nama": "nurrayni25",
-      "channel_id": "UCKV1tnE1MSeKxFz0aPcgzZg",
+      "nama": "Bolt TM Shorts",
+      "channel_id": "UCg7uPyhhqnxZNdzX3w2aieg",
       "jumlah": 2,
-      "views": 23962522,
+      "views": 31008822,
       "kategori": "Hiburan",
-      "contoh": "TEBAK HAYO NUR YANG MANA | NURRAYNI25",
+      "contoh": "Ternyata Begini Hasil Latihan Sejak Kecil..😂",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -128,7 +128,7 @@
       "nama": "Ranvock",
       "channel_id": "UCp04R25SOXZBQ4DDRMpDGLA",
       "jumlah": 2,
-      "views": 23793440,
+      "views": 25051380,
       "kategori": "Hiburan",
       "contoh": "Budi vs Mama! Tantangan Mencari 6 Kunci! 😱😱 #shorts #videolucu #comedy #funny #ngakak #ranvock",
       "streamer": false,
@@ -136,34 +136,12 @@
       "bahasa": "en"
     },
     {
-      "nama": "Abil Fatan Key",
-      "channel_id": "UC_ZOTUKElo6eYCGKFYZKvmA",
+      "nama": "nurrayni25",
+      "channel_id": "UCKV1tnE1MSeKxFz0aPcgzZg",
       "jumlah": 2,
-      "views": 23635886,
+      "views": 24723158,
       "kategori": "Hiburan",
-      "contoh": "KETIKA KEYSHA BIKIN KACAU⁉️",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Om Kacong TV",
-      "channel_id": "UC0bzAQ13mlXBCOwicTTS9lw",
-      "jumlah": 2,
-      "views": 20463296,
-      "kategori": "Hiburan",
-      "contoh": "Cewek ini jadi hantu piano dan nikah sama hantu mobil ‼️😱",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "edwin agung",
-      "channel_id": "UChiDw4_qOY15yjCNxzWt06g",
-      "jumlah": 2,
-      "views": 20282251,
-      "kategori": "Hiburan",
-      "contoh": "eksperimen buat squishy",
+      "contoh": "TEBAK HAYO NUR YANG MANA | NURRAYNI25",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -172,9 +150,31 @@
       "nama": "Dhot Design",
       "channel_id": "UCA_fIuIBkjjO5IfK50Iqs7w",
       "jumlah": 2,
-      "views": 20134954,
+      "views": 21867839,
       "kategori": "Hiburan",
       "contoh": "Terompet Tahun Lama PART 2 - Dhot Design",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "edwin agung",
+      "channel_id": "UChiDw4_qOY15yjCNxzWt06g",
+      "jumlah": 2,
+      "views": 21632263,
+      "kategori": "Hiburan",
+      "contoh": "eksperimen buat squishy",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Latip Komedi ",
+      "channel_id": "UCuAJ2BkQO24w9AiNLe-qw1Q",
+      "jumlah": 2,
+      "views": 19508938,
+      "kategori": "Hiburan",
+      "contoh": "CACA PENGHUNI CIKI 😳 || Latip_komedi",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -182,11 +182,11 @@
   ],
   "topik_gaming": [
     "roblox",
-    "2026",
-    "rumah",
-    "grand",
+    "main",
     "yuta",
-    "mio"
+    "mio",
+    "anomali",
+    "minecraft"
   ],
   "jumlah_video": 150,
   "teratas": [
@@ -198,17 +198,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 405289965
-    },
-    {
-      "id": "9Cm2VWA0K-s",
-      "judul": "Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX » 👋 #melenchon",
-      "channel": "TêteàClaques ",
-      "channel_id": "UCE59TUl0BzY8LI5F90-uFbA",
-      "kategori": "Komedi",
-      "live": false,
-      "bahasa": "fr",
-      "views": 70782509
+      "views": 430334768
     },
     {
       "id": "ceooL9w0dmE",
@@ -218,7 +208,17 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "hi",
-      "views": 68197009
+      "views": 78410009
+    },
+    {
+      "id": "9Cm2VWA0K-s",
+      "judul": "Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX » 👋 #melenchon",
+      "channel": "TêteàClaques ",
+      "channel_id": "UCE59TUl0BzY8LI5F90-uFbA",
+      "kategori": "Komedi",
+      "live": false,
+      "bahasa": "fr",
+      "views": 70792722
     },
     {
       "id": "0h792vBsa0w",
@@ -228,7 +228,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 62847434
+      "views": 63038844
     },
     {
       "id": "zxdVtUK__Qc",
@@ -238,7 +238,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "ar",
-      "views": 51628868
+      "views": 57589156
     },
     {
       "id": "zxdVtUK__Qc",
@@ -248,17 +248,27 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "ar",
-      "views": 51628868
+      "views": 57589156
     },
     {
-      "id": "2459lh_du6o",
-      "judul": "emak kesal ojan yang beruntung",
-      "channel": "OMPINGG",
-      "channel_id": "UCFdbaTWyvuZqUtZFrpw3i2w",
-      "kategori": "Komedi",
+      "id": "_UnuPIqcjfw",
+      "judul": "DON’T CHECK THE SOUND😭😭",
+      "channel": "Pepe Ranker",
+      "channel_id": "UCqFrYLNfuZ8a4ZwkxbxGgNg",
+      "kategori": "Hiburan",
       "live": false,
-      "bahasa": "id",
-      "views": 25269023
+      "bahasa": "en",
+      "views": 46842784
+    },
+    {
+      "id": "fHzCRBIeKmI",
+      "judul": "绿巨人也太不厉害了，哈哈哈🤣🤣🤣 #funnyvideo  #rumi #hulk #animation #funny",
+      "channel": "Yyyy444",
+      "channel_id": "UCAsSOls4bo0YpN-ngsaAsGA",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "en",
+      "views": 26319802
     },
     {
       "id": "f1J03yBWmlE",
@@ -268,27 +278,17 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "id",
-      "views": 24666394
+      "views": 25161411
     },
     {
-      "id": "UZvlzcoDCfE",
-      "judul": "Dari benci jadi sayang",
-      "channel": "adeetboy",
-      "channel_id": "UCbe307r5IK7xO_hm-sNYQlA",
-      "kategori": "Komedi",
+      "id": "p9V3PWFBMaA",
+      "judul": "FAIL!🤣😭 - Jasmin and James #blooper #funny #couple #shorts",
+      "channel": "Jasmin and James",
+      "channel_id": "UC5OVPGQqCUm0CCyVzELGITQ",
+      "kategori": "Hiburan",
       "live": false,
-      "bahasa": "id",
-      "views": 19304998
-    },
-    {
-      "id": "wRrn7mZquV0",
-      "judul": "Kalian mau masuk surga atau neraka?",
-      "channel": "sampurna12",
-      "channel_id": "UClvHWVpas2VCtvFHhHH7-0A",
-      "kategori": "Komedi",
-      "live": false,
-      "bahasa": "id",
-      "views": 14403318
+      "bahasa": "en",
+      "views": 20291963
     }
   ]
 }
