@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "0Fm8qDHgHZU",
-      "streamer": "T2F JELLY95",
-      "judul": "PETUALANGAN UPIN IPIN - LIVE BANTU AKU MENCARI MISTERI NENEK GAYUNG#upinipin #shorts #horror #live",
-      "url": "https://www.youtube.com/watch?v=0Fm8qDHgHZU",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-14T04:41:51+00:00",
-      "ditemukan": "2026-12-14T08:31:56Z",
-      "status": "baru"
-    },
-    {
-      "id": "E-s2umUr_pc",
-      "streamer": "Ash Kramat",
-      "judul": "🔴 [LIVE ROBLOX] Roblox Siang #roblox #robloxindonesia",
-      "url": "https://www.youtube.com/watch?v=E-s2umUr_pc",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-14T05:36:41+00:00",
-      "ditemukan": "2026-12-14T08:31:56Z",
-      "status": "baru"
-    },
-    {
       "id": "80eba8-RhAQ",
       "streamer": "Dunia Hana Blox",
       "judul": "🔴 LIVE Mabar Roblox Siang Ini! Yuk Join 🎮 | Dunia Hana Blox",
@@ -398,6 +376,28 @@
       "bahasa": null,
       "terbit": "2026-12-14T14:49:55+00:00",
       "ditemukan": "2026-12-14T15:04:10Z",
+      "status": "baru"
+    },
+    {
+      "id": "_7Ux-dtX6ow",
+      "streamer": "RayAsianBoy",
+      "judul": "I Babysat Rakai’s Puppy For 24 Hours…",
+      "url": "https://www.youtube.com/watch?v=_7Ux-dtX6ow",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-14T16:00:07+00:00",
+      "ditemukan": "2026-12-14T16:48:16Z",
+      "status": "baru"
+    },
+    {
+      "id": "w1-IIxFJh1M",
+      "streamer": "DeanKT",
+      "judul": "AKHIRNYA MENANG AWARD DI ACARA YOUTUBE CREATOR COLLECTIVE 2026 - DEANKT VLOG",
+      "url": "https://www.youtube.com/watch?v=w1-IIxFJh1M",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-14T16:00:33+00:00",
+      "ditemukan": "2026-12-14T16:48:16Z",
       "status": "baru"
     },
     {
@@ -925,11 +925,6 @@
     }
   ],
   "terlihat": {
-    "93aBbSh1FxQ": "2026-12-05T13:16:09+00:00",
-    "HyHwj6t3zgc": "2026-12-05T14:00:23+00:00",
-    "7Ilv_Fsmrzw": "2026-12-05T14:53:12+00:00",
-    "fH8KEjc472M": "2026-12-05T15:00:09+00:00",
-    "6T1MkAtOQZ0": "2026-12-05T15:25:17+00:00",
     "xnONOwymhME": "2026-12-05T15:25:58+00:00",
     "O-MmaAzzfgQ": "2026-12-05T15:36:04+00:00",
     "wGL2TnktA5w": "2026-12-05T15:37:28+00:00",
@@ -942,6 +937,7 @@
     "gvrL7oIRvHk": "2026-12-05T17:36:03+00:00",
     "bqDV0zm5VMc": "2026-12-05T17:41:16+00:00",
     "6wR6ysMAahE": "2026-12-05T19:00:03+00:00",
+    "QRIxitJC0MQ": "2026-12-05T19:05:22+00:00",
     "zmCgvi-Hwrs": "2026-12-05T19:11:57+00:00",
     "RbCmkIgDmv4": "2026-12-05T21:00:03+00:00",
     "0TGLrGv8yMQ": "2026-12-05T21:13:00+00:00",
@@ -982,6 +978,7 @@
     "2bmPBA2ePjY": "2026-12-06T16:45:07+00:00",
     "QpdRWzfWpL8": "2026-12-06T17:10:16+00:00",
     "KjE5GwBGSmU": "2026-12-06T17:23:14+00:00",
+    "1i2L9v9m6LM": "2026-12-06T17:47:30+00:00",
     "xlHj8qNg6BM": "2026-12-06T19:00:03+00:00",
     "ScDvx60D37s": "2026-12-06T19:01:30+00:00",
     "0zrrW69-UgQ": "2026-12-06T19:01:48+00:00",
@@ -1324,6 +1321,9 @@
     "zu5ZuI8LVMs": "2026-12-14T12:25:32+00:00",
     "kC2XuhPsUlo": "2026-12-14T12:26:19+00:00",
     "aZVy1Tg-Kv4": "2026-12-14T13:36:37+00:00",
-    "do_ZHa3-_qc": "2026-12-14T14:49:55+00:00"
+    "do_ZHa3-_qc": "2026-12-14T14:49:55+00:00",
+    "_7Ux-dtX6ow": "2026-12-14T16:00:07+00:00",
+    "qBB_4sKv9Kk": "2026-12-14T16:00:30+00:00",
+    "w1-IIxFJh1M": "2026-12-14T16:00:33+00:00"
   }
 }
