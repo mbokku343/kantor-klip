@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "80eba8-RhAQ",
-      "streamer": "Dunia Hana Blox",
-      "judul": "🔴 LIVE Mabar Roblox Siang Ini! Yuk Join 🎮 | Dunia Hana Blox",
-      "url": "https://www.youtube.com/watch?v=80eba8-RhAQ",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-14T06:19:29+00:00",
-      "ditemukan": "2026-12-14T08:31:56Z",
-      "status": "baru"
-    },
-    {
-      "id": "F7cHx5ikErA",
-      "streamer": "Antarixa",
-      "judul": "MALAM SAMA AYAM #3",
-      "url": "https://www.youtube.com/watch?v=F7cHx5ikErA",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-14T08:03:57+00:00",
-      "ditemukan": "2026-12-14T08:31:56Z",
-      "status": "baru"
-    },
-    {
       "id": "IS1JfB8gCxw",
       "streamer": "Antarixa",
       "judul": "MALAM SAMA OPAH #16",
@@ -398,6 +376,28 @@
       "bahasa": "id",
       "terbit": "2026-12-14T16:00:33+00:00",
       "ditemukan": "2026-12-14T16:48:16Z",
+      "status": "baru"
+    },
+    {
+      "id": "2d8cIY63E24",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=2d8cIY63E24",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-14T16:44:54+00:00",
+      "ditemukan": "2026-12-14T18:30:49Z",
+      "status": "baru"
+    },
+    {
+      "id": "HwlU3Nu_ScA",
+      "streamer": "Agent 00",
+      "judul": "Secret Societies You're Not Supposed to Know About",
+      "url": "https://www.youtube.com/watch?v=HwlU3Nu_ScA",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-14T17:09:39+00:00",
+      "ditemukan": "2026-12-14T18:30:48Z",
       "status": "baru"
     },
     {
@@ -925,9 +925,6 @@
     }
   ],
   "terlihat": {
-    "xnONOwymhME": "2026-12-05T15:25:58+00:00",
-    "O-MmaAzzfgQ": "2026-12-05T15:36:04+00:00",
-    "wGL2TnktA5w": "2026-12-05T15:37:28+00:00",
     "pDTxvd6JR08": "2026-12-05T16:36:27+00:00",
     "8Hwj3wuzvGk": "2026-12-05T16:52:47+00:00",
     "bIqQW267b-0": "2026-12-05T17:17:39+00:00",
@@ -975,6 +972,7 @@
     "BEdegM9UBjE": "2026-12-06T14:33:59+00:00",
     "gIjBQNS_6I0": "2026-12-06T15:15:04+00:00",
     "nCrAwu1DVkk": "2026-12-06T16:07:06+00:00",
+    "6T1MkAtOQZ0": "2026-12-06T16:15:42+00:00",
     "2bmPBA2ePjY": "2026-12-06T16:45:07+00:00",
     "QpdRWzfWpL8": "2026-12-06T17:10:16+00:00",
     "KjE5GwBGSmU": "2026-12-06T17:23:14+00:00",
@@ -1324,6 +1322,8 @@
     "do_ZHa3-_qc": "2026-12-14T14:49:55+00:00",
     "_7Ux-dtX6ow": "2026-12-14T16:00:07+00:00",
     "qBB_4sKv9Kk": "2026-12-14T16:00:30+00:00",
-    "w1-IIxFJh1M": "2026-12-14T16:00:33+00:00"
+    "w1-IIxFJh1M": "2026-12-14T16:00:33+00:00",
+    "2d8cIY63E24": "2026-12-14T16:44:54+00:00",
+    "HwlU3Nu_ScA": "2026-12-14T17:09:39+00:00"
   }
 }
