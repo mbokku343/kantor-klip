@@ -3,10 +3,10 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-15T04:58:24Z"
+      "sampai": "2026-12-15T06:59:52Z"
     },
-    "ringkasan": "1 VOD baru dari Rakai.",
-    "diperbarui": "2026-12-15T04:46:24Z",
+    "ringkasan": "7 VOD baru dari Antarixa, Ash Kramat, Brando Chill Games, Dunia Hana Blox, Slebew Gaming, T2F JELLY95.",
+    "diperbarui": "2026-12-15T06:47:52Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -17,9 +17,7 @@
       "40 VOD menunggu: buka Colab → Kerjakan antrean"
     ],
     "mendesak": [
-      "Windah Basudara: HTTP Error 503: Service Unavailable",
-      "RayAsianBoy: HTTP Error 503: Service Unavailable",
-      "DeanKT: HTTP Error 503: Service Unavailable"
+      "FEBY KURNIAWAN: HTTP Error 503: Service Unavailable"
     ]
   },
   "klip": {
