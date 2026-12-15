@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "kC2XuhPsUlo",
-      "streamer": "MiawAug",
-      "judul": "AKHIRNYA RILIS JUGA, Udah Full Bahasa Indo Lagi | Silver Palace",
-      "url": "https://www.youtube.com/watch?v=kC2XuhPsUlo",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-14T12:26:19+00:00",
-      "ditemukan": "2026-12-14T12:52:47Z",
-      "status": "baru"
-    },
-    {
       "id": "aZVy1Tg-Kv4",
       "streamer": "Ash Kramat",
       "judul": "🔴 [LIVE ROBLOX] Roblox Malam #roblox #robloxindonesia",
@@ -398,6 +387,17 @@
       "bahasa": null,
       "terbit": "2026-12-15T01:58:11+00:00",
       "ditemukan": "2026-12-15T02:52:51Z",
+      "status": "baru"
+    },
+    {
+      "id": "a5tgMdmF8No",
+      "streamer": "Rakai",
+      "judul": "I Drove BADDIES Around In My Lamborghini.. 😭😍",
+      "url": "https://www.youtube.com/watch?v=a5tgMdmF8No",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-15T03:05:27+00:00",
+      "ditemukan": "2026-12-15T04:46:23Z",
       "status": "baru"
     },
     {
@@ -925,7 +925,6 @@
     }
   ],
   "terlihat": {
-    "zmCgvi-Hwrs": "2026-12-05T19:11:57+00:00",
     "RbCmkIgDmv4": "2026-12-05T21:00:03+00:00",
     "0TGLrGv8yMQ": "2026-12-05T21:13:00+00:00",
     "FqdVE89M8OM": "2026-12-05T21:21:44+00:00",
@@ -1324,6 +1323,7 @@
     "8zS8yp3TCzY": "2026-12-14T23:58:11+00:00",
     "b3DKeTvPNro": "2026-12-14T23:59:54+00:00",
     "6hIWBe2VMow": "2026-12-15T01:22:33+00:00",
-    "mvKkfwTmXE4": "2026-12-15T01:58:11+00:00"
+    "mvKkfwTmXE4": "2026-12-15T01:58:11+00:00",
+    "a5tgMdmF8No": "2026-12-15T03:05:27+00:00"
   }
 }
