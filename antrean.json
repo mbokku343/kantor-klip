@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "DJQWL6zmeZo",
-      "streamer": "T2F JELLY95",
-      "judul": "Live mabar Roblox horor bantu aku tamatin map nya guys #roblox  #upinipin #shorts #horror #live",
-      "url": "https://www.youtube.com/watch?v=DJQWL6zmeZo",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-14T12:14:32+00:00",
-      "ditemukan": "2026-12-14T12:52:48Z",
-      "status": "baru"
-    },
-    {
-      "id": "zu5ZuI8LVMs",
-      "streamer": "Ghifamus NFX",
-      "judul": "🔴 LIVE | BANTU GUA NAMATIN GAME HORROR ROBLOX INI GUSY!!!😱 #robloxindonesia #ghifamusnfx #shorts",
-      "url": "https://www.youtube.com/watch?v=zu5ZuI8LVMs",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-14T12:25:32+00:00",
-      "ditemukan": "2026-12-14T12:52:47Z",
-      "status": "baru"
-    },
-    {
       "id": "kC2XuhPsUlo",
       "streamer": "MiawAug",
       "judul": "AKHIRNYA RILIS JUGA, Udah Full Bahasa Indo Lagi | Silver Palace",
@@ -398,6 +376,28 @@
       "bahasa": "en",
       "terbit": "2026-12-14T23:59:54+00:00",
       "ditemukan": "2026-12-15T00:20:18Z",
+      "status": "baru"
+    },
+    {
+      "id": "6hIWBe2VMow",
+      "streamer": "Ash Kramat",
+      "judul": "🔴 [LIVE ROBLOX] Roblox Pagi #roblox #robloxindonesia",
+      "url": "https://www.youtube.com/watch?v=6hIWBe2VMow",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-15T01:22:33+00:00",
+      "ditemukan": "2026-12-15T02:52:53Z",
+      "status": "baru"
+    },
+    {
+      "id": "mvKkfwTmXE4",
+      "streamer": "Brando Chill Games",
+      "judul": "AVENGERS DR DOOM DAH MAU RILIS AKU JADI MAU MAIN GAME MARVEL....",
+      "url": "https://www.youtube.com/watch?v=mvKkfwTmXE4",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-15T01:58:11+00:00",
+      "ditemukan": "2026-12-15T02:52:51Z",
       "status": "baru"
     },
     {
@@ -925,8 +925,6 @@
     }
   ],
   "terlihat": {
-    "6wR6ysMAahE": "2026-12-05T19:00:03+00:00",
-    "QRIxitJC0MQ": "2026-12-05T19:05:22+00:00",
     "zmCgvi-Hwrs": "2026-12-05T19:11:57+00:00",
     "RbCmkIgDmv4": "2026-12-05T21:00:03+00:00",
     "0TGLrGv8yMQ": "2026-12-05T21:13:00+00:00",
@@ -1324,6 +1322,8 @@
     "eGSFotKeNBI": "2026-12-14T22:32:40+00:00",
     "BPeNyO-z8Xo": "2026-12-14T23:00:05+00:00",
     "8zS8yp3TCzY": "2026-12-14T23:58:11+00:00",
-    "b3DKeTvPNro": "2026-12-14T23:59:54+00:00"
+    "b3DKeTvPNro": "2026-12-14T23:59:54+00:00",
+    "6hIWBe2VMow": "2026-12-15T01:22:33+00:00",
+    "mvKkfwTmXE4": "2026-12-15T01:58:11+00:00"
   }
 }
