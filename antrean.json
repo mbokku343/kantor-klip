@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "h-k92HZpiJI",
-      "streamer": "Ghifamus NFX",
-      "judul": "🔴 LIVE | BANTU GUA NAMATIN GAME HORROR ROBLOX INI GUSY!!!😱 #robloxindonesia #ghifamusnfx #shorts",
-      "url": "https://www.youtube.com/watch?v=h-k92HZpiJI",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-15T12:15:17+00:00",
-      "ditemukan": "2026-12-15T12:40:40Z",
-      "status": "baru"
-    },
-    {
       "id": "qcf96QpTKAk",
       "streamer": "Luthfi Halimawan",
       "judul": "FPS TAPI SOULSLIKE?! - Guns of Eschaton",
@@ -376,6 +365,17 @@
       "bahasa": "en",
       "terbit": "2026-12-15T19:55:11+00:00",
       "ditemukan": "2026-12-15T20:29:25Z",
+      "status": "baru"
+    },
+    {
+      "id": "eEVfs6EOJKQ",
+      "streamer": "Luthfi Halimawan",
+      "judul": "KITA,PEDANG,SHUBUH DAN HUJAN - PHANTOM BLADE ZERO #2",
+      "url": "https://www.youtube.com/watch?v=eEVfs6EOJKQ",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-15T20:51:12+00:00",
+      "ditemukan": "2026-12-15T22:25:16Z",
       "status": "baru"
     },
     {
@@ -927,8 +927,6 @@
     }
   ],
   "terlihat": {
-    "PtBobuLBfVA": "2026-12-06T21:00:04+00:00",
-    "9D-Is4vJWc8": "2026-12-06T21:48:55+00:00",
     "X1mlfbJJNdw": "2026-12-06T22:41:11+00:00",
     "GcLYjLWolEI": "2026-12-07T00:08:44+00:00",
     "DsT5ukdmwcs": "2026-12-07T01:38:32+00:00",
@@ -1326,6 +1324,8 @@
     "lwBp_joVVwY": "2026-12-15T17:33:35+00:00",
     "49gERUJaDzc": "2026-12-15T19:00:08+00:00",
     "hGJkDdpsx7g": "2026-12-15T19:00:23+00:00",
-    "YxmYwPWNlFs": "2026-12-15T19:55:11+00:00"
+    "YxmYwPWNlFs": "2026-12-15T19:55:11+00:00",
+    "eEVfs6EOJKQ": "2026-12-15T20:51:12+00:00",
+    "1L1HBMn2nCo": "2026-12-15T21:00:23+00:00"
   }
 }
