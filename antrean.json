@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "IS1JfB8gCxw",
-      "streamer": "Antarixa",
-      "judul": "MALAM SAMA OPAH #16",
-      "url": "https://www.youtube.com/watch?v=IS1JfB8gCxw",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-14T08:33:32+00:00",
-      "ditemukan": "2026-12-14T11:00:30Z",
-      "status": "baru"
-    },
-    {
-      "id": "krtABDMiOlo",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=krtABDMiOlo",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-14T11:55:16+00:00",
-      "ditemukan": "2026-12-14T12:52:47Z",
-      "status": "baru"
-    },
-    {
-      "id": "5psgeOklTrA",
-      "streamer": "Nastasia Deline",
-      "judul": "RASANYA JADI PANELIS THE ROYAL ACADEMY SEASON 4 | BTS THE ROYAL ACADEMY S4",
-      "url": "https://www.youtube.com/watch?v=5psgeOklTrA",
-      "format": "face916",
-      "bahasa": null,
-      "terbit": "2026-12-14T11:57:35+00:00",
-      "ditemukan": "2026-12-14T12:52:45Z",
-      "status": "baru"
-    },
-    {
       "id": "DJQWL6zmeZo",
       "streamer": "T2F JELLY95",
       "judul": "Live mabar Roblox horor bantu aku tamatin map nya guys #roblox  #upinipin #shorts #horror #live",
@@ -398,6 +365,39 @@
       "bahasa": "en",
       "terbit": "2026-12-14T17:09:39+00:00",
       "ditemukan": "2026-12-14T18:30:48Z",
+      "status": "baru"
+    },
+    {
+      "id": "eGSFotKeNBI",
+      "streamer": "Rakai",
+      "judul": "🚚WE BACK🚚25XX🚚CLICK HERE🚚GREAT VIBES🚚LOCKIN🚚INSANE DRIVER🚚",
+      "url": "https://www.youtube.com/watch?v=eGSFotKeNBI",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-14T22:32:40+00:00",
+      "ditemukan": "2026-12-15T00:20:17Z",
+      "status": "baru"
+    },
+    {
+      "id": "8zS8yp3TCzY",
+      "streamer": "T2F JELLY95",
+      "judul": "PETUALANGAN UPIN IPIN - LIVE BANTU AKU MENCARI MISTERI NENEK GAYUNG#upinipin #shorts #horror #live",
+      "url": "https://www.youtube.com/watch?v=8zS8yp3TCzY",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-14T23:58:11+00:00",
+      "ditemukan": "2026-12-15T00:20:20Z",
+      "status": "baru"
+    },
+    {
+      "id": "b3DKeTvPNro",
+      "streamer": "TheBurntPeanut",
+      "judul": "🔴LIVE | MONDAY Party Games! | BACKYARD BASEBALL | w/ Cloakzy x John x Winnie + MORE! | #BUNGULATE",
+      "url": "https://www.youtube.com/watch?v=b3DKeTvPNro",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-14T23:59:54+00:00",
+      "ditemukan": "2026-12-15T00:20:18Z",
       "status": "baru"
     },
     {
@@ -925,10 +925,6 @@
     }
   ],
   "terlihat": {
-    "E75kAFBuAyk": "2026-12-05T17:20:23+00:00",
-    "zJDn-23q0IU": "2026-12-05T17:20:54+00:00",
-    "gvrL7oIRvHk": "2026-12-05T17:36:03+00:00",
-    "bqDV0zm5VMc": "2026-12-05T17:41:16+00:00",
     "6wR6ysMAahE": "2026-12-05T19:00:03+00:00",
     "QRIxitJC0MQ": "2026-12-05T19:05:22+00:00",
     "zmCgvi-Hwrs": "2026-12-05T19:11:57+00:00",
@@ -1324,6 +1320,10 @@
     "HwlU3Nu_ScA": "2026-12-14T17:09:39+00:00",
     "2OO9us6rSK0": "2026-12-14T19:00:15+00:00",
     "hoVS9z04pWU": "2026-12-14T20:59:25+00:00",
-    "20mONKmzOhw": "2026-12-14T21:00:16+00:00"
+    "20mONKmzOhw": "2026-12-14T21:00:16+00:00",
+    "eGSFotKeNBI": "2026-12-14T22:32:40+00:00",
+    "BPeNyO-z8Xo": "2026-12-14T23:00:05+00:00",
+    "8zS8yp3TCzY": "2026-12-14T23:58:11+00:00",
+    "b3DKeTvPNro": "2026-12-14T23:59:54+00:00"
   }
 }
