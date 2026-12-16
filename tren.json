@@ -1,35 +1,68 @@
 {
-  "diperbarui": "2026-12-15T23:36:27Z",
+  "diperbarui": "2026-12-16T22:50:23Z",
   "calon_streamer": [
     {
       "nama": "TIARA GAMING",
       "channel_id": "UCIxC-chZGItaBBXlj9NOWzw",
       "jumlah": 1,
-      "views": 1895498,
+      "views": 2468275,
       "kategori": "Gaming",
-      "contoh": "AKU MENCARI MISTERI DUA NENEK GAYUNG - episode baru",
+      "contoh": "Live petualangan upin ipin bantu aku cari jejak nenek gayung #shorts #trending #viral #upinipin",
+      "streamer": true,
+      "ada_live": true,
+      "bahasa": "id"
+    },
+    {
+      "nama": "RineeLoyyy",
+      "channel_id": "UCZLwf6USyWJXkdMIEWnKVpw",
+      "jumlah": 1,
+      "views": 1847597,
+      "kategori": "Gaming",
+      "contoh": "DAY 1 , 1K STARS IN MALAYSIA LETSGOWWWW",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
     },
     {
-      "nama": "Nacho",
-      "channel_id": "UC8EkcHOycB94lHDkbAPSnQA",
+      "nama": "Dagar",
+      "channel_id": "UCEs5MQjXJq27-X2vgdwtYDw",
       "jumlah": 1,
-      "views": 1650523,
+      "views": 1737283,
       "kategori": "Gaming",
-      "contoh": "Somos BEBÉS ÁNGEL de Nuestra AMIGA EMBARAZADA en Minecraft!",
+      "contoh": "Encontré COCHES HOT WHEELS REALES en Minecraft!",
       "streamer": true,
       "ada_live": false,
       "bahasa": "es"
     },
     {
-      "nama": "My Zilol",
-      "channel_id": "UCSxnCSAqCPUXGj3qa0F_wSg",
+      "nama": "Team RRQ",
+      "channel_id": "UCsE7IVpsU-jk6vAdBP9ZREg",
       "jumlah": 1,
-      "views": 1547211,
+      "views": 1299668,
       "kategori": "Gaming",
-      "contoh": "MISTERI HANTU POCONG 5 - SAKURA SCHOOL SIMULATOR",
+      "contoh": "EMANG BENER ?!",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Feed BNG",
+      "channel_id": "UCgieH8GTdibpcctp_saLHrA",
+      "jumlah": 1,
+      "views": 1153052,
+      "kategori": "Gaming",
+      "contoh": "Flatbed Truck Mcqueen | Transportation with Truck - Pothole vs Car # - BeamNG.Drive",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "en"
+    },
+    {
+      "nama": "Skylar",
+      "channel_id": "UCYYmyFEmfxsBdcm0M7IKdAg",
+      "jumlah": 1,
+      "views": 874505,
+      "kategori": "Gaming",
+      "contoh": "RESET SEASON LANGSUNG GAS YUKS",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
@@ -38,53 +71,20 @@
       "nama": "Steven Age",
       "channel_id": "UCEJ-Oj1n-ahGsRK1SZcAsrw",
       "jumlah": 1,
-      "views": 503882,
+      "views": 600453,
       "kategori": "Gaming",
-      "contoh": "RESTREAM IESF MLBB MAN WEC26 BANTEN DAY 1, INDONESIA MYANMAR CAMBODIA MALAYSIA",
+      "contoh": "INDONESIA vs CAMBODIA IESF MLBB MAN UPPER BRACKET FINAL WEC26 BANTEN",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
     },
     {
-      "nama": "Dunia Budi Roblox",
-      "channel_id": "UCJ9v-fDARn2Vyl1TX9PfVyA",
+      "nama": "Oura",
+      "channel_id": "UCirWugW5e03u3DUGA87s58A",
       "jumlah": 1,
-      "views": 477963,
+      "views": 438842,
       "kategori": "Gaming",
-      "contoh": "Yuta Mio Pura Pura Sakit Supaya Bisa Main HP Setiap Hari! | ROBLOX",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "IESF - International Esports Federation",
-      "channel_id": "UCseCqUUcJueSSEF37456gdw",
-      "jumlah": 1,
-      "views": 424236,
-      "kategori": "Gaming",
-      "contoh": "MLBB MEN | GROUP STAGE | WEC26 BANTEN | DAY 1",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "zx"
-    },
-    {
-      "nama": "Billy Samuel",
-      "channel_id": "UC9vKBg57CQ0jjZtaPsXBL6w",
-      "jumlah": 1,
-      "views": 411222,
-      "kategori": "Gaming",
-      "contoh": "JANGAN BACA BUKU SUS di PERPUSTAKAAN ini JAM 12 MALEM.. - Midnight Shift Library",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Budi dan Celine",
-      "channel_id": "UCZvvp-Lg3Ye71DQ8sz9paMQ",
-      "jumlah": 1,
-      "views": 383316,
-      "kategori": "Gaming",
-      "contoh": "Yuta Diam Diam Nikah Punya Bayi Biru Listi? Vs Mio Hamil Punya Bayi Merah Om Timbul?",
+      "contoh": "O.L.D ROAD TO TRIO MYTHIC 777!!!! WWW.OURASTORE.COM",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
@@ -92,23 +92,23 @@
   ],
   "kreator_hiburan_trending": [
     {
+      "nama": "Джейд и Надя",
+      "channel_id": "UCPDdhwvyRXZ26vyfn1nIq-A",
+      "jumlah": 2,
+      "views": 88052714,
+      "kategori": "Hiburan",
+      "contoh": "Невыполнимая головоломка: соберите квадрат всего за 2 хода! #giadaemamma #shorts",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "ru"
+    },
+    {
       "nama": "Abil Fatan Key",
       "channel_id": "UC_ZOTUKElo6eYCGKFYZKvmA",
       "jumlah": 2,
-      "views": 40024912,
+      "views": 46624128,
       "kategori": "Hiburan",
       "contoh": "KETIKA KEYSHA BIKIN KACAU⁉️",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Bolt TM Shorts",
-      "channel_id": "UCg7uPyhhqnxZNdzX3w2aieg",
-      "jumlah": 2,
-      "views": 34485070,
-      "kategori": "Hiburan",
-      "contoh": "Ternyata Begini Hasil Latihan Sejak Kecil..😂",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -117,7 +117,7 @@
       "nama": "Ranvock",
       "channel_id": "UCp04R25SOXZBQ4DDRMpDGLA",
       "jumlah": 2,
-      "views": 34002966,
+      "views": 40605256,
       "kategori": "Hiburan",
       "contoh": "Budi vs Mama! Tantangan Mencari 6 Kunci! 😱😱 #shorts #videolucu #comedy #funny #ngakak #ranvock",
       "streamer": false,
@@ -125,10 +125,21 @@
       "bahasa": "en"
     },
     {
+      "nama": "ASAD FAMILY",
+      "channel_id": "UCuoZS5ERaoJM_-2qx5Os1Uw",
+      "jumlah": 2,
+      "views": 31952044,
+      "kategori": "Hiburan",
+      "contoh": "Asad Pingsan 😱#sad #comedy #shorts #trending",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
       "nama": "nurrayni25",
       "channel_id": "UCKV1tnE1MSeKxFz0aPcgzZg",
       "jumlah": 2,
-      "views": 25716328,
+      "views": 26299728,
       "kategori": "Hiburan",
       "contoh": "TEBAK HAYO NUR YANG MANA | NURRAYNI25",
       "streamer": false,
@@ -139,7 +150,7 @@
       "nama": "Latip Komedi ",
       "channel_id": "UCuAJ2BkQO24w9AiNLe-qw1Q",
       "jumlah": 2,
-      "views": 22476476,
+      "views": 25694878,
       "kategori": "Hiburan",
       "contoh": "CACA PENGHUNI CIKI 😳 || Latip_komedi",
       "streamer": false,
@@ -150,7 +161,7 @@
       "nama": "Keizo & Friends",
       "channel_id": "UCE3kjt1mqvR6AlXWvUmkh1w",
       "jumlah": 2,
-      "views": 20691094,
+      "views": 22524564,
       "kategori": "Hiburan",
       "contoh": "Yakin papi ga akan takut di prank zombie dan hantu⁉️",
       "streamer": false,
@@ -158,47 +169,36 @@
       "bahasa": "id"
     },
     {
-      "nama": "Dhot Design",
-      "channel_id": "UCA_fIuIBkjjO5IfK50Iqs7w",
+      "nama": "Pa Gaming",
+      "channel_id": "UCCgFkb50RPtsQPITFeOAVWQ",
       "jumlah": 2,
-      "views": 19734145,
+      "views": 21118004,
       "kategori": "Hiburan",
-      "contoh": "Terompet Tahun Lama PART 3 - Dhot Design",
+      "contoh": "Momen Lucu Saat Ditangkap Polisi",
       "streamer": false,
       "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Desa Rawa Bisu",
-      "channel_id": "UCJ2X_Kj-GM-fUVJx_B9dj8A",
-      "jumlah": 2,
-      "views": 19497606,
-      "kategori": "Hiburan",
-      "contoh": "Dituduh mandi kelamaan sampai didenda Bu Kos? Cek bintang merah ini!? #shorts",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
+      "bahasa": "en"
     }
   ],
   "topik_gaming": [
     "roblox",
-    "yuta",
-    "mio",
-    "rumah",
     "minecraft",
-    "bertahan"
+    "season",
+    "yuta",
+    "semua",
+    "shorts"
   ],
-  "jumlah_video": 151,
+  "jumlah_video": 150,
   "teratas": [
     {
-      "id": "hGP3VBb9-hw",
-      "judul": "6 Types of BASKETBALL HOOPS 🏀",
-      "channel": "Colin Amazing",
-      "channel_id": "UCMCzQGnRBx29bemSKM4nA4w",
+      "id": "dmkLhFc_pm0",
+      "judul": "Funny dog videos 😂😂 #funnydog #chihuahua #funnyanimals",
+      "channel": "KARTHIK._.999",
+      "channel_id": "UCP0NUG6pbzCApakK7Zi_wRA",
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 447356536
+      "views": 97246889
     },
     {
       "id": "ceooL9w0dmE",
@@ -208,27 +208,7 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "hi",
-      "views": 86753955
-    },
-    {
-      "id": "dmkLhFc_pm0",
-      "judul": "Funny dog videos 😂😂 #funnydog #chihuahua #funnyanimals",
-      "channel": "KARTHIK._.999",
-      "channel_id": "UCP0NUG6pbzCApakK7Zi_wRA",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 77918510
-    },
-    {
-      "id": "0h792vBsa0w",
-      "judul": "Kitty saved  🌭🐱",
-      "channel": " Anka_ Gold",
-      "channel_id": "UCtq2es9Umj9x8Wrjvt8IcEQ",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 63213961
+      "views": 94168087
     },
     {
       "id": "_UnuPIqcjfw",
@@ -238,7 +218,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 59434997
+      "views": 62599790
     },
     {
       "id": "zxdVtUK__Qc",
@@ -248,7 +228,7 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "ar",
-      "views": 59103896
+      "views": 59922335
     },
     {
       "id": "l0conXCyog0",
@@ -258,7 +238,27 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 55813860
+      "views": 58377715
+    },
+    {
+      "id": "4HOjUfI8hMg",
+      "judul": "Cặp đôi hài hước😂😂#shorts",
+      "channel": "Md Kabir Hossin",
+      "channel_id": "UCEHBaWDEtmsFk9Ly7j4lVNg",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "ko",
+      "views": 48947405
+    },
+    {
+      "id": "TLiJkGKToWc",
+      "judul": "Невыполнимая головоломка: соберите квадрат всего за 2 хода! #giadaemamma #shorts",
+      "channel": "Джейд и Надя",
+      "channel_id": "UCPDdhwvyRXZ26vyfn1nIq-A",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "ru",
+      "views": 44026357
     },
     {
       "id": "TLiJkGKToWc",
@@ -268,17 +268,17 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "ru",
-      "views": 29246415
+      "views": 44026357
     },
     {
-      "id": "fHzCRBIeKmI",
-      "judul": "绿巨人也太不厉害了，哈哈哈🤣🤣🤣 #funnyvideo  #rumi #hulk #animation #funny",
-      "channel": "Yyyy444",
-      "channel_id": "UCAsSOls4bo0YpN-ngsaAsGA",
+      "id": "C3l39GLhgEE",
+      "judul": "ranking uncanny strength moments ☠️",
+      "channel": "KD Ranking 0.2",
+      "channel_id": "UCI3qiqkA2TYOPKzDfAjWV0w",
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 29135056
+      "views": 31151169
     },
     {
       "id": "p9V3PWFBMaA",
@@ -288,7 +288,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 21801253
+      "views": 24337917
     }
   ]
 }
