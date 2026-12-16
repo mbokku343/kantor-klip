@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "2VsjapH9yD4",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=2VsjapH9yD4",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-15T16:59:17+00:00",
-      "ditemukan": "2026-12-15T18:27:59Z",
-      "status": "baru"
-    },
-    {
-      "id": "lwBp_joVVwY",
-      "streamer": "Agent 00",
-      "judul": "These Jewel Thieves Outsmarted Everyone..",
-      "url": "https://www.youtube.com/watch?v=lwBp_joVVwY",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-15T17:33:35+00:00",
-      "ditemukan": "2026-12-15T18:27:59Z",
-      "status": "baru"
-    },
-    {
       "id": "hGJkDdpsx7g",
       "streamer": "TheBurntPeanut",
       "judul": "This Game HATES ME! | Among Us",
@@ -376,6 +354,28 @@
       "bahasa": "en",
       "terbit": "2026-12-16T02:55:05+00:00",
       "ditemukan": "2026-12-16T03:51:09Z",
+      "status": "baru"
+    },
+    {
+      "id": "1i9h4L5JhJk",
+      "streamer": "RayAsianBoy",
+      "judul": "I Bought Christmas Gifts For Everybody! 🎁💰",
+      "url": "https://www.youtube.com/watch?v=1i9h4L5JhJk",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-16T03:51:13+00:00",
+      "ditemukan": "2026-12-16T04:52:13Z",
+      "status": "baru"
+    },
+    {
+      "id": "Wd9XdYDHn14",
+      "streamer": "T2F JELLY95",
+      "judul": "LIVE ROBLOX - BANTU AKU TAMATIN SEMUA MAP HORROR UPIN IPIN GUYS #roblox  #shorts #horror #live",
+      "url": "https://www.youtube.com/watch?v=Wd9XdYDHn14",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-16T04:37:28+00:00",
+      "ditemukan": "2026-12-16T04:52:18Z",
       "status": "baru"
     },
     {
@@ -927,10 +927,6 @@
     }
   ],
   "terlihat": {
-    "5g2jr3-O-vY": "2026-12-07T07:30:57+00:00",
-    "XnqPCrtx1Hg": "2026-12-07T08:20:41+00:00",
-    "NdpBPU38nT4": "2026-12-07T09:03:17+00:00",
-    "FWJVFJXMqPU": "2026-12-07T10:05:42+00:00",
     "XPEBEd90bAk": "2026-12-07T10:19:47+00:00",
     "JGUdZA5nMQg": "2026-12-07T10:32:05+00:00",
     "XZ5qSZBnDKk": "2026-12-07T10:50:33+00:00",
@@ -1326,6 +1322,10 @@
     "5Hc4c_Cxibg": "2026-12-16T01:44:11+00:00",
     "aF5KUTdCEk8": "2026-12-16T02:55:05+00:00",
     "vWoWb5Zo64Y": "2026-12-16T03:00:03+00:00",
-    "W9N2kSPHOZ4": "2026-12-16T03:32:53+00:00"
+    "W9N2kSPHOZ4": "2026-12-16T03:32:53+00:00",
+    "1i9h4L5JhJk": "2026-12-16T03:51:13+00:00",
+    "BABsF0qU9gA": "2026-12-16T04:19:03+00:00",
+    "j48rHFC8AEw": "2026-12-16T04:30:42+00:00",
+    "Wd9XdYDHn14": "2026-12-16T04:37:28+00:00"
   }
 }
