@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "OCoklHcG7Zo",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=OCoklHcG7Zo",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-16T11:45:59+00:00",
-      "ditemukan": "2026-12-16T13:01:57Z",
-      "status": "baru"
-    },
-    {
       "id": "-97sRyWUIM8",
       "streamer": "Luthfi Halimawan",
       "judul": "PERJALANAN MENUJU KELUAR TEMBOK! - ATTACK ON TITAN 3 #2",
@@ -376,6 +365,17 @@
       "bahasa": "en",
       "terbit": "2026-12-16T17:00:38+00:00",
       "ditemukan": "2026-12-16T17:43:38Z",
+      "status": "baru"
+    },
+    {
+      "id": "tGPbCBBI0N4",
+      "streamer": "Agent 00",
+      "judul": "Flight Is DOWN BAD for UDY Decoys..",
+      "url": "https://www.youtube.com/watch?v=tGPbCBBI0N4",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-16T17:55:04+00:00",
+      "ditemukan": "2026-12-16T18:52:57Z",
       "status": "baru"
     },
     {
@@ -927,9 +927,6 @@
     }
   ],
   "terlihat": {
-    "Ii62BT8uO8I": "2026-12-08T04:48:03+00:00",
-    "qD6nXhNg_L0": "2026-12-08T06:00:38+00:00",
-    "fRFCkeigLIY": "2026-12-08T06:06:16+00:00",
     "Gu9ZqgY3Fcg": "2026-12-08T06:19:42+00:00",
     "nRzIWCAb-qI": "2026-12-08T06:36:36+00:00",
     "qduKmDWOyCw": "2026-12-08T06:36:54+00:00",
@@ -1090,6 +1087,7 @@
     "Ek3rhuy4PA0": "2026-12-11T11:37:49+00:00",
     "4grrjEiT9Vo": "2026-12-11T11:43:55+00:00",
     "ahSQzRdcykA": "2026-12-11T11:44:34+00:00",
+    "rq3Ywjnj3-c": "2026-12-11T11:54:17+00:00",
     "hJ6gh4pI54M": "2026-12-11T11:59:29+00:00",
     "1uFnb792aXs": "2026-12-11T12:45:05+00:00",
     "XPEBEd90bAk": "2026-12-11T14:07:56+00:00",
@@ -1326,6 +1324,8 @@
     "0koJKLr7CcU": "2026-12-16T13:53:35+00:00",
     "igIAkqvwNOs": "2026-12-16T16:42:01+00:00",
     "n51tdlQsmTM": "2026-12-16T17:00:18+00:00",
-    "11r8Q5ObCSQ": "2026-12-16T17:00:38+00:00"
+    "11r8Q5ObCSQ": "2026-12-16T17:00:38+00:00",
+    "tGPbCBBI0N4": "2026-12-16T17:55:04+00:00",
+    "PmGLYnQ8FCo": "2026-12-16T18:29:06+00:00"
   }
 }
