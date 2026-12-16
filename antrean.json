@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "5Hc4c_Cxibg",
-      "streamer": "Slebew Gaming",
-      "judul": "LIVE CARI SEMUA YANG ADA DI DUNIA GTA 6",
-      "url": "https://www.youtube.com/watch?v=5Hc4c_Cxibg",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-16T01:44:11+00:00",
-      "ditemukan": "2026-12-16T02:04:37Z",
-      "status": "baru"
-    },
-    {
       "id": "aF5KUTdCEk8",
       "streamer": "Kai Cenat",
       "judul": "What Happened After Robert Downey Jr Ended My Stream...",
@@ -376,6 +365,17 @@
       "bahasa": "id",
       "terbit": "2026-12-16T07:49:24+00:00",
       "ditemukan": "2026-12-16T08:03:57Z",
+      "status": "baru"
+    },
+    {
+      "id": "dZTo2f-78mo",
+      "streamer": "Slebew Gaming",
+      "judul": "LIVE GTA 6 MODE INTROVERT",
+      "url": "https://www.youtube.com/watch?v=dZTo2f-78mo",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-16T08:32:49+00:00",
+      "ditemukan": "2026-12-16T09:03:41Z",
       "status": "baru"
     },
     {
@@ -927,15 +927,14 @@
     }
   ],
   "terlihat": {
-    "QtJcqKclDtI": "2026-12-07T15:15:14+00:00",
-    "JGUdZA5nMQg": "2026-12-07T16:20:27+00:00",
-    "9mpVcmvK4DY": "2026-12-07T16:37:51+00:00",
-    "-rtwfpcz55c": "2026-12-07T17:00:06+00:00",
     "FzjBQf1cVpI": "2026-12-07T17:00:40+00:00",
     "9C6tilg1sP8": "2026-12-07T17:01:09+00:00",
     "E5dL82NfBw4": "2026-12-07T17:17:56+00:00",
     "UTOQe_CnpJ4": "2026-12-07T17:19:03+00:00",
     "R-n1wdtKdLo": "2026-12-07T17:38:57+00:00",
+    "C4JVzY6miPE": "2026-12-07T17:59:25+00:00",
+    "3QUvjGm3OHk": "2026-12-07T18:06:37+00:00",
+    "Y-sgJE8-ZR4": "2026-12-07T18:48:45+00:00",
     "2T6571A0qZo": "2026-12-07T19:00:33+00:00",
     "rkWuumbbcm0": "2026-12-07T19:32:29+00:00",
     "uaM1vnqLTxo": "2026-12-07T20:50:29+00:00",
@@ -1326,6 +1325,7 @@
     "pBn5rl03Vzw": "2026-12-16T05:39:38+00:00",
     "KhLdvT257D4": "2026-12-16T06:21:35+00:00",
     "4SxMPdF_Cc8": "2026-12-16T07:11:12+00:00",
-    "1TBv_vJXTDg": "2026-12-16T07:49:24+00:00"
+    "1TBv_vJXTDg": "2026-12-16T07:49:24+00:00",
+    "dZTo2f-78mo": "2026-12-16T08:32:49+00:00"
   }
 }
