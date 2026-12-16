@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "aF5KUTdCEk8",
-      "streamer": "Kai Cenat",
-      "judul": "What Happened After Robert Downey Jr Ended My Stream...",
-      "url": "https://www.youtube.com/watch?v=aF5KUTdCEk8",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-16T02:55:05+00:00",
-      "ditemukan": "2026-12-16T03:51:09Z",
-      "status": "baru"
-    },
-    {
       "id": "1i9h4L5JhJk",
       "streamer": "RayAsianBoy",
       "judul": "I Bought Christmas Gifts For Everybody! 🎁💰",
@@ -376,6 +365,17 @@
       "bahasa": null,
       "terbit": "2026-12-16T08:32:49+00:00",
       "ditemukan": "2026-12-16T09:03:41Z",
+      "status": "baru"
+    },
+    {
+      "id": "ksS7HYSIjSU",
+      "streamer": "Yurika Roblox",
+      "judul": "live main bareng tamatin semua map horror roblox bantu tamatin ya guys #roblox #shorts  #horror",
+      "url": "https://www.youtube.com/watch?v=ksS7HYSIjSU",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-16T09:16:10+00:00",
+      "ditemukan": "2026-12-16T09:58:26Z",
       "status": "baru"
     },
     {
@@ -927,9 +927,6 @@
     }
   ],
   "terlihat": {
-    "FzjBQf1cVpI": "2026-12-07T17:00:40+00:00",
-    "9C6tilg1sP8": "2026-12-07T17:01:09+00:00",
-    "E5dL82NfBw4": "2026-12-07T17:17:56+00:00",
     "UTOQe_CnpJ4": "2026-12-07T17:19:03+00:00",
     "R-n1wdtKdLo": "2026-12-07T17:38:57+00:00",
     "C4JVzY6miPE": "2026-12-07T17:59:25+00:00",
@@ -967,6 +964,7 @@
     "bcFTyL1KjDs": "2026-12-08T12:11:30+00:00",
     "rt8qVZoInkE": "2026-12-08T12:19:33+00:00",
     "fnuIouEGaEo": "2026-12-08T13:06:13+00:00",
+    "9mpVcmvK4DY": "2026-12-08T13:10:17+00:00",
     "dI1NZwqiaXE": "2026-12-08T13:11:32+00:00",
     "RAlVuuFaIcE": "2026-12-08T13:27:26+00:00",
     "YXtrDoixAao": "2026-12-08T14:00:58+00:00",
@@ -1326,6 +1324,8 @@
     "KhLdvT257D4": "2026-12-16T06:21:35+00:00",
     "4SxMPdF_Cc8": "2026-12-16T07:11:12+00:00",
     "1TBv_vJXTDg": "2026-12-16T07:49:24+00:00",
-    "dZTo2f-78mo": "2026-12-16T08:32:49+00:00"
+    "dZTo2f-78mo": "2026-12-16T08:32:49+00:00",
+    "iymbADREdMs": "2026-12-16T09:01:39+00:00",
+    "ksS7HYSIjSU": "2026-12-16T09:16:10+00:00"
   }
 }
