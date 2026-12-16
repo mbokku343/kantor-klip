@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "hGJkDdpsx7g",
-      "streamer": "TheBurntPeanut",
-      "judul": "This Game HATES ME! | Among Us",
-      "url": "https://www.youtube.com/watch?v=hGJkDdpsx7g",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-15T19:00:23+00:00",
-      "ditemukan": "2026-12-15T20:29:27Z",
-      "status": "baru"
-    },
-    {
-      "id": "YxmYwPWNlFs",
-      "streamer": "Kai Cenat",
-      "judul": "BIRTHDAY STREAM🎂",
-      "url": "https://www.youtube.com/watch?v=YxmYwPWNlFs",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-15T19:55:11+00:00",
-      "ditemukan": "2026-12-15T20:29:25Z",
-      "status": "baru"
-    },
-    {
       "id": "eEVfs6EOJKQ",
       "streamer": "Luthfi Halimawan",
       "judul": "KITA,PEDANG,SHUBUH DAN HUJAN - PHANTOM BLADE ZERO #2",
@@ -376,6 +354,28 @@
       "bahasa": "id",
       "terbit": "2026-12-16T04:37:28+00:00",
       "ditemukan": "2026-12-16T04:52:18Z",
+      "status": "baru"
+    },
+    {
+      "id": "gJG26o2alJY",
+      "streamer": "Luthfi Halimawan",
+      "judul": "AKHIRNYA KITA MENGUDARA LAGI GUYS! - ACE COMBAT 8 #2",
+      "url": "https://www.youtube.com/watch?v=gJG26o2alJY",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-16T04:40:38+00:00",
+      "ditemukan": "2026-12-16T05:50:04Z",
+      "status": "baru"
+    },
+    {
+      "id": "pBn5rl03Vzw",
+      "streamer": "Ash Kramat",
+      "judul": "🔴 [LIVE ROBLOX] Roblox Siang #roblox #robloxindonesia",
+      "url": "https://www.youtube.com/watch?v=pBn5rl03Vzw",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-16T05:39:38+00:00",
+      "ditemukan": "2026-12-16T05:50:06Z",
       "status": "baru"
     },
     {
@@ -927,8 +927,6 @@
     }
   ],
   "terlihat": {
-    "XPEBEd90bAk": "2026-12-07T10:19:47+00:00",
-    "JGUdZA5nMQg": "2026-12-07T10:32:05+00:00",
     "XZ5qSZBnDKk": "2026-12-07T10:50:33+00:00",
     "56haP2YaTBQ": "2026-12-07T11:00:33+00:00",
     "Y-sgJE8-ZR4": "2026-12-07T11:48:42+00:00",
@@ -1326,6 +1324,8 @@
     "1i9h4L5JhJk": "2026-12-16T03:51:13+00:00",
     "BABsF0qU9gA": "2026-12-16T04:19:03+00:00",
     "j48rHFC8AEw": "2026-12-16T04:30:42+00:00",
-    "Wd9XdYDHn14": "2026-12-16T04:37:28+00:00"
+    "Wd9XdYDHn14": "2026-12-16T04:37:28+00:00",
+    "gJG26o2alJY": "2026-12-16T04:40:38+00:00",
+    "pBn5rl03Vzw": "2026-12-16T05:39:38+00:00"
   }
 }
