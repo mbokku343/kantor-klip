@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "dZTo2f-78mo",
-      "streamer": "Slebew Gaming",
-      "judul": "LIVE GTA 6 MODE INTROVERT",
-      "url": "https://www.youtube.com/watch?v=dZTo2f-78mo",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-16T08:32:49+00:00",
-      "ditemukan": "2026-12-16T09:03:41Z",
-      "status": "baru"
-    },
-    {
-      "id": "ksS7HYSIjSU",
-      "streamer": "Yurika Roblox",
-      "judul": "live main bareng tamatin semua map horror roblox bantu tamatin ya guys #roblox #shorts  #horror",
-      "url": "https://www.youtube.com/watch?v=ksS7HYSIjSU",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-16T09:16:10+00:00",
-      "ditemukan": "2026-12-16T09:58:26Z",
-      "status": "baru"
-    },
-    {
-      "id": "0z_y80dZiNg",
-      "streamer": "Luthfi Halimawan",
-      "judul": "DUNIA BARU, MISTERI BARU! EXPLORING SILVER PALACE",
-      "url": "https://www.youtube.com/watch?v=0z_y80dZiNg",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-16T10:30:13+00:00",
-      "ditemukan": "2026-12-16T13:01:56Z",
-      "status": "baru"
-    },
-    {
       "id": "nfqReYzZKKw",
       "streamer": "MiawAug",
       "judul": "Akhirnya Live Juga, Yuk Chapter 3 Grand Theft Auto VI #GTAVI",
@@ -376,6 +343,39 @@
       "bahasa": null,
       "terbit": "2026-12-16T12:59:27+00:00",
       "ditemukan": "2026-12-16T13:01:56Z",
+      "status": "baru"
+    },
+    {
+      "id": "DkhSRXLBvcg",
+      "streamer": "DeanKT",
+      "judul": "MIMIC PARTY IS BACK WITH JANQODIR & VTUBER !!",
+      "url": "https://www.youtube.com/watch?v=DkhSRXLBvcg",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-16T13:03:40+00:00",
+      "ditemukan": "2026-12-16T14:02:35Z",
+      "status": "baru"
+    },
+    {
+      "id": "PLvi9bD_zss",
+      "streamer": "Antarixa",
+      "judul": "MALAM SAMA OPAH #16",
+      "url": "https://www.youtube.com/watch?v=PLvi9bD_zss",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-16T13:33:58+00:00",
+      "ditemukan": "2026-12-16T14:02:37Z",
+      "status": "baru"
+    },
+    {
+      "id": "0koJKLr7CcU",
+      "streamer": "Ash Kramat",
+      "judul": "🔴 [LIVE ROBLOX] Roblox Malam #roblox #robloxindonesia",
+      "url": "https://www.youtube.com/watch?v=0koJKLr7CcU",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-16T13:53:35+00:00",
+      "ditemukan": "2026-12-16T14:02:37Z",
       "status": "baru"
     },
     {
@@ -927,10 +927,6 @@
     }
   ],
   "terlihat": {
-    "SlLnfqcIc7c": "2026-12-07T21:25:07+00:00",
-    "zWphtlXZfIc": "2026-12-07T21:57:46+00:00",
-    "TtrQoH9ppgg": "2026-12-07T23:09:19+00:00",
-    "DceoU4sbSuo": "2026-12-08T00:19:28+00:00",
     "Whbn1r8NtLA": "2026-12-08T00:36:45+00:00",
     "E0UhhtuUKJ0": "2026-12-08T02:43:43+00:00",
     "FhpEyLk6AXw": "2026-12-08T03:44:38+00:00",
@@ -1318,6 +1314,7 @@
     "dZTo2f-78mo": "2026-12-16T08:32:49+00:00",
     "iymbADREdMs": "2026-12-16T09:01:39+00:00",
     "ksS7HYSIjSU": "2026-12-16T09:16:10+00:00",
+    "LZEDt3dFEs8": "2026-12-16T09:54:55+00:00",
     "0z_y80dZiNg": "2026-12-16T10:30:13+00:00",
     "5Lizi5mBv-A": "2026-12-16T11:00:19+00:00",
     "nfqReYzZKKw": "2026-12-16T11:01:52+00:00",
@@ -1326,6 +1323,9 @@
     "OCoklHcG7Zo": "2026-12-16T11:45:59+00:00",
     "-97sRyWUIM8": "2026-12-16T12:02:18+00:00",
     "R6gu33DCdHs": "2026-12-16T12:35:27+00:00",
-    "2-0Pbs4n5cU": "2026-12-16T12:59:27+00:00"
+    "2-0Pbs4n5cU": "2026-12-16T12:59:27+00:00",
+    "DkhSRXLBvcg": "2026-12-16T13:03:40+00:00",
+    "PLvi9bD_zss": "2026-12-16T13:33:58+00:00",
+    "0koJKLr7CcU": "2026-12-16T13:53:35+00:00"
   }
 }
