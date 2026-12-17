@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "5NEGvigOwdY",
-      "streamer": "Luthfi Halimawan",
-      "judul": "O2H MAEN PETAK UMPET LAGI! - SUSPECIES",
-      "url": "https://www.youtube.com/watch?v=5NEGvigOwdY",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-17T13:06:21+00:00",
-      "ditemukan": "2026-12-17T14:03:29Z",
-      "status": "baru"
-    },
-    {
       "id": "TGrQaKvjWpE",
       "streamer": "Ash Kramat",
       "judul": "🔴 [LIVE ROBLOX] Roblox Malam #roblox #robloxindonesia",
@@ -354,6 +343,17 @@
       "bahasa": "en",
       "terbit": "2026-12-17T18:00:11+00:00",
       "ditemukan": "2026-12-17T18:53:29Z",
+      "status": "baru"
+    },
+    {
+      "id": "NOLqGiUSOjQ",
+      "streamer": "Agent 00",
+      "judul": "AMP 7 DAYS TOMORROW + W REACTS + REDDIT",
+      "url": "https://www.youtube.com/watch?v=NOLqGiUSOjQ",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-17T19:16:56+00:00",
+      "ditemukan": "2026-12-17T19:46:02Z",
       "status": "baru"
     },
     {
@@ -929,8 +929,6 @@
     }
   ],
   "terlihat": {
-    "rEHrBePipds": "2026-12-09T05:00:12+00:00",
-    "SQ1oC_uF0eI": "2026-12-09T05:13:47+00:00",
     "q0Jgrkhsork": "2026-12-09T05:23:52+00:00",
     "Fl0EuDPh8hQ": "2026-12-09T06:12:31+00:00",
     "5DjN0BxKv5M": "2026-12-09T06:20:41+00:00",
@@ -1328,6 +1326,8 @@
     "LpYSKesc1ns": "2026-12-17T15:00:16+00:00",
     "6chojTfUDdA": "2026-12-17T17:06:38+00:00",
     "47UHFDw7x5s": "2026-12-17T17:27:10+00:00",
-    "K4B_6lGmvMc": "2026-12-17T18:00:11+00:00"
+    "K4B_6lGmvMc": "2026-12-17T18:00:11+00:00",
+    "W4jN6xfr4gA": "2026-12-17T19:00:34+00:00",
+    "NOLqGiUSOjQ": "2026-12-17T19:16:56+00:00"
   }
 }
