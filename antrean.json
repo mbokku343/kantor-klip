@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "8_UKERLy9x0",
-      "streamer": "DeanKT",
-      "judul": "​ADA YANG ANEH DI MUSEUM INI !! KITA BERPURA-PURA MENJADI NPC BERSAMA B2F - TONTICS GALLERY",
-      "url": "https://www.youtube.com/watch?v=8_UKERLy9x0",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-17T12:42:56+00:00",
-      "ditemukan": "2026-12-17T12:58:44Z",
-      "status": "baru"
-    },
-    {
       "id": "5NEGvigOwdY",
       "streamer": "Luthfi Halimawan",
       "judul": "O2H MAEN PETAK UMPET LAGI! - SUSPECIES",
@@ -354,6 +343,17 @@
       "bahasa": null,
       "terbit": "2026-12-17T17:27:10+00:00",
       "ditemukan": "2026-12-17T17:44:02Z",
+      "status": "baru"
+    },
+    {
+      "id": "K4B_6lGmvMc",
+      "streamer": "TheBurntPeanut",
+      "judul": "Peanut Vs PRO Baseball Player | Backyard Baseball",
+      "url": "https://www.youtube.com/watch?v=K4B_6lGmvMc",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-17T18:00:11+00:00",
+      "ditemukan": "2026-12-17T18:53:29Z",
       "status": "baru"
     },
     {
@@ -929,7 +929,6 @@
     }
   ],
   "terlihat": {
-    "aeaOkvl7UZQ": "2026-12-09T04:00:07+00:00",
     "rEHrBePipds": "2026-12-09T05:00:12+00:00",
     "SQ1oC_uF0eI": "2026-12-09T05:13:47+00:00",
     "q0Jgrkhsork": "2026-12-09T05:23:52+00:00",
@@ -1328,6 +1327,7 @@
     "SHT0cXvUw_0": "2026-12-17T14:45:36+00:00",
     "LpYSKesc1ns": "2026-12-17T15:00:16+00:00",
     "6chojTfUDdA": "2026-12-17T17:06:38+00:00",
-    "47UHFDw7x5s": "2026-12-17T17:27:10+00:00"
+    "47UHFDw7x5s": "2026-12-17T17:27:10+00:00",
+    "K4B_6lGmvMc": "2026-12-17T18:00:11+00:00"
   }
 }
