@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "CByZUbZOE30",
-      "streamer": "Ash Kramat",
-      "judul": "🔴 [LIVE ROBLOX] Roblox Pagi #roblox #robloxindonesia",
-      "url": "https://www.youtube.com/watch?v=CByZUbZOE30",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-17T00:46:07+00:00",
-      "ditemukan": "2026-12-17T01:05:04Z",
-      "status": "baru"
-    },
-    {
-      "id": "HLjtxyMYn9w",
-      "streamer": "T2F JELLY95",
-      "judul": "PETUALANGAN UPIN IPIN - LIVE BANTU AKU MENCARI MISTERI NENEK GAYUNG #upinipin #shorts #horror #live",
-      "url": "https://www.youtube.com/watch?v=HLjtxyMYn9w",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-17T01:14:16+00:00",
-      "ditemukan": "2026-12-17T01:58:11Z",
-      "status": "baru"
-    },
-    {
       "id": "N_BswZpnHQQ",
       "streamer": "Brando Chill Games",
       "judul": "BUSET INI GAME VIRAL YANG MAIN AMPE 1 JUTA ANJIM.... Legenda Piksel Anime",
@@ -376,6 +354,17 @@
       "bahasa": null,
       "terbit": "2026-12-17T09:40:50+00:00",
       "ditemukan": "2026-12-17T09:55:17Z",
+      "status": "baru"
+    },
+    {
+      "id": "obsUwVNLvVM",
+      "streamer": "MiawAug",
+      "judul": "Mencari Mobil Baru Porsche Grand Theft Auto VI #GTAVI",
+      "url": "https://www.youtube.com/watch?v=obsUwVNLvVM",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-17T11:42:34+00:00",
+      "ditemukan": "2026-12-17T11:47:38Z",
       "status": "baru"
     },
     {
@@ -924,13 +913,21 @@
       "ditemukan": "2026-12-15T09:10:49Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "f1MwteDovzc",
+      "streamer": "Windah Basudara",
+      "judul": "AKU MENCOBA MEMECAHKAN MISTERI PESAWAT TERGILA.... GTA 6",
+      "url": "https://www.youtube.com/watch?v=f1MwteDovzc",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-17T11:21:38+00:00",
+      "ditemukan": "2026-12-17T11:47:36Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "9e5EyqicHdY": "2026-12-08T16:22:38+00:00",
-    "eHcpeu_SGuI": "2026-12-08T16:46:44+00:00",
-    "z5qgIZC9UqE": "2026-12-08T17:00:26+00:00",
-    "NqY_ixVT6Ak": "2026-12-08T18:00:29+00:00",
     "CMUYKcJaqto": "2026-12-08T18:18:09+00:00",
     "iK0g9h4ZZ4o": "2026-12-08T18:20:25+00:00",
     "JqrnyJro1LY": "2026-12-08T18:47:51+00:00",
@@ -1326,6 +1323,10 @@
     "kB1QRvc7Hkg": "2026-12-17T07:37:05+00:00",
     "RDlt4Nij6ic": "2026-12-17T07:53:37+00:00",
     "DeuBT3v8Ej4": "2026-12-17T09:04:11+00:00",
-    "TTpoOiDZ3IA": "2026-12-17T09:40:50+00:00"
+    "TTpoOiDZ3IA": "2026-12-17T09:40:50+00:00",
+    "zYtVNFVC54c": "2026-12-17T11:00:09+00:00",
+    "5-q9oBr2Cvo": "2026-12-17T11:00:22+00:00",
+    "f1MwteDovzc": "2026-12-17T11:21:38+00:00",
+    "obsUwVNLvVM": "2026-12-17T11:42:34+00:00"
   }
 }
