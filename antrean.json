@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "qan1m0VF0fA",
-      "streamer": "Nastasia Deline",
-      "judul": "MAIN",
-      "url": "https://www.youtube.com/watch?v=qan1m0VF0fA",
-      "format": "face916",
-      "bahasa": null,
-      "terbit": "2026-12-17T12:19:34+00:00",
-      "ditemukan": "2026-12-17T12:58:45Z",
-      "status": "baru"
-    },
-    {
-      "id": "XgBM3z0B_Dk",
-      "streamer": "Yurika Roblox",
-      "judul": "live main bareng tamatin semua map horror roblox bantu tamatin ya guys #roblox #shorts  #horror",
-      "url": "https://www.youtube.com/watch?v=XgBM3z0B_Dk",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-17T12:35:15+00:00",
-      "ditemukan": "2026-12-17T12:58:46Z",
-      "status": "baru"
-    },
-    {
       "id": "8_UKERLy9x0",
       "streamer": "DeanKT",
       "judul": "​ADA YANG ANEH DI MUSEUM INI !! KITA BERPURA-PURA MENJADI NPC BERSAMA B2F - TONTICS GALLERY",
@@ -354,6 +332,28 @@
       "bahasa": "id",
       "terbit": "2026-12-17T15:00:16+00:00",
       "ditemukan": "2026-12-17T15:48:39Z",
+      "status": "baru"
+    },
+    {
+      "id": "6chojTfUDdA",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=6chojTfUDdA",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-17T17:06:38+00:00",
+      "ditemukan": "2026-12-17T17:44:04Z",
+      "status": "baru"
+    },
+    {
+      "id": "47UHFDw7x5s",
+      "streamer": "Slebew Gaming",
+      "judul": "YANG BERGADANG SINI CUY GTA 6",
+      "url": "https://www.youtube.com/watch?v=47UHFDw7x5s",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-17T17:27:10+00:00",
+      "ditemukan": "2026-12-17T17:44:02Z",
       "status": "baru"
     },
     {
@@ -929,8 +929,6 @@
     }
   ],
   "terlihat": {
-    "Cx5tgY6LKm8": "2026-12-09T02:50:21+00:00",
-    "3VSFQxbjaJM": "2026-12-09T03:22:12+00:00",
     "aeaOkvl7UZQ": "2026-12-09T04:00:07+00:00",
     "rEHrBePipds": "2026-12-09T05:00:12+00:00",
     "SQ1oC_uF0eI": "2026-12-09T05:13:47+00:00",
@@ -1328,6 +1326,8 @@
     "PX56P5IT9Sk": "2026-12-17T13:24:23+00:00",
     "VDFrtgzQSLI": "2026-12-17T13:36:38+00:00",
     "SHT0cXvUw_0": "2026-12-17T14:45:36+00:00",
-    "LpYSKesc1ns": "2026-12-17T15:00:16+00:00"
+    "LpYSKesc1ns": "2026-12-17T15:00:16+00:00",
+    "6chojTfUDdA": "2026-12-17T17:06:38+00:00",
+    "47UHFDw7x5s": "2026-12-17T17:27:10+00:00"
   }
 }
