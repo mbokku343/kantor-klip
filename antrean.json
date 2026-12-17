@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "TGrQaKvjWpE",
-      "streamer": "Ash Kramat",
-      "judul": "🔴 [LIVE ROBLOX] Roblox Malam #roblox #robloxindonesia",
-      "url": "https://www.youtube.com/watch?v=TGrQaKvjWpE",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-17T13:18:51+00:00",
-      "ditemukan": "2026-12-17T14:03:33Z",
-      "status": "baru"
-    },
-    {
       "id": "PX56P5IT9Sk",
       "streamer": "Andra ST",
       "judul": "AKHIRNYA EVENT FF WINTERLAND COMEBACK GUYS!! REVIEW LENGKAP BUNDLE DIMENSION + BERMUDA BEKU😱",
@@ -354,6 +343,17 @@
       "bahasa": "en",
       "terbit": "2026-12-17T19:16:56+00:00",
       "ditemukan": "2026-12-17T19:46:02Z",
+      "status": "baru"
+    },
+    {
+      "id": "U5C6_AITC8I",
+      "streamer": "Kai Cenat",
+      "judul": "AMP 7 DAYS OF CHRISTMAS | Official Trailer",
+      "url": "https://www.youtube.com/watch?v=U5C6_AITC8I",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-17T19:27:40+00:00",
+      "ditemukan": "2026-12-17T20:48:13Z",
       "status": "baru"
     },
     {
@@ -929,7 +929,6 @@
     }
   ],
   "terlihat": {
-    "q0Jgrkhsork": "2026-12-09T05:23:52+00:00",
     "Fl0EuDPh8hQ": "2026-12-09T06:12:31+00:00",
     "5DjN0BxKv5M": "2026-12-09T06:20:41+00:00",
     "v5jNkRsLtr0": "2026-12-09T06:32:53+00:00",
@@ -1328,6 +1327,7 @@
     "47UHFDw7x5s": "2026-12-17T17:27:10+00:00",
     "K4B_6lGmvMc": "2026-12-17T18:00:11+00:00",
     "W4jN6xfr4gA": "2026-12-17T19:00:34+00:00",
-    "NOLqGiUSOjQ": "2026-12-17T19:16:56+00:00"
+    "NOLqGiUSOjQ": "2026-12-17T19:16:56+00:00",
+    "U5C6_AITC8I": "2026-12-17T19:27:40+00:00"
   }
 }
