@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "pAJLs7EqKnU",
-      "streamer": "MPL Indonesia",
-      "judul": "[ID] M8 Wild Card Match 6: TEN VS LEON",
-      "url": "https://www.youtube.com/watch?v=pAJLs7EqKnU",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-18T12:10:50+00:00",
-      "ditemukan": "2026-12-18T12:59:44Z",
-      "status": "baru"
-    },
-    {
-      "id": "aeVHTjS1hgw",
-      "streamer": "Andra ST",
-      "judul": "ANDRA BORONG EVENT MISTERY SHOP WINTERLAND FULL OLD! APAKAH GUA HARUS TURUN TANGAN BUAT LELANG INI😱",
-      "url": "https://www.youtube.com/watch?v=aeVHTjS1hgw",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-18T12:35:57+00:00",
-      "ditemukan": "2026-12-18T12:59:43Z",
-      "status": "baru"
-    },
-    {
       "id": "WqJBFIX1u5Q",
       "streamer": "Dunia Hana Blox",
       "judul": "🔴 LIVE Mabar Roblox malamIni! Yuk Join 🎮 | Dunia Hana Blox",
@@ -354,6 +332,28 @@
       "bahasa": "id",
       "terbit": "2026-12-18T13:38:44+00:00",
       "ditemukan": "2026-12-18T13:58:44Z",
+      "status": "baru"
+    },
+    {
+      "id": "oonqxrswW24",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=oonqxrswW24",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-18T14:01:29+00:00",
+      "ditemukan": "2026-12-18T14:54:14Z",
+      "status": "baru"
+    },
+    {
+      "id": "Vch_ZOT-R1Y",
+      "streamer": "MPL Indonesia",
+      "judul": "[ID] M8 Wild CardMatch 8: TEN VS ARV",
+      "url": "https://www.youtube.com/watch?v=Vch_ZOT-R1Y",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-18T14:14:37+00:00",
+      "ditemukan": "2026-12-18T14:54:15Z",
       "status": "baru"
     },
     {
@@ -929,14 +929,12 @@
     }
   ],
   "terlihat": {
-    "gR7H0xyTaX8": "2026-12-10T16:18:33+00:00",
-    "mW1qkBstHnU": "2026-12-10T16:48:31+00:00",
-    "zwVwuP2yIlI": "2026-12-10T17:04:26+00:00",
-    "9AlrK9vevvY": "2026-12-10T17:08:09+00:00",
+    "BbqDpddYo1g": "2026-12-10T17:43:15+00:00",
     "xuiRj4M1lfI": "2026-12-10T18:13:18+00:00",
     "USEl4dN7gMA": "2026-12-10T19:00:09+00:00",
     "XwyR_3kFAas": "2026-12-10T19:00:38+00:00",
     "cnfGRFuyBGo": "2026-12-10T19:36:36+00:00",
+    "1B4N8D1KAuc": "2026-12-10T19:48:14+00:00",
     "G_6u4QQDCgM": "2026-12-10T21:00:15+00:00",
     "ItHOQzMKmSQ": "2026-12-10T22:00:31+00:00",
     "iD-PTIrZeXI": "2026-12-10T22:57:06+00:00",
@@ -1328,6 +1326,8 @@
     "URDrJ67bhvY": "2026-12-18T13:40:15+00:00",
     "XR_WjyJ8ZMs": "2026-12-18T13:40:29+00:00",
     "wd2GXQmfklA": "2026-12-18T13:40:47+00:00",
-    "E3kSxQa8v0Y": "2026-12-18T13:41:05+00:00"
+    "E3kSxQa8v0Y": "2026-12-18T13:41:05+00:00",
+    "oonqxrswW24": "2026-12-18T14:01:29+00:00",
+    "Vch_ZOT-R1Y": "2026-12-18T14:14:37+00:00"
   }
 }
