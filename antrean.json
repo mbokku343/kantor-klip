@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "ZNvD-7LDyg8",
-      "streamer": "TheBurntPeanut",
-      "judul": "🔴LIVE | THURSDAY PARTY GAMES | STREAMER BRAWL | w/ HUTCHMF | THICC MEN THURSDAY | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=ZNvD-7LDyg8",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-18T00:03:25+00:00",
-      "ditemukan": "2026-12-18T01:04:14Z",
-      "status": "baru"
-    },
-    {
-      "id": "B8r5nKdrReQ",
-      "streamer": "RayAsianBoy",
-      "judul": "Ray VS DriftyJay HEATED Basketball 1v1! 🔥",
-      "url": "https://www.youtube.com/watch?v=B8r5nKdrReQ",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-18T00:32:45+00:00",
-      "ditemukan": "2026-12-18T01:04:12Z",
-      "status": "baru"
-    },
-    {
       "id": "8djZXr3d66c",
       "streamer": "T2F JELLY95",
       "judul": "PETUALANGAN UPIN IPIN - LIVE BANTU AKU MENCARI MISTERI NENEK GAYUNG #upinipin #shorts #horror #live",
@@ -335,6 +313,17 @@
       "status": "baru"
     },
     {
+      "id": "ol9DSmr-ipU",
+      "streamer": "IShowSpeed",
+      "judul": "irl stream in Asia",
+      "url": "https://www.youtube.com/watch?v=ol9DSmr-ipU",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-18T07:06:10+00:00",
+      "ditemukan": "2026-12-18T08:58:11Z",
+      "status": "baru"
+    },
+    {
       "id": "5lrPrlUNyxM",
       "streamer": "Ash Kramat",
       "judul": "🔴 [LIVE ROBLOX] Roblox Siang #roblox #robloxindonesia",
@@ -354,6 +343,17 @@
       "bahasa": "id",
       "terbit": "2026-12-18T08:00:07+00:00",
       "ditemukan": "2026-12-18T08:12:38Z",
+      "status": "baru"
+    },
+    {
+      "id": "Fv5yorzUmdY",
+      "streamer": "MPL Indonesia",
+      "judul": "[ID] M8 Wild Card atch 2: LEON VS ARV",
+      "url": "https://www.youtube.com/watch?v=Fv5yorzUmdY",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-18T08:11:17+00:00",
+      "ditemukan": "2026-12-18T08:58:13Z",
       "status": "baru"
     },
     {
@@ -929,8 +929,6 @@
     }
   ],
   "terlihat": {
-    "iDbl5ArSn0k": "2026-12-09T23:50:32+00:00",
-    "muG2LZRPOmA": "2026-12-09T23:57:27+00:00",
     "cIemY4b_-Yk": "2026-12-10T00:14:15+00:00",
     "Mcfs3jbnwgY": "2026-12-10T03:54:49+00:00",
     "4DcowuWJ9bk": "2026-12-10T04:22:18+00:00",
@@ -1327,7 +1325,9 @@
     "wl4Rn3mJ3-Q": "2026-12-18T05:29:49+00:00",
     "9J0EohQVuHs": "2026-12-18T05:41:41+00:00",
     "ri_sDxjH-4o": "2026-12-18T06:14:26+00:00",
+    "ol9DSmr-ipU": "2026-12-18T07:06:10+00:00",
     "5lrPrlUNyxM": "2026-12-18T07:24:20+00:00",
-    "1W7EfZxXtfw": "2026-12-18T08:00:07+00:00"
+    "1W7EfZxXtfw": "2026-12-18T08:00:07+00:00",
+    "Fv5yorzUmdY": "2026-12-18T08:11:17+00:00"
   }
 }
