@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "BOWBS5-S_jI",
-      "streamer": "MiawAug",
-      "judul": "Aku Menjadi Perawat Disebuah Rumah Sakit - Halu The Phoenix",
-      "url": "https://www.youtube.com/watch?v=BOWBS5-S_jI",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-18T15:15:39+00:00",
-      "ditemukan": "2026-12-18T15:45:16Z",
-      "status": "baru"
-    },
-    {
-      "id": "3KIzEtjqH3M",
-      "streamer": "MPL Indonesia",
-      "judul": "[ID] M8 Wild Card Match 9: LEON VS DFYG",
-      "url": "https://www.youtube.com/watch?v=3KIzEtjqH3M",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-18T15:19:57+00:00",
-      "ditemukan": "2026-12-18T15:45:23Z",
-      "status": "baru"
-    },
-    {
       "id": "r9RJSh3oN8I",
       "streamer": "MPL Indonesia",
       "judul": "[ID] M8 Wild Card Match 10: FUT VS ARV",
@@ -354,6 +332,28 @@
       "bahasa": null,
       "terbit": "2026-12-18T21:30:04+00:00",
       "ditemukan": "2026-12-18T21:43:28Z",
+      "status": "baru"
+    },
+    {
+      "id": "8DpAnk9f8X8",
+      "streamer": "RayAsianBoy",
+      "judul": "RAY X RAKAI X TYLIL",
+      "url": "https://www.youtube.com/watch?v=8DpAnk9f8X8",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-18T22:00:46+00:00",
+      "ditemukan": "2026-12-18T23:38:47Z",
+      "status": "baru"
+    },
+    {
+      "id": "meuK9uxzq0s",
+      "streamer": "Rakai",
+      "judul": "😈ITS JUST CONTENT😈REUNITING W TYLIL😈LOCK IN😈25XX😈",
+      "url": "https://www.youtube.com/watch?v=meuK9uxzq0s",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-18T23:16:33+00:00",
+      "ditemukan": "2026-12-18T23:38:49Z",
       "status": "baru"
     },
     {
@@ -929,12 +929,6 @@
     }
   ],
   "terlihat": {
-    "eUnkNXm-wsQ": "2026-12-11T04:33:59+00:00",
-    "Fe9i7SvYanY": "2026-12-11T04:48:05+00:00",
-    "BqDEXAezu8c": "2026-12-11T04:53:08+00:00",
-    "b48wqte2lBE": "2026-12-11T05:01:48+00:00",
-    "wVE_tbuJvGU": "2026-12-11T05:11:37+00:00",
-    "-610hC_MAsc": "2026-12-11T05:19:38+00:00",
     "HUm0WBTc4pQ": "2026-12-11T05:31:13+00:00",
     "EMNX882jKpc": "2026-12-11T05:35:25+00:00",
     "opvk9ZKHlX4": "2026-12-11T05:48:04+00:00",
@@ -1328,6 +1322,12 @@
     "4gjX2PqYmtI": "2026-12-18T20:41:10+00:00",
     "gvCqhnb3nMk": "2026-12-18T20:57:00+00:00",
     "gYwFsR_JD0c": "2026-12-18T21:00:02+00:00",
-    "K2KSU_66FJM": "2026-12-18T21:30:04+00:00"
+    "K2KSU_66FJM": "2026-12-18T21:30:04+00:00",
+    "8DpAnk9f8X8": "2026-12-18T22:00:46+00:00",
+    "T3N7bh52fDY": "2026-12-18T22:55:15+00:00",
+    "WatrHw81o3s": "2026-12-18T23:01:50+00:00",
+    "meuK9uxzq0s": "2026-12-18T23:16:33+00:00",
+    "YO28-LxAlyU": "2026-12-18T23:31:49+00:00",
+    "ux8gCW8nuig": "2026-12-18T23:32:01+00:00"
   }
 }
