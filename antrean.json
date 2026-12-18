@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "TyuRq9LhaGo",
-      "streamer": "Kai Cenat",
-      "judul": "BUILDING A TREEHOUSE WITH AMP AGAIN...",
-      "url": "https://www.youtube.com/watch?v=TyuRq9LhaGo",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-17T21:32:58+00:00",
-      "ditemukan": "2026-12-18T01:04:12Z",
-      "status": "baru"
-    },
-    {
       "id": "ogjInr4g7k0",
       "streamer": "RayAsianBoy",
       "judul": "PLAYING 1v1 WITH 10 HOOPER 🏀",
@@ -354,6 +343,17 @@
       "bahasa": "id",
       "terbit": "2026-12-18T00:40:43+00:00",
       "ditemukan": "2026-12-18T01:04:15Z",
+      "status": "baru"
+    },
+    {
+      "id": "A_O_ITZ-WlA",
+      "streamer": "Ash Kramat",
+      "judul": "🔴 [LIVE ROBLOX] Roblox Pagi #roblox #robloxindonesia",
+      "url": "https://www.youtube.com/watch?v=A_O_ITZ-WlA",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-18T01:30:09+00:00",
+      "ditemukan": "2026-12-18T01:58:28Z",
       "status": "baru"
     },
     {
@@ -929,7 +929,6 @@
     }
   ],
   "terlihat": {
-    "zlKRSCJDL7s": "2026-12-09T20:34:26+00:00",
     "vm6ldauYc-M": "2026-12-09T21:50:42+00:00",
     "iRlhuYsVy1M": "2026-12-09T21:50:56+00:00",
     "Pa9UFWNupo0": "2026-12-09T21:51:23+00:00",
@@ -1328,6 +1327,7 @@
     "Cr21bwsfvYg": "2026-12-17T23:32:22+00:00",
     "ZNvD-7LDyg8": "2026-12-18T00:03:25+00:00",
     "B8r5nKdrReQ": "2026-12-18T00:32:45+00:00",
-    "8djZXr3d66c": "2026-12-18T00:40:43+00:00"
+    "8djZXr3d66c": "2026-12-18T00:40:43+00:00",
+    "A_O_ITZ-WlA": "2026-12-18T01:30:09+00:00"
   }
 }
