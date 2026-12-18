@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "FThjXfoiF8Y",
-      "streamer": "MPL Indonesia",
-      "judul": "[ID] M8 Wild CardMatch 7: FUT VS DFYG",
-      "url": "https://www.youtube.com/watch?v=FThjXfoiF8Y",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-18T13:10:57+00:00",
-      "ditemukan": "2026-12-18T13:58:45Z",
-      "status": "baru"
-    },
-    {
       "id": "6Rne2w4t2oM",
       "streamer": "Luthfi Halimawan",
       "judul": "KITA MAEN GTA BUSUK ONLINE! - GRAND THEFT TIMELINE",
@@ -354,6 +343,17 @@
       "bahasa": "id",
       "terbit": "2026-12-18T15:19:57+00:00",
       "ditemukan": "2026-12-18T15:45:23Z",
+      "status": "baru"
+    },
+    {
+      "id": "r9RJSh3oN8I",
+      "streamer": "MPL Indonesia",
+      "judul": "[ID] M8 Wild Card Match 10: FUT VS ARV",
+      "url": "https://www.youtube.com/watch?v=r9RJSh3oN8I",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-18T16:15:36+00:00",
+      "ditemukan": "2026-12-18T16:45:02Z",
       "status": "baru"
     },
     {
@@ -929,7 +929,6 @@
     }
   ],
   "terlihat": {
-    "cnfGRFuyBGo": "2026-12-10T19:36:36+00:00",
     "1B4N8D1KAuc": "2026-12-10T19:48:14+00:00",
     "G_6u4QQDCgM": "2026-12-10T21:00:15+00:00",
     "ItHOQzMKmSQ": "2026-12-10T22:00:31+00:00",
@@ -1328,6 +1327,7 @@
     "Vch_ZOT-R1Y": "2026-12-18T14:14:37+00:00",
     "zc1A6CS0M_I": "2026-12-18T14:53:10+00:00",
     "BOWBS5-S_jI": "2026-12-18T15:15:39+00:00",
-    "3KIzEtjqH3M": "2026-12-18T15:19:57+00:00"
+    "3KIzEtjqH3M": "2026-12-18T15:19:57+00:00",
+    "r9RJSh3oN8I": "2026-12-18T16:15:36+00:00"
   }
 }
