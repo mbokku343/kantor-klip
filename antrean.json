@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "CoKp3RT9I50",
-      "streamer": "Ash Kramat",
-      "judul": "🔴 [LIVE ROBLOX] Roblox Malam #roblox #robloxindonesia",
-      "url": "https://www.youtube.com/watch?v=CoKp3RT9I50",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-18T13:33:50+00:00",
-      "ditemukan": "2026-12-18T13:58:44Z",
-      "status": "baru"
-    },
-    {
-      "id": "wiOMLg7yAbo",
-      "streamer": "Antarixa",
-      "judul": "MALAM SAMA ESHAN DAN FIZI",
-      "url": "https://www.youtube.com/watch?v=wiOMLg7yAbo",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-18T13:38:44+00:00",
-      "ditemukan": "2026-12-18T13:58:44Z",
-      "status": "baru"
-    },
-    {
       "id": "oonqxrswW24",
       "streamer": "FEBY KURNIAWAN",
       "judul": "jalan - jalan di jalur extreme",
@@ -354,6 +332,28 @@
       "bahasa": "en",
       "terbit": "2026-12-18T17:00:15+00:00",
       "ditemukan": "2026-12-18T17:43:14Z",
+      "status": "baru"
+    },
+    {
+      "id": "wMIXhOlGkGU",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=wMIXhOlGkGU",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-18T17:45:25+00:00",
+      "ditemukan": "2026-12-18T18:55:23Z",
+      "status": "baru"
+    },
+    {
+      "id": "SwWZrVDzA_Q",
+      "streamer": "Agent 00",
+      "judul": "The Internet Isn't Real Anymore..",
+      "url": "https://www.youtube.com/watch?v=SwWZrVDzA_Q",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-18T17:47:55+00:00",
+      "ditemukan": "2026-12-18T18:55:23Z",
       "status": "baru"
     },
     {
@@ -929,11 +929,6 @@
     }
   ],
   "terlihat": {
-    "G_6u4QQDCgM": "2026-12-10T21:00:15+00:00",
-    "ItHOQzMKmSQ": "2026-12-10T22:00:31+00:00",
-    "iD-PTIrZeXI": "2026-12-10T22:57:06+00:00",
-    "rGAhS42KRjk": "2026-12-10T23:58:39+00:00",
-    "eUnkNXm-wsQ": "2026-12-10T23:59:57+00:00",
     "HQ5LZwUbEGk": "2026-12-11T00:15:31+00:00",
     "1JWxIeUI05U": "2026-12-11T01:42:59+00:00",
     "xhqFwzmd8AI": "2026-12-11T02:34:26+00:00",
@@ -1041,6 +1036,7 @@
     "7JOA9sM2vXk": "2026-12-13T04:49:52+00:00",
     "GGX4l5f3PH4": "2026-12-13T05:02:43+00:00",
     "ARGOXx-HUw4": "2026-12-13T05:13:07+00:00",
+    "vxiYJO2Qc1M": "2026-12-13T05:30:30+00:00",
     "dpm48l4wswI": "2026-12-13T06:21:19+00:00",
     "tDymNpxYHdU": "2026-12-13T07:03:08+00:00",
     "oQbDwcRwRcM": "2026-12-13T08:25:37+00:00",
@@ -1278,6 +1274,7 @@
     "G9II4o4JKVM": "2026-12-17T23:25:12+00:00",
     "Y0kUD0AKRoI": "2026-12-17T23:26:07+00:00",
     "Cr21bwsfvYg": "2026-12-17T23:32:22+00:00",
+    "3ubGUgPqP50": "2026-12-17T23:57:52+00:00",
     "ZNvD-7LDyg8": "2026-12-18T00:03:25+00:00",
     "B8r5nKdrReQ": "2026-12-18T00:32:45+00:00",
     "8djZXr3d66c": "2026-12-18T00:40:43+00:00",
@@ -1328,6 +1325,9 @@
     "BOWBS5-S_jI": "2026-12-18T15:15:39+00:00",
     "3KIzEtjqH3M": "2026-12-18T15:19:57+00:00",
     "r9RJSh3oN8I": "2026-12-18T16:15:36+00:00",
-    "Zacs0J-HtlY": "2026-12-18T17:00:15+00:00"
+    "Zacs0J-HtlY": "2026-12-18T17:00:15+00:00",
+    "_nGT4KSa1sQ": "2026-12-18T17:38:15+00:00",
+    "wMIXhOlGkGU": "2026-12-18T17:45:25+00:00",
+    "SwWZrVDzA_Q": "2026-12-18T17:47:55+00:00"
   }
 }
