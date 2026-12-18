@@ -3,10 +3,10 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-18T06:02:04Z"
+      "sampai": "2026-12-18T07:19:38Z"
     },
-    "ringkasan": "1 VOD baru dari Dunia Hana Blox.",
-    "diperbarui": "2026-12-18T05:50:04Z",
+    "ringkasan": "Cek 26 streamer, belum ada VOD baru.",
+    "diperbarui": "2026-12-18T07:07:38Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -15,6 +15,11 @@
     ],
     "menunggu": [
       "40 VOD menunggu: buka Colab → Kerjakan antrean"
+    ],
+    "mendesak": [
+      "Windah Basudara: HTTP Error 503: Service Unavailable",
+      "DeanKT: HTTP Error 503: Service Unavailable",
+      "Slebew Gaming: HTTP Error 503: Service Unavailable"
     ]
   },
   "klip": {
