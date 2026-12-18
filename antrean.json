@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "6Rne2w4t2oM",
-      "streamer": "Luthfi Halimawan",
-      "judul": "KITA MAEN GTA BUSUK ONLINE! - GRAND THEFT TIMELINE",
-      "url": "https://www.youtube.com/watch?v=6Rne2w4t2oM",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-18T13:18:08+00:00",
-      "ditemukan": "2026-12-18T13:58:43Z",
-      "status": "baru"
-    },
-    {
       "id": "CoKp3RT9I50",
       "streamer": "Ash Kramat",
       "judul": "🔴 [LIVE ROBLOX] Roblox Malam #roblox #robloxindonesia",
@@ -354,6 +343,17 @@
       "bahasa": "id",
       "terbit": "2026-12-18T16:15:36+00:00",
       "ditemukan": "2026-12-18T16:45:02Z",
+      "status": "baru"
+    },
+    {
+      "id": "Zacs0J-HtlY",
+      "streamer": "TheBurntPeanut",
+      "judul": "It Finally Happened...",
+      "url": "https://www.youtube.com/watch?v=Zacs0J-HtlY",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-18T17:00:15+00:00",
+      "ditemukan": "2026-12-18T17:43:14Z",
       "status": "baru"
     },
     {
@@ -929,7 +929,6 @@
     }
   ],
   "terlihat": {
-    "1B4N8D1KAuc": "2026-12-10T19:48:14+00:00",
     "G_6u4QQDCgM": "2026-12-10T21:00:15+00:00",
     "ItHOQzMKmSQ": "2026-12-10T22:00:31+00:00",
     "iD-PTIrZeXI": "2026-12-10T22:57:06+00:00",
@@ -1328,6 +1327,7 @@
     "zc1A6CS0M_I": "2026-12-18T14:53:10+00:00",
     "BOWBS5-S_jI": "2026-12-18T15:15:39+00:00",
     "3KIzEtjqH3M": "2026-12-18T15:19:57+00:00",
-    "r9RJSh3oN8I": "2026-12-18T16:15:36+00:00"
+    "r9RJSh3oN8I": "2026-12-18T16:15:36+00:00",
+    "Zacs0J-HtlY": "2026-12-18T17:00:15+00:00"
   }
 }
