@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "ogjInr4g7k0",
-      "streamer": "RayAsianBoy",
-      "judul": "PLAYING 1v1 WITH 10 HOOPER 🏀",
-      "url": "https://www.youtube.com/watch?v=ogjInr4g7k0",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-17T21:51:31+00:00",
-      "ditemukan": "2026-12-17T22:42:32Z",
-      "status": "baru"
-    },
-    {
       "id": "_oiGCPxGOd0",
       "streamer": "Agent 00",
       "judul": "Kanye’s Worst Nightmare Is Becoming Reality..",
@@ -354,6 +343,17 @@
       "bahasa": "id",
       "terbit": "2026-12-18T01:30:09+00:00",
       "ditemukan": "2026-12-18T01:58:28Z",
+      "status": "baru"
+    },
+    {
+      "id": "8g2w0KX2_ws",
+      "streamer": "T2F JELLY95",
+      "judul": "PETUALANGAN UPIN IPIN - LIVE BANTU AKU MENCARI MISTERI NENEK GAYUNG #upinipin #shorts #horror #live",
+      "url": "https://www.youtube.com/watch?v=8g2w0KX2_ws",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-18T03:58:11+00:00",
+      "ditemukan": "2026-12-18T04:54:35Z",
       "status": "baru"
     },
     {
@@ -929,7 +929,6 @@
     }
   ],
   "terlihat": {
-    "Pa9UFWNupo0": "2026-12-09T21:51:23+00:00",
     "CU5orr5DITQ": "2026-12-09T21:51:27+00:00",
     "iIKomVyFyAM": "2026-12-09T22:00:07+00:00",
     "DPTwVVl-u_o": "2026-12-09T23:09:24+00:00",
@@ -1328,6 +1327,7 @@
     "8djZXr3d66c": "2026-12-18T00:40:43+00:00",
     "A_O_ITZ-WlA": "2026-12-18T01:30:09+00:00",
     "k2vJ27_e4j0": "2026-12-18T02:30:02+00:00",
-    "-MXU7NBk8s8": "2026-12-18T03:51:18+00:00"
+    "-MXU7NBk8s8": "2026-12-18T03:51:18+00:00",
+    "8g2w0KX2_ws": "2026-12-18T03:58:11+00:00"
   }
 }
