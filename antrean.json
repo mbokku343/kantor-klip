@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "oonqxrswW24",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=oonqxrswW24",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-18T14:01:29+00:00",
-      "ditemukan": "2026-12-18T14:54:14Z",
-      "status": "baru"
-    },
-    {
-      "id": "Vch_ZOT-R1Y",
-      "streamer": "MPL Indonesia",
-      "judul": "[ID] M8 Wild CardMatch 8: TEN VS ARV",
-      "url": "https://www.youtube.com/watch?v=Vch_ZOT-R1Y",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-18T14:14:37+00:00",
-      "ditemukan": "2026-12-18T14:54:15Z",
-      "status": "baru"
-    },
-    {
       "id": "BOWBS5-S_jI",
       "streamer": "MiawAug",
       "judul": "Aku Menjadi Perawat Disebuah Rumah Sakit - Halu The Phoenix",
@@ -354,6 +332,28 @@
       "bahasa": "en",
       "terbit": "2026-12-18T17:47:55+00:00",
       "ditemukan": "2026-12-18T18:55:23Z",
+      "status": "baru"
+    },
+    {
+      "id": "gvCqhnb3nMk",
+      "streamer": "TheBurntPeanut",
+      "judul": "🔴LIVE | iiTzTimmy's $75K MARVEL RIVALS TOURNAMENT | TEAM CAPTAIN PEANUT | #BUNGULATE",
+      "url": "https://www.youtube.com/watch?v=gvCqhnb3nMk",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-18T20:57:00+00:00",
+      "ditemukan": "2026-12-18T21:43:29Z",
+      "status": "baru"
+    },
+    {
+      "id": "K2KSU_66FJM",
+      "streamer": "Slebew Gaming",
+      "judul": "INJEK KUBURAN ORANG DI GTA 6",
+      "url": "https://www.youtube.com/watch?v=K2KSU_66FJM",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-18T21:30:04+00:00",
+      "ditemukan": "2026-12-18T21:43:28Z",
       "status": "baru"
     },
     {
@@ -929,10 +929,6 @@
     }
   ],
   "terlihat": {
-    "WVLlgLPNK_Y": "2026-12-11T03:17:28+00:00",
-    "3VMsQE33hJY": "2026-12-11T04:02:42+00:00",
-    "WHfztufKYUY": "2026-12-11T04:05:43+00:00",
-    "GBOkPYRjVVw": "2026-12-11T04:30:27+00:00",
     "eUnkNXm-wsQ": "2026-12-11T04:33:59+00:00",
     "Fe9i7SvYanY": "2026-12-11T04:48:05+00:00",
     "BqDEXAezu8c": "2026-12-11T04:53:08+00:00",
@@ -1328,6 +1324,10 @@
     "wMIXhOlGkGU": "2026-12-18T17:45:25+00:00",
     "SwWZrVDzA_Q": "2026-12-18T17:47:55+00:00",
     "yMxmqVUdYuw": "2026-12-18T19:00:00+00:00",
-    "l7e82Wl8hkw": "2026-12-18T19:29:06+00:00"
+    "l7e82Wl8hkw": "2026-12-18T19:29:06+00:00",
+    "4gjX2PqYmtI": "2026-12-18T20:41:10+00:00",
+    "gvCqhnb3nMk": "2026-12-18T20:57:00+00:00",
+    "gYwFsR_JD0c": "2026-12-18T21:00:02+00:00",
+    "K2KSU_66FJM": "2026-12-18T21:30:04+00:00"
   }
 }
