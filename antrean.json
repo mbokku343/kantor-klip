@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "PYf6yVuFtyo",
-      "streamer": "Ade Setiawan",
-      "judul": "LIVE STREAMING RECEPTION WEDDING SISIL & ADE",
-      "url": "https://www.youtube.com/watch?v=PYf6yVuFtyo",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-19T05:46:16+00:00",
-      "ditemukan": "2026-12-19T08:47:06Z",
-      "status": "baru"
-    },
-    {
       "id": "7rRFZzOZcds",
       "streamer": "Slebew Gaming",
       "judul": "BAKAR PASIEN DI RUMAH SAKIT GTA 6",
@@ -343,6 +332,17 @@
       "bahasa": "id",
       "terbit": "2026-12-19T10:38:41+00:00",
       "ditemukan": "2026-12-19T10:40:55Z",
+      "status": "baru"
+    },
+    {
+      "id": "MTAAi2izEvY",
+      "streamer": "Antarixa",
+      "judul": "ADMIN ABUSE SNIPER FOR ANIMAL ROBLOX",
+      "url": "https://www.youtube.com/watch?v=MTAAi2izEvY",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-19T11:17:10+00:00",
+      "ditemukan": "2026-12-19T11:40:20Z",
       "status": "baru"
     },
     {
@@ -930,10 +930,6 @@
     }
   ],
   "terlihat": {
-    "EvQsm3loY4I": "2026-12-11T19:49:09+00:00",
-    "poVbWQKtDRQ": "2026-12-11T20:01:00+00:00",
-    "xW3PwL4CaO4": "2026-12-11T21:00:15+00:00",
-    "YCfmYLW3zoQ": "2026-12-11T21:25:28+00:00",
     "cgVFfKq6Py0": "2026-12-11T21:47:21+00:00",
     "vvX0Eb_mILg": "2026-12-11T22:00:02+00:00",
     "Th3Q9bSTAsc": "2026-12-11T22:19:57+00:00",
@@ -1056,6 +1052,7 @@
     "kC2XuhPsUlo": "2026-12-14T12:26:19+00:00",
     "aZVy1Tg-Kv4": "2026-12-14T13:36:37+00:00",
     "do_ZHa3-_qc": "2026-12-14T14:49:55+00:00",
+    "E0qr5zkGorg": "2026-12-14T15:41:47+00:00",
     "_7Ux-dtX6ow": "2026-12-14T16:00:07+00:00",
     "qBB_4sKv9Kk": "2026-12-14T16:00:30+00:00",
     "w1-IIxFJh1M": "2026-12-14T16:00:33+00:00",
@@ -1329,6 +1326,9 @@
     "X6GbckiVziw": "2026-12-19T09:54:00+00:00",
     "EWKxUCUKQjs": "2026-12-19T09:56:24+00:00",
     "dqueD2tqAYU": "2026-12-19T10:22:38+00:00",
-    "e-bqnF33ipg": "2026-12-19T10:38:41+00:00"
+    "e-bqnF33ipg": "2026-12-19T10:38:41+00:00",
+    "LK-lPR_ZDCI": "2026-12-19T10:48:04+00:00",
+    "g0PSIFpSfLY": "2026-12-19T11:00:19+00:00",
+    "MTAAi2izEvY": "2026-12-19T11:17:10+00:00"
   }
 }
