@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "SwWZrVDzA_Q",
-      "streamer": "Agent 00",
-      "judul": "The Internet Isn't Real Anymore..",
-      "url": "https://www.youtube.com/watch?v=SwWZrVDzA_Q",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-18T17:47:55+00:00",
-      "ditemukan": "2026-12-18T18:55:23Z",
-      "status": "baru"
-    },
-    {
-      "id": "gvCqhnb3nMk",
-      "streamer": "TheBurntPeanut",
-      "judul": "🔴LIVE | iiTzTimmy's $75K MARVEL RIVALS TOURNAMENT | TEAM CAPTAIN PEANUT | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=gvCqhnb3nMk",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-18T20:57:00+00:00",
-      "ditemukan": "2026-12-18T21:43:29Z",
-      "status": "baru"
-    },
-    {
       "id": "K2KSU_66FJM",
       "streamer": "Slebew Gaming",
       "judul": "INJEK KUBURAN ORANG DI GTA 6",
@@ -343,6 +321,28 @@
       "bahasa": "en",
       "terbit": "2026-12-19T01:26:56+00:00",
       "ditemukan": "2026-12-19T01:58:11Z",
+      "status": "baru"
+    },
+    {
+      "id": "SvUy6AyCLIc",
+      "streamer": "Ash Kramat",
+      "judul": "🔴 [LIVE ROBLOX] Roblox Pagi #roblox #robloxindonesia",
+      "url": "https://www.youtube.com/watch?v=SvUy6AyCLIc",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-19T02:33:47+00:00",
+      "ditemukan": "2026-12-19T02:50:46Z",
+      "status": "baru"
+    },
+    {
+      "id": "bLbUf0ziQBE",
+      "streamer": "Kai Cenat",
+      "judul": "AMP TRIES BUILDING A HOUSE",
+      "url": "https://www.youtube.com/watch?v=bLbUf0ziQBE",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-19T02:41:02+00:00",
+      "ditemukan": "2026-12-19T02:50:41Z",
       "status": "baru"
     },
     {
@@ -930,9 +930,6 @@
     }
   ],
   "terlihat": {
-    "8zwZJU0JewI": "2026-12-11T07:18:18+00:00",
-    "rGAhS42KRjk": "2026-12-11T07:51:50+00:00",
-    "LPsX1ETY2zA": "2026-12-11T08:20:16+00:00",
     "auyI2ALj6SE": "2026-12-11T08:31:26+00:00",
     "MAkZ9PbEpWI": "2026-12-11T08:50:07+00:00",
     "qR_0tR16BPc": "2026-12-11T09:27:22+00:00",
@@ -1329,6 +1326,9 @@
     "rwJ2WAbRgU0": "2026-12-19T00:00:15+00:00",
     "SaaOLBxg5ro": "2026-12-19T00:30:39+00:00",
     "rNL9tthrCkY": "2026-12-19T00:38:03+00:00",
-    "HkKfiSc6eFY": "2026-12-19T01:26:56+00:00"
+    "HkKfiSc6eFY": "2026-12-19T01:26:56+00:00",
+    "9_pMyh1PgxI": "2026-12-19T02:07:16+00:00",
+    "SvUy6AyCLIc": "2026-12-19T02:33:47+00:00",
+    "bLbUf0ziQBE": "2026-12-19T02:41:02+00:00"
   }
 }
