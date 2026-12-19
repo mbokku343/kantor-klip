@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "3RK_pDNHn7M",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=3RK_pDNHn7M",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-19T14:19:52+00:00",
-      "ditemukan": "2026-12-19T14:41:17Z",
-      "status": "baru"
-    },
-    {
       "id": "glI33A-Ngjw",
       "streamer": "Luthfi Halimawan",
       "judul": "WELCOME PARTY EPEN",
@@ -343,6 +332,17 @@
       "bahasa": "id",
       "terbit": "2026-12-19T15:44:36+00:00",
       "ditemukan": "2026-12-19T16:44:49Z",
+      "status": "baru"
+    },
+    {
+      "id": "QkFXP6K9KLM",
+      "streamer": "Agent 00",
+      "judul": "The Government Actually Did This To People..",
+      "url": "https://www.youtube.com/watch?v=QkFXP6K9KLM",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-19T17:12:37+00:00",
+      "ditemukan": "2026-12-19T17:37:36Z",
       "status": "baru"
     },
     {
@@ -930,9 +930,6 @@
     }
   ],
   "terlihat": {
-    "gEvEtyqj5e0": "2026-12-12T08:18:05+00:00",
-    "x81HN6VmA2w": "2026-12-12T08:31:57+00:00",
-    "Xd0zFG9xmYQ": "2026-12-12T08:36:52+00:00",
     "x_KtnKszrZc": "2026-12-12T09:00:04+00:00",
     "xTBW50s9SxM": "2026-12-12T09:13:21+00:00",
     "PeCuGv91yaw": "2026-12-12T09:32:41+00:00",
@@ -941,6 +938,7 @@
     "lKowgSsx8PY": "2026-12-12T10:34:34+00:00",
     "WX0_3LaNUKg": "2026-12-12T10:45:07+00:00",
     "WfRTN9S3iFY": "2026-12-12T10:58:57+00:00",
+    "ejgx3B-15Vg": "2026-12-12T11:14:44+00:00",
     "ppgBWtHa7NU": "2026-12-12T12:37:56+00:00",
     "K5_2nI3iExg": "2026-12-12T13:00:05+00:00",
     "uu2tQr1UE38": "2026-12-12T13:03:24+00:00",
@@ -1329,6 +1327,8 @@
     "98pEOPmDUIA": "2026-12-19T15:20:33+00:00",
     "BvE68kmGZsM": "2026-12-19T15:30:51+00:00",
     "auHFHHn8q6M": "2026-12-19T15:44:36+00:00",
-    "zMWlilANaxk": "2026-12-19T16:27:10+00:00"
+    "zMWlilANaxk": "2026-12-19T16:27:10+00:00",
+    "8S2NNvY6wE8": "2026-12-19T16:58:23+00:00",
+    "QkFXP6K9KLM": "2026-12-19T17:12:37+00:00"
   }
 }
