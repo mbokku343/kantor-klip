@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "r9RJSh3oN8I",
-      "streamer": "MPL Indonesia",
-      "judul": "[ID] M8 Wild Card Match 10: FUT VS ARV",
-      "url": "https://www.youtube.com/watch?v=r9RJSh3oN8I",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-18T16:15:36+00:00",
-      "ditemukan": "2026-12-18T16:45:02Z",
-      "status": "baru"
-    },
-    {
-      "id": "Zacs0J-HtlY",
-      "streamer": "TheBurntPeanut",
-      "judul": "It Finally Happened...",
-      "url": "https://www.youtube.com/watch?v=Zacs0J-HtlY",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-18T17:00:15+00:00",
-      "ditemukan": "2026-12-18T17:43:14Z",
-      "status": "baru"
-    },
-    {
       "id": "wMIXhOlGkGU",
       "streamer": "FEBY KURNIAWAN",
       "judul": "jalan - jalan di jalur extreme",
@@ -354,6 +332,17 @@
       "bahasa": "en",
       "terbit": "2026-12-18T23:16:33+00:00",
       "ditemukan": "2026-12-18T23:38:49Z",
+      "status": "baru"
+    },
+    {
+      "id": "68YcCfpMeBw",
+      "streamer": "T2F JELLY95",
+      "judul": "PETUALANGAN UPIN IPIN - LIVE BANTU AKU MENCARI MISTERI NENEK GAYUNG #upinipin #shorts #horror #live",
+      "url": "https://www.youtube.com/watch?v=68YcCfpMeBw",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-18T23:56:55+00:00",
+      "ditemukan": "2026-12-19T01:03:26Z",
       "status": "baru"
     },
     {
@@ -926,14 +915,21 @@
       "ditemukan": "2026-12-17T14:03:27Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "rNL9tthrCkY",
+      "streamer": "Windah Basudara",
+      "judul": "AKU INGIN MEMECAHKAN MISTERI TANK PRIBADI PASPAMPRES.... GTA 6",
+      "url": "https://www.youtube.com/watch?v=rNL9tthrCkY",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-19T00:38:03+00:00",
+      "ditemukan": "2026-12-19T01:03:25Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "HUm0WBTc4pQ": "2026-12-11T05:31:13+00:00",
-    "EMNX882jKpc": "2026-12-11T05:35:25+00:00",
-    "opvk9ZKHlX4": "2026-12-11T05:48:04+00:00",
-    "_O14eg0ht9s": "2026-12-11T05:51:05+00:00",
-    "lKowgSsx8PY": "2026-12-11T05:54:50+00:00",
     "psF4pveajSI": "2026-12-11T06:23:36+00:00",
     "lqNJ0t2gwgY": "2026-12-11T06:28:57+00:00",
     "DEELI-o78XI": "2026-12-11T06:44:53+00:00",
@@ -1328,6 +1324,11 @@
     "WatrHw81o3s": "2026-12-18T23:01:50+00:00",
     "meuK9uxzq0s": "2026-12-18T23:16:33+00:00",
     "YO28-LxAlyU": "2026-12-18T23:31:49+00:00",
-    "ux8gCW8nuig": "2026-12-18T23:32:01+00:00"
+    "ux8gCW8nuig": "2026-12-18T23:32:01+00:00",
+    "A235B2bfN44": "2026-12-18T23:41:11+00:00",
+    "68YcCfpMeBw": "2026-12-18T23:56:55+00:00",
+    "rwJ2WAbRgU0": "2026-12-19T00:00:15+00:00",
+    "SaaOLBxg5ro": "2026-12-19T00:30:39+00:00",
+    "rNL9tthrCkY": "2026-12-19T00:38:03+00:00"
   }
 }
