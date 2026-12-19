@@ -1,11 +1,22 @@
 {
-  "diperbarui": "2026-12-18T22:50:09Z",
+  "diperbarui": "2026-12-19T22:46:18Z",
   "calon_streamer": [
+    {
+      "nama": "Parrot",
+      "channel_id": "UCPLMPHT-d8GZOqL_AHJFdQQ",
+      "jumlah": 1,
+      "views": 6151550,
+      "kategori": "Gaming",
+      "contoh": "100,000 Player Minecraft War: Nether VS Overworld",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "en"
+    },
     {
       "nama": "skibidi",
       "channel_id": "UCsSsgPaZ2GSmO6il8Cb5iGA",
       "jumlah": 1,
-      "views": 2721991,
+      "views": 5010213,
       "kategori": "Gaming",
       "contoh": "skibidi toilet 83 (full episode)",
       "streamer": true,
@@ -13,56 +24,34 @@
       "bahasa": "en"
     },
     {
+      "nama": "Nadim Habsyie Official",
+      "channel_id": "UCaIK4nC3i_lHiIC8SlULYzg",
+      "jumlah": 1,
+      "views": 3662432,
+      "kategori": "Gaming",
+      "contoh": "DAY 3 Part 8 - ADA YANG MAU DI PLETOTIN KOMEDONYA?",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Nacho",
+      "channel_id": "UC8EkcHOycB94lHDkbAPSnQA",
+      "jumlah": 1,
+      "views": 1995556,
+      "kategori": "Gaming",
+      "contoh": "Sobrevivimos a Un VOLCÁN en ERUPCIÓN en Minecraft!",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "es"
+    },
+    {
       "nama": "RineeLoyyy",
       "channel_id": "UCZLwf6USyWJXkdMIEWnKVpw",
       "jumlah": 1,
-      "views": 2077689,
+      "views": 1985772,
       "kategori": "Gaming",
-      "contoh": "#DAY2 | 1K STARS IN MALAYSIA LETSGOWWWW",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "TIARA GAMING",
-      "channel_id": "UCIxC-chZGItaBBXlj9NOWzw",
-      "jumlah": 1,
-      "views": 1914606,
-      "kategori": "Gaming",
-      "contoh": "Live petualangan upin ipin bantu aku cari jejak nenek gayung #shorts #trending #viral #upinipin",
-      "streamer": true,
-      "ada_live": true,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Dagar",
-      "channel_id": "UCEs5MQjXJq27-X2vgdwtYDw",
-      "jumlah": 1,
-      "views": 1661082,
-      "kategori": "Gaming",
-      "contoh": "Adoptado por FAMILIA de ANIMALES MARINOS en Minecraft!",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "es"
-    },
-    {
-      "nama": "Awita",
-      "channel_id": "UC62nFXtc3KNujp9LCPJt-sA",
-      "jumlah": 1,
-      "views": 1605621,
-      "kategori": "Gaming",
-      "contoh": "Cazadores VS Awita con SKIN HACKER en Minecraft!",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "es"
-    },
-    {
-      "nama": "Team RRQ",
-      "channel_id": "UCsE7IVpsU-jk6vAdBP9ZREg",
-      "jumlah": 1,
-      "views": 1420206,
-      "kategori": "Gaming",
-      "contoh": "EMANG BENER ?!",
+      "contoh": "#DAY3 - 1K STARS IN MALAYSIA LETSGOWWWW",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
@@ -71,7 +60,7 @@
       "nama": "PaYuDan",
       "channel_id": "UCUJ0K_e0ac1vBBqss99wudQ",
       "jumlah": 1,
-      "views": 546571,
+      "views": 1098406,
       "kategori": "Gaming",
       "contoh": "100 Hari Minecraft Anomali SIREN HEAD",
       "streamer": true,
@@ -79,58 +68,47 @@
       "bahasa": "id"
     },
     {
-      "nama": "Skylar",
-      "channel_id": "UCYYmyFEmfxsBdcm0M7IKdAg",
+      "nama": "Jonathan Liandi",
+      "channel_id": "UCmtAg_U0wvmWdxTlceISdEw",
       "jumlah": 1,
-      "views": 494771,
+      "views": 815961,
       "kategori": "Gaming",
-      "contoh": "RESET SEASON LANGSUNG GAS YUKS",
+      "contoh": "Challenge Rine Maen Nolan Mode Kidal, Gw Dibikin Bangkrut?! - Mobile Legends",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
+    },
+    {
+      "nama": "IESF - International Esports Federation",
+      "channel_id": "UCseCqUUcJueSSEF37456gdw",
+      "jumlah": 1,
+      "views": 589396,
+      "kategori": "Gaming",
+      "contoh": "MLBB  | SEMIFINAL | WEC26 BANTEN | DAY 5",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "zx"
     }
   ],
   "kreator_hiburan_trending": [
     {
-      "nama": "CubiChaos",
-      "channel_id": "UCaQSvrDD5eL1o-c6Eaeqx-w",
+      "nama": "Ranvock",
+      "channel_id": "UCp04R25SOXZBQ4DDRMpDGLA",
       "jumlah": 2,
-      "views": 92046058,
+      "views": 65214104,
       "kategori": "Hiburan",
-      "contoh": "Rumi and Jinu drew each other, but there was #kpop #rumi #jinu",
+      "contoh": "Budi vs Mama! Tantangan Mencari 6 Kunci! 😱😱 #shorts #videolucu #comedy #funny #ngakak #ranvock",
       "streamer": false,
       "ada_live": false,
       "bahasa": "en"
     },
     {
-      "nama": "ASAD FAMILY",
-      "channel_id": "UCuoZS5ERaoJM_-2qx5Os1Uw",
-      "jumlah": 2,
-      "views": 62431992,
-      "kategori": "Hiburan",
-      "contoh": "Asad Pingsan 😱#sad #comedy #shorts #trending",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
       "nama": "Abil Fatan Key",
       "channel_id": "UC_ZOTUKElo6eYCGKFYZKvmA",
       "jumlah": 2,
-      "views": 55705374,
+      "views": 58461888,
       "kategori": "Hiburan",
       "contoh": "KETIKA KEYSHA BIKIN KACAU⁉️",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "arkaa_s",
-      "channel_id": "UCMIrlR1jStPAH-KVQbGUGRA",
-      "jumlah": 2,
-      "views": 38706288,
-      "kategori": "Hiburan",
-      "contoh": "Dikira mobil kecil | arkaa_s",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -139,7 +117,7 @@
       "nama": "عقارات دارسام صنعاء ",
       "channel_id": "UCLPJRO5Kd9ExIxxxJHx6kug",
       "jumlah": 2,
-      "views": 32887844,
+      "views": 40285970,
       "kategori": "Hiburan",
       "contoh": "قربنا نوصل .🤩❤️😎",
       "streamer": false,
@@ -147,10 +125,21 @@
       "bahasa": "ar"
     },
     {
+      "nama": "arkaa_s",
+      "channel_id": "UCMIrlR1jStPAH-KVQbGUGRA",
+      "jumlah": 2,
+      "views": 38829958,
+      "kategori": "Hiburan",
+      "contoh": "Dikira mobil kecil | arkaa_s",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
       "nama": "Della Septiani",
       "channel_id": "UCXp6Lje3TSxwWM4syrH3fEQ",
       "jumlah": 2,
-      "views": 26319362,
+      "views": 30861132,
       "kategori": "Hiburan",
       "contoh": "Kacau bngttt #dellaseptt #comedy #dailyvlog # #funny #viral #viralvideo #trending #prank",
       "streamer": false,
@@ -161,7 +150,7 @@
       "nama": "Pa Gaming",
       "channel_id": "UCCgFkb50RPtsQPITFeOAVWQ",
       "jumlah": 2,
-      "views": 25793560,
+      "views": 28857786,
       "kategori": "Hiburan",
       "contoh": "Momen Lucu Saat Ditangkap Polisi",
       "streamer": false,
@@ -172,21 +161,32 @@
       "nama": "Teguh Edc",
       "channel_id": "UCGeJXWXXgTl4YLt2hEjG3gA",
       "jumlah": 2,
-      "views": 23001798,
+      "views": 27000074,
       "kategori": "Hiburan",
       "contoh": "Prank Kakek ini jeniusnya bukan main🤣  #shortsviral",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "CeritaDeden",
+      "channel_id": "UClwJmZ-WVcpwzPy-4ngLVqw",
+      "jumlah": 2,
+      "views": 21105228,
+      "kategori": "Hiburan",
+      "contoh": "Mamah deden baju macan #shorts @SahrulEndut",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
     }
   ],
   "topik_gaming": [
-    "roblox",
     "minecraft",
-    "dunia",
-    "hari",
-    "mio",
-    "yuta"
+    "roblox",
+    "paling",
+    "anomali",
+    "block",
+    "semifinal"
   ],
   "jumlah_video": 153,
   "teratas": [
@@ -198,17 +198,27 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 84772601
+      "views": 90189876
     },
     {
-      "id": "TLiJkGKToWc",
-      "judul": "Невыполнимая головоломка: соберите квадрат всего за 2 хода! #giadaemamma #shorts",
-      "channel": "Джейд и Надя",
-      "channel_id": "UCPDdhwvyRXZ26vyfn1nIq-A",
-      "kategori": "Komedi",
+      "id": "bmQy89GumsM",
+      "judul": "طريقة ممتعة للأطفال لمعرف تميز ألون الصحيح سبونج بوب ممتع للأطفال 🌈🥰 #funny #shortvideo",
+      "channel": "Shorts kids 😍🌈",
+      "channel_id": "UCe_jBmPwp1kGkbxOo1_nCJw",
+      "kategori": "Hiburan",
       "live": false,
-      "bahasa": "ru",
-      "views": 69041909
+      "bahasa": "ar",
+      "views": 67923102
+    },
+    {
+      "id": "wWiybw8l2pc",
+      "judul": "Don't Be Afraid, I'll Save the Kitten 😭💔",
+      "channel": "CalmChords",
+      "channel_id": "UC7DakyFVOreNm08_fc7cZxQ",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "en",
+      "views": 57797662
     },
     {
       "id": "nXrnjDFXnFw",
@@ -217,18 +227,8 @@
       "channel_id": "UC6rH6_OGi36DbyVz34nw9Cg",
       "kategori": "Hiburan",
       "live": false,
-      "bahasa": "ko",
-      "views": 50305814
-    },
-    {
-      "id": "FG5IsroW-ew",
-      "judul": "Rumi and Jinu drew each other, but there was #kpop #rumi #jinu",
-      "channel": "CubiChaos",
-      "channel_id": "UCaQSvrDD5eL1o-c6Eaeqx-w",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 46023029
+      "bahasa": "vi",
+      "views": 51622667
     },
     {
       "id": "FG5IsroW-ew",
@@ -238,17 +238,27 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 46023029
+      "views": 49124196
     },
     {
-      "id": "g145VUGDYnI",
-      "judul": "Asad Pingsan 😱#sad #comedy #shorts #trending",
-      "channel": "ASAD FAMILY",
-      "channel_id": "UCuoZS5ERaoJM_-2qx5Os1Uw",
+      "id": "DSxAH2P2bGc",
+      "judul": "Which outfit sparkles the most? ✨#bybacademy #thanhhuyennguyen #daotaonguoimau #5g",
+      "channel": "BYB Academy",
+      "channel_id": "UC0DHkN8GvXGXRf3SA2PKKcg",
       "kategori": "Hiburan",
       "live": false,
-      "bahasa": "id",
-      "views": 31215996
+      "bahasa": "en",
+      "views": 38370479
+    },
+    {
+      "id": "IAq3k6vDI7M",
+      "judul": "#الله #خدا #اسلام #طبیعت #زندگی #دین #انسان #قرآن #کلیپ #رمضان #نماز #قران_كريم #رسول_الله #مهربانی",
+      "channel": "زین الله امینی",
+      "channel_id": "UCbFz503TwE1REy_-wce5i3w",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "fa",
+      "views": 38189005
     },
     {
       "id": "g145VUGDYnI",
@@ -258,37 +268,27 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "id",
-      "views": 31215996
+      "views": 36301436
     },
     {
-      "id": "gIxjC16XVg8",
-      "judul": "KETIKA KEYSHA BIKIN KACAU⁉️",
-      "channel": "Abil Fatan Key",
-      "channel_id": "UC_ZOTUKElo6eYCGKFYZKvmA",
+      "id": "NpKtfHwW4u0",
+      "judul": "Budi vs Mama! Tantangan Mencari 6 Kunci! 😱😱 #shorts #videolucu #comedy #funny #ngakak #ranvock",
+      "channel": "Ranvock",
+      "channel_id": "UCp04R25SOXZBQ4DDRMpDGLA",
       "kategori": "Hiburan",
       "live": false,
-      "bahasa": "id",
-      "views": 27852687
+      "bahasa": "en",
+      "views": 32607052
     },
     {
-      "id": "gIxjC16XVg8",
-      "judul": "KETIKA KEYSHA BIKIN KACAU⁉️",
-      "channel": "Abil Fatan Key",
-      "channel_id": "UC_ZOTUKElo6eYCGKFYZKvmA",
+      "id": "NpKtfHwW4u0",
+      "judul": "Budi vs Mama! Tantangan Mencari 6 Kunci! 😱😱 #shorts #videolucu #comedy #funny #ngakak #ranvock",
+      "channel": "Ranvock",
+      "channel_id": "UCp04R25SOXZBQ4DDRMpDGLA",
       "kategori": "Komedi",
       "live": false,
-      "bahasa": "id",
-      "views": 27852687
-    },
-    {
-      "id": "TKMatrIxk40",
-      "judul": "Dikira mobil kecil | arkaa_s",
-      "channel": "arkaa_s",
-      "channel_id": "UCMIrlR1jStPAH-KVQbGUGRA",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "id",
-      "views": 19353144
+      "bahasa": "en",
+      "views": 32607052
     }
   ]
 }
