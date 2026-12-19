@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "glI33A-Ngjw",
-      "streamer": "Luthfi Halimawan",
-      "judul": "WELCOME PARTY EPEN",
-      "url": "https://www.youtube.com/watch?v=glI33A-Ngjw",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-19T14:47:54+00:00",
-      "ditemukan": "2026-12-19T15:41:10Z",
-      "status": "baru"
-    },
-    {
-      "id": "8lncUCQP2Ts",
-      "streamer": "Slebew Gaming",
-      "judul": "JADI PREMAN DI PASAR GTA 6",
-      "url": "https://www.youtube.com/watch?v=8lncUCQP2Ts",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-19T14:53:25+00:00",
-      "ditemukan": "2026-12-19T15:41:08Z",
-      "status": "baru"
-    },
-    {
       "id": "aj93zwiOUEc",
       "streamer": "MPL Indonesia",
       "judul": "M2 G3 FUT VS TEC",
@@ -343,6 +321,28 @@
       "bahasa": "en",
       "terbit": "2026-12-19T17:12:37+00:00",
       "ditemukan": "2026-12-19T17:37:36Z",
+      "status": "baru"
+    },
+    {
+      "id": "nxe_vR1FGVI",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=nxe_vR1FGVI",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-19T17:54:05+00:00",
+      "ditemukan": "2026-12-19T18:47:45Z",
+      "status": "baru"
+    },
+    {
+      "id": "alrvPozK4tM",
+      "streamer": "TheBurntPeanut",
+      "judul": "Peanut Is A MASTER Of DECEPTION! | Goose Goose Duck",
+      "url": "https://www.youtube.com/watch?v=alrvPozK4tM",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-19T18:00:22+00:00",
+      "ditemukan": "2026-12-19T18:47:46Z",
       "status": "baru"
     },
     {
@@ -930,9 +930,6 @@
     }
   ],
   "terlihat": {
-    "x_KtnKszrZc": "2026-12-12T09:00:04+00:00",
-    "xTBW50s9SxM": "2026-12-12T09:13:21+00:00",
-    "PeCuGv91yaw": "2026-12-12T09:32:41+00:00",
     "1uFnb792aXs": "2026-12-12T09:52:22+00:00",
     "voOPilXadrU": "2026-12-12T10:00:10+00:00",
     "lKowgSsx8PY": "2026-12-12T10:34:34+00:00",
@@ -946,6 +943,7 @@
     "maMvl211mow": "2026-12-12T13:54:48+00:00",
     "he9tjx0oxs0": "2026-12-12T14:00:19+00:00",
     "SxcySJl5EJY": "2026-12-12T15:00:14+00:00",
+    "x81HN6VmA2w": "2026-12-12T15:01:33+00:00",
     "B9_AxPHglNg": "2026-12-12T15:26:42+00:00",
     "rODAtJnYGuI": "2026-12-12T16:00:27+00:00",
     "cBwhyGL6Q_g": "2026-12-12T17:48:59+00:00",
@@ -1329,6 +1327,8 @@
     "auHFHHn8q6M": "2026-12-19T15:44:36+00:00",
     "zMWlilANaxk": "2026-12-19T16:27:10+00:00",
     "8S2NNvY6wE8": "2026-12-19T16:58:23+00:00",
-    "QkFXP6K9KLM": "2026-12-19T17:12:37+00:00"
+    "QkFXP6K9KLM": "2026-12-19T17:12:37+00:00",
+    "nxe_vR1FGVI": "2026-12-19T17:54:05+00:00",
+    "alrvPozK4tM": "2026-12-19T18:00:22+00:00"
   }
 }
