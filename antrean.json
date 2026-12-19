@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "3qjx3tkWlIQ",
-      "streamer": "Fanum",
-      "judul": "I Tried Building A House With AMP..",
-      "url": "https://www.youtube.com/watch?v=3qjx3tkWlIQ",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-19T03:06:06+00:00",
-      "ditemukan": "2026-12-19T03:48:44Z",
-      "status": "baru"
-    },
-    {
-      "id": "ZGyCdRkW-50",
-      "streamer": "RayAsianBoy",
-      "judul": "We Got A NEW Roommate… (Tylil)",
-      "url": "https://www.youtube.com/watch?v=ZGyCdRkW-50",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-19T03:31:34+00:00",
-      "ditemukan": "2026-12-19T03:48:42Z",
-      "status": "baru"
-    },
-    {
       "id": "2kjQ2PhT1b4",
       "streamer": "Tylil",
       "judul": "I OFFICIALLY Moved In With Rakai & Ray...",
@@ -343,6 +321,28 @@
       "bahasa": "id",
       "terbit": "2026-12-19T05:46:16+00:00",
       "ditemukan": "2026-12-19T08:47:06Z",
+      "status": "baru"
+    },
+    {
+      "id": "7rRFZzOZcds",
+      "streamer": "Slebew Gaming",
+      "judul": "BAKAR PASIEN DI RUMAH SAKIT GTA 6",
+      "url": "https://www.youtube.com/watch?v=7rRFZzOZcds",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-19T08:49:40+00:00",
+      "ditemukan": "2026-12-19T09:44:02Z",
+      "status": "baru"
+    },
+    {
+      "id": "Nggbgspcdvo",
+      "streamer": "MPL Indonesia",
+      "judul": "[ID] M8 Wild Card Hari ke 3 | Match 1: SGP VS LEON | GAME 1",
+      "url": "https://www.youtube.com/watch?v=Nggbgspcdvo",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-19T09:04:47+00:00",
+      "ditemukan": "2026-12-19T09:44:04Z",
       "status": "baru"
     },
     {
@@ -930,10 +930,6 @@
     }
   ],
   "terlihat": {
-    "TUJPXDmtuhg": "2026-12-11T15:00:07+00:00",
-    "0o9xzr2a5wU": "2026-12-11T15:19:21+00:00",
-    "OeRNjoUDxjI": "2026-12-11T16:00:08+00:00",
-    "t4TR9Aonx78": "2026-12-11T17:00:12+00:00",
     "E0qr5zkGorg": "2026-12-11T17:03:11+00:00",
     "BnS459nfY_I": "2026-12-11T17:25:40+00:00",
     "Ek3rhuy4PA0": "2026-12-11T18:25:36+00:00",
@@ -968,6 +964,7 @@
     "x_KtnKszrZc": "2026-12-12T09:00:04+00:00",
     "xTBW50s9SxM": "2026-12-12T09:13:21+00:00",
     "PeCuGv91yaw": "2026-12-12T09:32:41+00:00",
+    "1uFnb792aXs": "2026-12-12T09:52:22+00:00",
     "voOPilXadrU": "2026-12-12T10:00:10+00:00",
     "lKowgSsx8PY": "2026-12-12T10:34:34+00:00",
     "WX0_3LaNUKg": "2026-12-12T10:45:07+00:00",
@@ -1314,6 +1311,7 @@
     "rNL9tthrCkY": "2026-12-19T00:38:03+00:00",
     "HkKfiSc6eFY": "2026-12-19T01:26:56+00:00",
     "9_pMyh1PgxI": "2026-12-19T02:07:16+00:00",
+    "blKCAkZcEHg": "2026-12-19T02:31:46+00:00",
     "SvUy6AyCLIc": "2026-12-19T02:33:47+00:00",
     "bLbUf0ziQBE": "2026-12-19T02:41:02+00:00",
     "3qjx3tkWlIQ": "2026-12-19T03:06:06+00:00",
@@ -1329,6 +1327,8 @@
     "XnjeCMYTBwQ": "2026-12-19T05:22:36+00:00",
     "mqRVoEJYQu8": "2026-12-19T05:27:41+00:00",
     "PYf6yVuFtyo": "2026-12-19T05:46:16+00:00",
-    "s9IWk720VmM": "2026-12-19T06:54:32+00:00"
+    "s9IWk720VmM": "2026-12-19T06:54:32+00:00",
+    "7rRFZzOZcds": "2026-12-19T08:49:40+00:00",
+    "Nggbgspcdvo": "2026-12-19T09:04:47+00:00"
   }
 }
