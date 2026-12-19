@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "bLbUf0ziQBE",
-      "streamer": "Kai Cenat",
-      "judul": "AMP TRIES BUILDING A HOUSE",
-      "url": "https://www.youtube.com/watch?v=bLbUf0ziQBE",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-19T02:41:02+00:00",
-      "ditemukan": "2026-12-19T02:50:41Z",
-      "status": "baru"
-    },
-    {
       "id": "3qjx3tkWlIQ",
       "streamer": "Fanum",
       "judul": "I Tried Building A House With AMP..",
@@ -343,6 +332,17 @@
       "bahasa": "en",
       "terbit": "2026-12-19T05:10:44+00:00",
       "ditemukan": "2026-12-19T07:52:19Z",
+      "status": "baru"
+    },
+    {
+      "id": "PYf6yVuFtyo",
+      "streamer": "Ade Setiawan",
+      "judul": "LIVE STREAMING RECEPTION WEDDING SISIL & ADE",
+      "url": "https://www.youtube.com/watch?v=PYf6yVuFtyo",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-19T05:46:16+00:00",
+      "ditemukan": "2026-12-19T08:47:06Z",
       "status": "baru"
     },
     {
@@ -930,18 +930,15 @@
     }
   ],
   "terlihat": {
-    "1uFnb792aXs": "2026-12-11T12:45:05+00:00",
-    "LPsX1ETY2zA": "2026-12-11T13:08:00+00:00",
-    "XPEBEd90bAk": "2026-12-11T14:07:56+00:00",
-    "g1LgdThAru8": "2026-12-11T14:15:26+00:00",
-    "m49Y4zAj-F4": "2026-12-11T14:33:40+00:00",
     "TUJPXDmtuhg": "2026-12-11T15:00:07+00:00",
     "0o9xzr2a5wU": "2026-12-11T15:19:21+00:00",
     "OeRNjoUDxjI": "2026-12-11T16:00:08+00:00",
     "t4TR9Aonx78": "2026-12-11T17:00:12+00:00",
     "E0qr5zkGorg": "2026-12-11T17:03:11+00:00",
     "BnS459nfY_I": "2026-12-11T17:25:40+00:00",
+    "Ek3rhuy4PA0": "2026-12-11T18:25:36+00:00",
     "AZa6hI3jIeo": "2026-12-11T19:00:31+00:00",
+    "ahSQzRdcykA": "2026-12-11T19:45:55+00:00",
     "EvQsm3loY4I": "2026-12-11T19:49:09+00:00",
     "poVbWQKtDRQ": "2026-12-11T20:01:00+00:00",
     "xW3PwL4CaO4": "2026-12-11T21:00:15+00:00",
@@ -1329,6 +1326,9 @@
     "EncCVF-L4yc": "2026-12-19T05:00:11+00:00",
     "X1mlfbJJNdw": "2026-12-19T05:10:44+00:00",
     "KvVt6uTmjLE": "2026-12-19T05:20:37+00:00",
-    "XnjeCMYTBwQ": "2026-12-19T05:22:36+00:00"
+    "XnjeCMYTBwQ": "2026-12-19T05:22:36+00:00",
+    "mqRVoEJYQu8": "2026-12-19T05:27:41+00:00",
+    "PYf6yVuFtyo": "2026-12-19T05:46:16+00:00",
+    "s9IWk720VmM": "2026-12-19T06:54:32+00:00"
   }
 }
