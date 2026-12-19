@@ -3,10 +3,10 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-19T05:56:03Z"
+      "sampai": "2026-12-19T07:08:26Z"
     },
-    "ringkasan": "1 VOD baru dari T2F JELLY95.",
-    "diperbarui": "2026-12-19T05:44:03Z",
+    "ringkasan": "Cek 26 streamer, belum ada VOD baru.",
+    "diperbarui": "2026-12-19T06:56:26Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -18,7 +18,7 @@
     ],
     "mendesak": [
       "Windah Basudara: HTTP Error 503: Service Unavailable",
-      "Kai Cenat: HTTP Error 503: Service Unavailable",
+      "IShowSpeed: HTTP Error 503: Service Unavailable",
       "RayAsianBoy: HTTP Error 503: Service Unavailable"
     ]
   },
