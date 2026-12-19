@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "Dds-n6tFO7Q",
-      "streamer": "DeanKT",
-      "judul": "AKU PEMBALAP TERBAIK DI VICE CITY.. GTA 6",
-      "url": "https://www.youtube.com/watch?v=Dds-n6tFO7Q",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-19T14:00:16+00:00",
-      "ditemukan": "2026-12-19T14:41:15Z",
-      "status": "baru"
-    },
-    {
       "id": "3RK_pDNHn7M",
       "streamer": "FEBY KURNIAWAN",
       "judul": "jalan - jalan di jalur extreme",
@@ -343,6 +332,17 @@
       "bahasa": null,
       "terbit": "2026-12-19T15:30:51+00:00",
       "ditemukan": "2026-12-19T15:41:08Z",
+      "status": "baru"
+    },
+    {
+      "id": "auHFHHn8q6M",
+      "streamer": "MPL Indonesia",
+      "judul": "[ID] M8 Wild Card Hari ke 3 | Match 2: FUT VS TEC | GAME 5",
+      "url": "https://www.youtube.com/watch?v=auHFHHn8q6M",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-19T15:44:36+00:00",
+      "ditemukan": "2026-12-19T16:44:49Z",
       "status": "baru"
     },
     {
@@ -930,8 +930,6 @@
     }
   ],
   "terlihat": {
-    "ejgx3B-15Vg": "2026-12-12T07:19:39+00:00",
-    "YCfmYLW3zoQ": "2026-12-12T08:08:53+00:00",
     "gEvEtyqj5e0": "2026-12-12T08:18:05+00:00",
     "x81HN6VmA2w": "2026-12-12T08:31:57+00:00",
     "Xd0zFG9xmYQ": "2026-12-12T08:36:52+00:00",
@@ -1329,6 +1327,8 @@
     "aj93zwiOUEc": "2026-12-19T15:04:03+00:00",
     "kisTuo9B5V4": "2026-12-19T15:09:56+00:00",
     "98pEOPmDUIA": "2026-12-19T15:20:33+00:00",
-    "BvE68kmGZsM": "2026-12-19T15:30:51+00:00"
+    "BvE68kmGZsM": "2026-12-19T15:30:51+00:00",
+    "auHFHHn8q6M": "2026-12-19T15:44:36+00:00",
+    "zMWlilANaxk": "2026-12-19T16:27:10+00:00"
   }
 }
