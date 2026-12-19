@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "wMIXhOlGkGU",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=wMIXhOlGkGU",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-18T17:45:25+00:00",
-      "ditemukan": "2026-12-18T18:55:23Z",
-      "status": "baru"
-    },
-    {
       "id": "SwWZrVDzA_Q",
       "streamer": "Agent 00",
       "judul": "The Internet Isn't Real Anymore..",
@@ -343,6 +332,17 @@
       "bahasa": "id",
       "terbit": "2026-12-18T23:56:55+00:00",
       "ditemukan": "2026-12-19T01:03:26Z",
+      "status": "baru"
+    },
+    {
+      "id": "HkKfiSc6eFY",
+      "streamer": "Rakai",
+      "judul": "Rakai & Tylil Finally REUNITE 😂🔥!",
+      "url": "https://www.youtube.com/watch?v=HkKfiSc6eFY",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-19T01:26:56+00:00",
+      "ditemukan": "2026-12-19T01:58:11Z",
       "status": "baru"
     },
     {
@@ -930,9 +930,6 @@
     }
   ],
   "terlihat": {
-    "psF4pveajSI": "2026-12-11T06:23:36+00:00",
-    "lqNJ0t2gwgY": "2026-12-11T06:28:57+00:00",
-    "DEELI-o78XI": "2026-12-11T06:44:53+00:00",
     "8zwZJU0JewI": "2026-12-11T07:18:18+00:00",
     "rGAhS42KRjk": "2026-12-11T07:51:50+00:00",
     "LPsX1ETY2zA": "2026-12-11T08:20:16+00:00",
@@ -989,6 +986,7 @@
     "xTBW50s9SxM": "2026-12-12T09:13:21+00:00",
     "PeCuGv91yaw": "2026-12-12T09:32:41+00:00",
     "voOPilXadrU": "2026-12-12T10:00:10+00:00",
+    "lKowgSsx8PY": "2026-12-12T10:34:34+00:00",
     "WX0_3LaNUKg": "2026-12-12T10:45:07+00:00",
     "WfRTN9S3iFY": "2026-12-12T10:58:57+00:00",
     "ppgBWtHa7NU": "2026-12-12T12:37:56+00:00",
@@ -1207,6 +1205,7 @@
     "kB1QRvc7Hkg": "2026-12-17T07:37:05+00:00",
     "RDlt4Nij6ic": "2026-12-17T07:53:37+00:00",
     "DeuBT3v8Ej4": "2026-12-17T09:04:11+00:00",
+    "j3Tso8Ksjdg": "2026-12-17T09:16:59+00:00",
     "TTpoOiDZ3IA": "2026-12-17T09:40:50+00:00",
     "zYtVNFVC54c": "2026-12-17T11:00:09+00:00",
     "5-q9oBr2Cvo": "2026-12-17T11:00:22+00:00",
@@ -1329,6 +1328,7 @@
     "68YcCfpMeBw": "2026-12-18T23:56:55+00:00",
     "rwJ2WAbRgU0": "2026-12-19T00:00:15+00:00",
     "SaaOLBxg5ro": "2026-12-19T00:30:39+00:00",
-    "rNL9tthrCkY": "2026-12-19T00:38:03+00:00"
+    "rNL9tthrCkY": "2026-12-19T00:38:03+00:00",
+    "HkKfiSc6eFY": "2026-12-19T01:26:56+00:00"
   }
 }
