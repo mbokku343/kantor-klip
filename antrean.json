@@ -269,39 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "QkFXP6K9KLM",
-      "streamer": "Agent 00",
-      "judul": "The Government Actually Did This To People..",
-      "url": "https://www.youtube.com/watch?v=QkFXP6K9KLM",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-19T17:12:37+00:00",
-      "ditemukan": "2026-12-19T17:37:36Z",
-      "status": "baru"
-    },
-    {
-      "id": "nxe_vR1FGVI",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=nxe_vR1FGVI",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-19T17:54:05+00:00",
-      "ditemukan": "2026-12-19T18:47:45Z",
-      "status": "baru"
-    },
-    {
-      "id": "alrvPozK4tM",
-      "streamer": "TheBurntPeanut",
-      "judul": "Peanut Is A MASTER Of DECEPTION! | Goose Goose Duck",
-      "url": "https://www.youtube.com/watch?v=alrvPozK4tM",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-19T18:00:22+00:00",
-      "ditemukan": "2026-12-19T18:47:46Z",
-      "status": "baru"
-    },
-    {
       "id": "SW7ltYpoeso",
       "streamer": "TheBurntPeanut",
       "judul": "🔴LIVE | NEW Party Game Night | Never Played Before Games Only | Gimmick X John X Winnie | #BUNGULATE",
@@ -928,13 +895,45 @@
       "ditemukan": "2026-12-20T01:52:05Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "2h8521KurmE",
+      "streamer": "Windah Basudara",
+      "judul": "AKU MENCOBA GAME BOCIL KEMATIAN DI AKHIR TAHUN....  Stumble Gusy",
+      "url": "https://www.youtube.com/watch?v=2h8521KurmE",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-20T02:46:08+00:00",
+      "ditemukan": "2026-12-20T03:48:59Z",
+      "status": "baru",
+      "prioritas": true
+    },
+    {
+      "id": "HGxBor8Fi4o",
+      "streamer": "Windah Basudara",
+      "judul": "AKU HARUS MEMBEDAKAN MANUSIA DAN HANTU DI LIFT INI.... The Last Elevator",
+      "url": "https://www.youtube.com/watch?v=HGxBor8Fi4o",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-20T02:47:20+00:00",
+      "ditemukan": "2026-12-20T03:48:59Z",
+      "status": "baru",
+      "prioritas": true
+    },
+    {
+      "id": "TgDzwnU1nSA",
+      "streamer": "Windah Basudara",
+      "judul": "game horor indo serem",
+      "url": "https://www.youtube.com/watch?v=TgDzwnU1nSA",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-20T02:48:40+00:00",
+      "ditemukan": "2026-12-20T03:48:59Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "rODAtJnYGuI": "2026-12-12T16:00:27+00:00",
-    "cBwhyGL6Q_g": "2026-12-12T17:48:59+00:00",
-    "wUGx_jfuc90": "2026-12-12T17:53:38+00:00",
-    "U1SwVG78jOg": "2026-12-12T18:12:25+00:00",
     "XuBSSMQ0j1A": "2026-12-12T19:17:21+00:00",
     "o7RZhs3tSPo": "2026-12-12T20:03:26+00:00",
     "uhZpnBcCRZc": "2026-12-12T20:11:55+00:00",
@@ -1329,7 +1328,11 @@
     "Aas2RIbDB_s": "2026-12-20T00:48:48+00:00",
     "kNiduD98Iz8": "2026-12-20T01:10:46+00:00",
     "JOvXLnfMWfs": "2026-12-20T02:45:19+00:00",
+    "2h8521KurmE": "2026-12-20T02:46:08+00:00",
+    "HGxBor8Fi4o": "2026-12-20T02:47:20+00:00",
     "ioB_aikQqo0": "2026-12-20T02:47:30+00:00",
-    "DsrMnCCp3jQ": "2026-12-20T02:47:33+00:00"
+    "DsrMnCCp3jQ": "2026-12-20T02:47:33+00:00",
+    "TgDzwnU1nSA": "2026-12-20T02:48:40+00:00",
+    "-rThigwWA-k": "2026-12-20T03:41:46+00:00"
   }
 }
