@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "K0jwZ3hlM7k",
-      "streamer": "FEBY KURNIAWAN",
-      "judul": "jalan - jalan di jalur extreme",
-      "url": "https://www.youtube.com/watch?v=K0jwZ3hlM7k",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-20T17:08:30+00:00",
-      "ditemukan": "2026-12-20T17:55:18Z",
-      "status": "baru"
-    },
-    {
       "id": "pRUkmy0QqCE",
       "streamer": "Agent 00",
       "judul": "Places on Earth That Shouldn't Exist..",
@@ -288,6 +277,17 @@
       "bahasa": "en",
       "terbit": "2026-12-20T17:39:45+00:00",
       "ditemukan": "2026-12-20T17:55:17Z",
+      "status": "baru"
+    },
+    {
+      "id": "l3YcJs12C04",
+      "streamer": "TheBurntPeanut",
+      "judul": "Accused of Cheating After This...",
+      "url": "https://www.youtube.com/watch?v=l3YcJs12C04",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-20T18:00:23+00:00",
+      "ditemukan": "2026-12-20T18:55:09Z",
       "status": "baru"
     },
     {
@@ -935,8 +935,6 @@
     }
   ],
   "terlihat": {
-    "13prA6opG8o": "2026-12-13T20:20:50+00:00",
-    "L85gsoSElsg": "2026-12-13T20:21:07+00:00",
     "u3h9LiCGwZA": "2026-12-13T20:21:30+00:00",
     "WcQMXE3WuBE": "2026-12-13T20:22:06+00:00",
     "ttI_eCMklik": "2026-12-13T20:22:23+00:00",
@@ -1334,6 +1332,8 @@
     "1riPFKHLjCE": "2026-12-20T16:00:29+00:00",
     "zTUdDzwWT7c": "2026-12-20T17:00:19+00:00",
     "K0jwZ3hlM7k": "2026-12-20T17:08:30+00:00",
-    "pRUkmy0QqCE": "2026-12-20T17:39:45+00:00"
+    "pRUkmy0QqCE": "2026-12-20T17:39:45+00:00",
+    "l3YcJs12C04": "2026-12-20T18:00:23+00:00",
+    "tJEUur9aTZw": "2026-12-20T18:26:32+00:00"
   }
 }
