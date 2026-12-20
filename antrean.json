@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "aj93zwiOUEc",
-      "streamer": "MPL Indonesia",
-      "judul": "M2 G3 FUT VS TEC",
-      "url": "https://www.youtube.com/watch?v=aj93zwiOUEc",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-19T15:04:03+00:00",
-      "ditemukan": "2026-12-19T15:41:13Z",
-      "status": "baru"
-    },
-    {
-      "id": "98pEOPmDUIA",
-      "streamer": "MPL Indonesia",
-      "judul": "[ID] M8 Wild Card Hari ke 3 | Match 2: FUT VS TEC | GAME 4",
-      "url": "https://www.youtube.com/watch?v=98pEOPmDUIA",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-19T15:20:33+00:00",
-      "ditemukan": "2026-12-19T15:41:13Z",
-      "status": "baru"
-    },
-    {
       "id": "BvE68kmGZsM",
       "streamer": "Slebew Gaming",
       "judul": "LIVE KERUMAH SAKIT DI GTA 6",
@@ -343,6 +321,28 @@
       "bahasa": "en",
       "terbit": "2026-12-19T18:00:22+00:00",
       "ditemukan": "2026-12-19T18:47:46Z",
+      "status": "baru"
+    },
+    {
+      "id": "SW7ltYpoeso",
+      "streamer": "TheBurntPeanut",
+      "judul": "🔴LIVE | NEW Party Game Night | Never Played Before Games Only | Gimmick X John X Winnie | #BUNGULATE",
+      "url": "https://www.youtube.com/watch?v=SW7ltYpoeso",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-20T00:01:26+00:00",
+      "ditemukan": "2026-12-20T01:01:50Z",
+      "status": "baru"
+    },
+    {
+      "id": "Aas2RIbDB_s",
+      "streamer": "Agent 00",
+      "judul": "AMP 7 DAYS + I HIRED A THERAPIST FOR AMP",
+      "url": "https://www.youtube.com/watch?v=Aas2RIbDB_s",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-20T00:48:48+00:00",
+      "ditemukan": "2026-12-20T01:01:49Z",
       "status": "baru"
     },
     {
@@ -930,8 +930,6 @@
     }
   ],
   "terlihat": {
-    "ppgBWtHa7NU": "2026-12-12T12:37:56+00:00",
-    "K5_2nI3iExg": "2026-12-12T13:00:05+00:00",
     "uu2tQr1UE38": "2026-12-12T13:03:24+00:00",
     "Mr9Iz06JjW0": "2026-12-12T13:48:29+00:00",
     "maMvl211mow": "2026-12-12T13:54:48+00:00",
@@ -1329,6 +1327,8 @@
     "P1RKqZ-wwsg": "2026-12-19T19:45:55+00:00",
     "_881t6diYTk": "2026-12-19T21:00:05+00:00",
     "H_GPmyeYtVg": "2026-12-19T22:00:13+00:00",
-    "tST3jt0fV44": "2026-12-19T23:00:10+00:00"
+    "tST3jt0fV44": "2026-12-19T23:00:10+00:00",
+    "SW7ltYpoeso": "2026-12-20T00:01:26+00:00",
+    "Aas2RIbDB_s": "2026-12-20T00:48:48+00:00"
   }
 }
