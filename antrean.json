@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "SW7ltYpoeso",
-      "streamer": "TheBurntPeanut",
-      "judul": "🔴LIVE | NEW Party Game Night | Never Played Before Games Only | Gimmick X John X Winnie | #BUNGULATE",
-      "url": "https://www.youtube.com/watch?v=SW7ltYpoeso",
-      "format": "gaming916",
-      "bahasa": "en",
-      "terbit": "2026-12-20T00:01:26+00:00",
-      "ditemukan": "2026-12-20T01:01:50Z",
-      "status": "baru"
-    },
-    {
       "id": "Jsv13fsK2Sk",
       "streamer": "Agent 00",
       "judul": "AMP 7 DAYS + BUILDING LIFE SIZE GINGERBREAD HOUSE",
@@ -299,6 +288,17 @@
       "bahasa": "en",
       "terbit": "2026-12-20T00:48:48+00:00",
       "ditemukan": "2026-12-20T01:01:49Z",
+      "status": "baru"
+    },
+    {
+      "id": "eIi4aq5Fju0",
+      "streamer": "Agent 00",
+      "judul": "AMP 7 DAYS + CHRISTMAS COOKING",
+      "url": "https://www.youtube.com/watch?v=eIi4aq5Fju0",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-20T07:42:34+00:00",
+      "ditemukan": "2026-12-20T07:55:16Z",
       "status": "baru"
     },
     {
@@ -934,7 +934,6 @@
     }
   ],
   "terlihat": {
-    "XuBSSMQ0j1A": "2026-12-12T19:17:21+00:00",
     "o7RZhs3tSPo": "2026-12-12T20:03:26+00:00",
     "uhZpnBcCRZc": "2026-12-12T20:11:55+00:00",
     "Z-zmFoMQih0": "2026-12-12T20:22:12+00:00",
@@ -1333,6 +1332,7 @@
     "ioB_aikQqo0": "2026-12-20T02:47:30+00:00",
     "DsrMnCCp3jQ": "2026-12-20T02:47:33+00:00",
     "TgDzwnU1nSA": "2026-12-20T02:48:40+00:00",
-    "-rThigwWA-k": "2026-12-20T03:41:46+00:00"
+    "-rThigwWA-k": "2026-12-20T03:41:46+00:00",
+    "eIi4aq5Fju0": "2026-12-20T07:42:34+00:00"
   }
 }
