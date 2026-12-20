@@ -3,10 +3,10 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-20T08:07:17Z"
+      "sampai": "2026-12-20T09:02:45Z"
     },
-    "ringkasan": "1 VOD baru dari Agent 00.",
-    "diperbarui": "2026-12-20T07:55:17Z",
+    "ringkasan": "11 VOD baru dari Antarixa, Dunia Hana Blox, Fanum, IShowSpeed, Kai Cenat, MPL Indonesia.",
+    "diperbarui": "2026-12-20T08:50:45Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -15,11 +15,6 @@
     ],
     "menunggu": [
       "40 VOD menunggu: buka Colab → Kerjakan antrean"
-    ],
-    "mendesak": [
-      "Windah Basudara: HTTP Error 503: Service Unavailable",
-      "IShowSpeed: HTTP Error 503: Service Unavailable",
-      "Kai Cenat: HTTP Error 503: Service Unavailable"
     ]
   },
   "klip": {
