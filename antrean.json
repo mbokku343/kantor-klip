@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "0H0_sa18zgQ",
-      "streamer": "Dunia Hana Blox",
-      "judul": "🔴 LIVE Mabar Roblox! Yuk Join 🎮 | Dunia Hana Blox",
-      "url": "https://www.youtube.com/watch?v=0H0_sa18zgQ",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-20T13:22:21+00:00",
-      "ditemukan": "2026-12-20T13:58:30Z",
-      "status": "baru"
-    },
-    {
       "id": "M7cuOTgDxWU",
       "streamer": "Slebew Gaming",
       "judul": "LIVE KIM TEHYUNG MAIN GTA ROLEPLAY",
@@ -288,6 +277,17 @@
       "bahasa": null,
       "terbit": "2026-12-20T13:35:11+00:00",
       "ditemukan": "2026-12-20T13:58:26Z",
+      "status": "baru"
+    },
+    {
+      "id": "SDFV60F9GD4",
+      "streamer": "RayAsianBoy",
+      "judul": "RAY VS 10 HOOPERS! 🏀",
+      "url": "https://www.youtube.com/watch?v=SDFV60F9GD4",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-20T14:00:28+00:00",
+      "ditemukan": "2026-12-20T14:54:18Z",
       "status": "baru"
     },
     {
@@ -935,8 +935,6 @@
     }
   ],
   "terlihat": {
-    "a-_5udKpb7I": "2026-12-13T18:25:54+00:00",
-    "rpOa68x1fVo": "2026-12-13T18:33:47+00:00",
     "-SpZLNF4YBs": "2026-12-13T18:53:42+00:00",
     "EB5W4Jt1PQo": "2026-12-13T19:00:07+00:00",
     "N5__pB8q6bM": "2026-12-13T20:15:21+00:00",
@@ -1010,6 +1008,7 @@
     "6vZlL1MxrGc": "2026-12-15T08:56:27+00:00",
     "wbHKdnsI0B4": "2026-12-15T08:57:14+00:00",
     "qZqY-IYh8Co": "2026-12-15T09:29:25+00:00",
+    "XaAFBv16zcM": "2026-12-15T09:43:50+00:00",
     "jgPIM3PtLgU": "2026-12-15T11:00:23+00:00",
     "qzkIJXUjzWQ": "2026-12-15T11:30:44+00:00",
     "aNbP4zPaQ3A": "2026-12-15T11:54:28+00:00",
@@ -1334,6 +1333,7 @@
     "6Z1hJ8NBFj4": "2026-12-20T13:20:01+00:00",
     "0H0_sa18zgQ": "2026-12-20T13:22:21+00:00",
     "8yTwsQ5MbK4": "2026-12-20T13:27:24+00:00",
-    "M7cuOTgDxWU": "2026-12-20T13:35:11+00:00"
+    "M7cuOTgDxWU": "2026-12-20T13:35:11+00:00",
+    "SDFV60F9GD4": "2026-12-20T14:00:28+00:00"
   }
 }
