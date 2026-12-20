@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "BvE68kmGZsM",
-      "streamer": "Slebew Gaming",
-      "judul": "LIVE KERUMAH SAKIT DI GTA 6",
-      "url": "https://www.youtube.com/watch?v=BvE68kmGZsM",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-19T15:30:51+00:00",
-      "ditemukan": "2026-12-19T15:41:08Z",
-      "status": "baru"
-    },
-    {
-      "id": "auHFHHn8q6M",
-      "streamer": "MPL Indonesia",
-      "judul": "[ID] M8 Wild Card Hari ke 3 | Match 2: FUT VS TEC | GAME 5",
-      "url": "https://www.youtube.com/watch?v=auHFHHn8q6M",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-19T15:44:36+00:00",
-      "ditemukan": "2026-12-19T16:44:49Z",
-      "status": "baru"
-    },
-    {
       "id": "QkFXP6K9KLM",
       "streamer": "Agent 00",
       "judul": "The Government Actually Did This To People..",
@@ -332,6 +310,17 @@
       "bahasa": "en",
       "terbit": "2026-12-20T00:01:26+00:00",
       "ditemukan": "2026-12-20T01:01:50Z",
+      "status": "baru"
+    },
+    {
+      "id": "Jsv13fsK2Sk",
+      "streamer": "Agent 00",
+      "judul": "AMP 7 DAYS + BUILDING LIFE SIZE GINGERBREAD HOUSE",
+      "url": "https://www.youtube.com/watch?v=Jsv13fsK2Sk",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-20T00:45:05+00:00",
+      "ditemukan": "2026-12-20T01:52:06Z",
       "status": "baru"
     },
     {
@@ -927,12 +916,21 @@
       "ditemukan": "2026-12-19T01:03:25Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "kNiduD98Iz8",
+      "streamer": "Windah Basudara",
+      "judul": "AKU DAN VIEWER DI KEJAR CACING WINDAH MENGERIKAN.... Panjat Menara Windah yang Menakutkan",
+      "url": "https://www.youtube.com/watch?v=kNiduD98Iz8",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-20T01:10:46+00:00",
+      "ditemukan": "2026-12-20T01:52:05Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "uu2tQr1UE38": "2026-12-12T13:03:24+00:00",
-    "Mr9Iz06JjW0": "2026-12-12T13:48:29+00:00",
-    "maMvl211mow": "2026-12-12T13:54:48+00:00",
     "he9tjx0oxs0": "2026-12-12T14:00:19+00:00",
     "SxcySJl5EJY": "2026-12-12T15:00:14+00:00",
     "x81HN6VmA2w": "2026-12-12T15:01:33+00:00",
@@ -1273,6 +1271,7 @@
     "SaaOLBxg5ro": "2026-12-19T00:30:39+00:00",
     "rNL9tthrCkY": "2026-12-19T00:38:03+00:00",
     "HkKfiSc6eFY": "2026-12-19T01:26:56+00:00",
+    "PBW3LcXqLrE": "2026-12-19T01:55:20+00:00",
     "9_pMyh1PgxI": "2026-12-19T02:07:16+00:00",
     "blKCAkZcEHg": "2026-12-19T02:31:46+00:00",
     "SvUy6AyCLIc": "2026-12-19T02:33:47+00:00",
@@ -1329,6 +1328,8 @@
     "H_GPmyeYtVg": "2026-12-19T22:00:13+00:00",
     "tST3jt0fV44": "2026-12-19T23:00:10+00:00",
     "SW7ltYpoeso": "2026-12-20T00:01:26+00:00",
-    "Aas2RIbDB_s": "2026-12-20T00:48:48+00:00"
+    "Jsv13fsK2Sk": "2026-12-20T00:45:05+00:00",
+    "Aas2RIbDB_s": "2026-12-20T00:48:48+00:00",
+    "kNiduD98Iz8": "2026-12-20T01:10:46+00:00"
   }
 }
