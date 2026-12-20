@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "8ZKJPFfmvsM",
-      "streamer": "MPL Indonesia",
-      "judul": "[ID] M8 Wild Card Hari ke 4 | Match 1: SGP VS FUT | GAME 3",
-      "url": "https://www.youtube.com/watch?v=8ZKJPFfmvsM",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-20T10:13:25+00:00",
-      "ditemukan": "2026-12-20T10:41:18Z",
-      "status": "baru"
-    },
-    {
       "id": "n-N8GDvClKc",
       "streamer": "Andra ST",
       "judul": "NEKAT NABRAK LIVE OBBYPHY PAKE AKUN EDITOR! DEFINISI TENGIL TAPI JAGO BANGET NIH BANG OBBYPHY😱",
@@ -288,6 +277,17 @@
       "bahasa": "id",
       "terbit": "2026-12-20T10:30:38+00:00",
       "ditemukan": "2026-12-20T10:41:16Z",
+      "status": "baru"
+    },
+    {
+      "id": "0Y9f2FGrY9U",
+      "streamer": "Slebew Gaming",
+      "judul": "NYAMAR JADI POLISI MASUK PENJARA DI GTA 6",
+      "url": "https://www.youtube.com/watch?v=0Y9f2FGrY9U",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-20T11:20:36+00:00",
+      "ditemukan": "2026-12-20T11:40:20Z",
       "status": "baru"
     },
     {
@@ -935,11 +935,6 @@
     }
   ],
   "terlihat": {
-    "w6vczBAlwiU": "2026-12-13T08:44:52+00:00",
-    "fMTmr_QUiAk": "2026-12-13T08:48:58+00:00",
-    "3SLdN9LXxF0": "2026-12-13T09:06:52+00:00",
-    "P_F1LkANiCw": "2026-12-13T09:29:09+00:00",
-    "XKsyUKM1NAg": "2026-12-13T09:38:37+00:00",
     "uu2tQr1UE38": "2026-12-13T09:44:45+00:00",
     "zDizBJtgTSg": "2026-12-13T11:00:28+00:00",
     "57Uai4q09cs": "2026-12-13T11:59:05+00:00",
@@ -948,6 +943,7 @@
     "kUR_LqVDmmw": "2026-12-13T12:39:46+00:00",
     "XaAFBv16zcM": "2026-12-13T12:54:59+00:00",
     "jojxY6VGixI": "2026-12-13T13:15:28+00:00",
+    "VV4C9ySqhWE": "2026-12-13T13:48:45+00:00",
     "Pln4K3AkYJU": "2026-12-13T14:00:13+00:00",
     "Kas20VwOSkw": "2026-12-13T16:00:11+00:00",
     "bR0eP0IW-sI": "2026-12-13T16:28:41+00:00",
@@ -1334,6 +1330,10 @@
     "GkXBosyvR9o": "2026-12-20T10:00:23+00:00",
     "8ZKJPFfmvsM": "2026-12-20T10:13:25+00:00",
     "uBcJq2_UFXY": "2026-12-20T10:20:25+00:00",
-    "n-N8GDvClKc": "2026-12-20T10:30:38+00:00"
+    "n-N8GDvClKc": "2026-12-20T10:30:38+00:00",
+    "mlgALvWdnq0": "2026-12-20T10:55:16+00:00",
+    "Udnn393oBI8": "2026-12-20T10:58:00+00:00",
+    "2GLm8VKioY0": "2026-12-20T11:00:29+00:00",
+    "0Y9f2FGrY9U": "2026-12-20T11:20:36+00:00"
   }
 }
