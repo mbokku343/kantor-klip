@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "M7cuOTgDxWU",
-      "streamer": "Slebew Gaming",
-      "judul": "LIVE KIM TEHYUNG MAIN GTA ROLEPLAY",
-      "url": "https://www.youtube.com/watch?v=M7cuOTgDxWU",
-      "format": "gaming916",
-      "bahasa": null,
-      "terbit": "2026-12-20T13:35:11+00:00",
-      "ditemukan": "2026-12-20T13:58:26Z",
-      "status": "baru"
-    },
-    {
       "id": "SDFV60F9GD4",
       "streamer": "RayAsianBoy",
       "judul": "RAY VS 10 HOOPERS! 🏀",
@@ -288,6 +277,17 @@
       "bahasa": "en",
       "terbit": "2026-12-20T14:00:28+00:00",
       "ditemukan": "2026-12-20T14:54:18Z",
+      "status": "baru"
+    },
+    {
+      "id": "bMlpjfQoJ90",
+      "streamer": "Luthfi Halimawan",
+      "judul": "MINGGU MALAM BARENG AXEL",
+      "url": "https://www.youtube.com/watch?v=bMlpjfQoJ90",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-20T14:52:02+00:00",
+      "ditemukan": "2026-12-20T15:44:41Z",
       "status": "baru"
     },
     {
@@ -935,8 +935,6 @@
     }
   ],
   "terlihat": {
-    "-SpZLNF4YBs": "2026-12-13T18:53:42+00:00",
-    "EB5W4Jt1PQo": "2026-12-13T19:00:07+00:00",
     "N5__pB8q6bM": "2026-12-13T20:15:21+00:00",
     "F7lArT8DqkA": "2026-12-13T20:16:25+00:00",
     "Z4RUxeeZgs0": "2026-12-13T20:16:46+00:00",
@@ -1226,6 +1224,7 @@
     "rwJ2WAbRgU0": "2026-12-19T00:00:15+00:00",
     "SaaOLBxg5ro": "2026-12-19T00:30:39+00:00",
     "rNL9tthrCkY": "2026-12-19T00:38:03+00:00",
+    "lddjvTlnqns": "2026-12-19T01:03:50+00:00",
     "HkKfiSc6eFY": "2026-12-19T01:26:56+00:00",
     "PBW3LcXqLrE": "2026-12-19T01:55:20+00:00",
     "9_pMyh1PgxI": "2026-12-19T02:07:16+00:00",
@@ -1334,6 +1333,7 @@
     "0H0_sa18zgQ": "2026-12-20T13:22:21+00:00",
     "8yTwsQ5MbK4": "2026-12-20T13:27:24+00:00",
     "M7cuOTgDxWU": "2026-12-20T13:35:11+00:00",
-    "SDFV60F9GD4": "2026-12-20T14:00:28+00:00"
+    "SDFV60F9GD4": "2026-12-20T14:00:28+00:00",
+    "bMlpjfQoJ90": "2026-12-20T14:52:02+00:00"
   }
 }
