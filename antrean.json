@@ -269,28 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "eIi4aq5Fju0",
-      "streamer": "Agent 00",
-      "judul": "AMP 7 DAYS + CHRISTMAS COOKING",
-      "url": "https://www.youtube.com/watch?v=eIi4aq5Fju0",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-20T07:42:34+00:00",
-      "ditemukan": "2026-12-20T07:55:16Z",
-      "status": "baru"
-    },
-    {
-      "id": "Q27bpN9ZRWI",
-      "streamer": "Antarixa",
-      "judul": "MABAR MALAM SAMA OPAH - MALAM SAMA OPAH",
-      "url": "https://www.youtube.com/watch?v=Q27bpN9ZRWI",
-      "format": "gaming916",
-      "bahasa": "id",
-      "terbit": "2026-12-20T07:42:56+00:00",
-      "ditemukan": "2026-12-20T08:50:45Z",
-      "status": "baru"
-    },
-    {
       "id": "kYdirDsPQ88",
       "streamer": "Dunia Hana Blox",
       "judul": "🔴 LIVE Mabar Roblox! Yuk Join 🎮 | Dunia Hana Blox",
@@ -299,6 +277,17 @@
       "bahasa": "id",
       "terbit": "2026-12-20T08:16:54+00:00",
       "ditemukan": "2026-12-20T08:50:45Z",
+      "status": "baru"
+    },
+    {
+      "id": "5xN4fYHJxCw",
+      "streamer": "MPL Indonesia",
+      "judul": "[ID] M8 Wild Card Hari ke 4 | Match 1: SGP VS FUT | GAME 1",
+      "url": "https://www.youtube.com/watch?v=5xN4fYHJxCw",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-20T08:58:49+00:00",
+      "ditemukan": "2026-12-20T09:42:54Z",
       "status": "baru"
     },
     {
@@ -931,12 +920,21 @@
       "ditemukan": "2026-12-20T03:48:59Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "fNGgmYTRRPY",
+      "streamer": "Windah Basudara",
+      "judul": "SEHARUSNYA AKU TIDAK DINAS DI KAMPUNG INI.... Kampung Nelayan - Horror",
+      "url": "https://www.youtube.com/watch?v=fNGgmYTRRPY",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-20T09:15:39+00:00",
+      "ditemukan": "2026-12-20T09:42:44Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "ARGOXx-HUw4": "2026-12-13T05:13:07+00:00",
-    "vxiYJO2Qc1M": "2026-12-13T05:30:30+00:00",
-    "dpm48l4wswI": "2026-12-13T06:21:19+00:00",
     "tDymNpxYHdU": "2026-12-13T07:03:08+00:00",
     "oQbDwcRwRcM": "2026-12-13T08:25:37+00:00",
     "_BKTNnY-m9U": "2026-12-13T08:27:41+00:00",
@@ -987,6 +985,7 @@
     "E-s2umUr_pc": "2026-12-14T05:36:41+00:00",
     "80eba8-RhAQ": "2026-12-14T06:19:29+00:00",
     "XpMjG6vdrik": "2026-12-14T06:55:35+00:00",
+    "pji1HqauxuE": "2026-12-14T07:53:39+00:00",
     "F7cHx5ikErA": "2026-12-14T08:03:57+00:00",
     "IS1JfB8gCxw": "2026-12-14T08:33:32+00:00",
     "a2oS4oDdwnE": "2026-12-14T11:00:06+00:00",
@@ -1333,6 +1332,8 @@
     "VnK2QEnDGjw": "2026-12-20T07:41:55+00:00",
     "eIi4aq5Fju0": "2026-12-20T07:42:34+00:00",
     "Q27bpN9ZRWI": "2026-12-20T07:42:56+00:00",
-    "kYdirDsPQ88": "2026-12-20T08:16:54+00:00"
+    "kYdirDsPQ88": "2026-12-20T08:16:54+00:00",
+    "5xN4fYHJxCw": "2026-12-20T08:58:49+00:00",
+    "fNGgmYTRRPY": "2026-12-20T09:15:39+00:00"
   }
 }
