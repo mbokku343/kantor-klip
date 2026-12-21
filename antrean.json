@@ -269,17 +269,6 @@
       "diproses": "2026-12-04T00:14:28Z"
     },
     {
-      "id": "xJyh-YiB4MI",
-      "streamer": "Fanum",
-      "judul": "AMP 🎁 7 DAY OF CHRISTMAS 🎁 DAY 3 🎁",
-      "url": "https://www.youtube.com/watch?v=xJyh-YiB4MI",
-      "format": "face916",
-      "bahasa": "en",
-      "terbit": "2026-12-21T01:40:10+00:00",
-      "ditemukan": "2026-12-21T02:58:18Z",
-      "status": "baru"
-    },
-    {
       "id": "AcC1skz0ECk",
       "streamer": "Ash Kramat",
       "judul": "🔴 [LIVE ROBLOX] Roblox Pagi #roblox #robloxindonesia",
@@ -932,10 +921,21 @@
       "ditemukan": "2026-12-20T09:42:44Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "emY2ijIIvjY",
+      "streamer": "Windah Basudara",
+      "judul": "HARUSNYA AKU TIDAK KE RUMAH MIOOK.... Malam Bersama Miawaug",
+      "url": "https://www.youtube.com/watch?v=emY2ijIIvjY",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-21T03:24:47+00:00",
+      "ditemukan": "2026-12-21T03:59:43Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "HMxXnpcB91E": "2026-12-14T05:00:30+00:00",
     "PzELohSf7Vk": "2026-12-14T05:01:27+00:00",
     "E-s2umUr_pc": "2026-12-14T05:36:41+00:00",
     "80eba8-RhAQ": "2026-12-14T06:19:29+00:00",
@@ -1334,6 +1334,7 @@
     "kkvqF3dDdao": "2026-12-21T01:17:01+00:00",
     "tc-rN8yvRnY": "2026-12-21T01:33:01+00:00",
     "xJyh-YiB4MI": "2026-12-21T01:40:10+00:00",
-    "AcC1skz0ECk": "2026-12-21T02:37:02+00:00"
+    "AcC1skz0ECk": "2026-12-21T02:37:02+00:00",
+    "emY2ijIIvjY": "2026-12-21T03:24:47+00:00"
   }
 }
