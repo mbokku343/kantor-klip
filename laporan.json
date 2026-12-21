@@ -3,10 +3,10 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-21T06:17:03Z"
+      "sampai": "2026-12-21T07:43:25Z"
     },
-    "ringkasan": "2 VOD baru dari Luthfi Halimawan, RayAsianBoy.",
-    "diperbarui": "2026-12-21T06:05:03Z",
+    "ringkasan": "Cek 26 streamer, belum ada VOD baru.",
+    "diperbarui": "2026-12-21T07:31:25Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -19,7 +19,7 @@
     "mendesak": [
       "Windah Basudara: HTTP Error 503: Service Unavailable",
       "Kai Cenat: HTTP Error 503: Service Unavailable",
-      "Slebew Gaming: HTTP Error 503: Service Unavailable"
+      "RayAsianBoy: HTTP Error 503: Service Unavailable"
     ]
   },
   "klip": {
