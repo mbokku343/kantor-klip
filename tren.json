@@ -1,13 +1,13 @@
 {
-  "diperbarui": "2026-12-20T22:58:35Z",
+  "diperbarui": "2026-12-21T22:54:27Z",
   "calon_streamer": [
     {
-      "nama": "MrBeast Gaming",
-      "channel_id": "UCIPPMRA040LQr5QPyJEbmXA",
+      "nama": "Windpress",
+      "channel_id": "UCJsjC6g4pALwInqQIF8SMGQ",
       "jumlah": 1,
-      "views": 22645605,
+      "views": 6345827,
       "kategori": "Gaming",
-      "contoh": "$100 Every Second You Survive 6 Stars",
+      "contoh": "NOT STOPPING TIL WORLD RECORD",
       "streamer": true,
       "ada_live": false,
       "bahasa": "en"
@@ -16,7 +16,7 @@
       "nama": "Dagar",
       "channel_id": "UCEs5MQjXJq27-X2vgdwtYDw",
       "jumlah": 1,
-      "views": 2693098,
+      "views": 3614180,
       "kategori": "Gaming",
       "contoh": "Me Convertí en REY GLITCH para TROLLEAR a Mis Amigos en Minecraft!",
       "streamer": true,
@@ -24,32 +24,21 @@
       "bahasa": "es"
     },
     {
-      "nama": "PaYuDan",
-      "channel_id": "UCUJ0K_e0ac1vBBqss99wudQ",
+      "nama": "Nacho",
+      "channel_id": "UC8EkcHOycB94lHDkbAPSnQA",
       "jumlah": 1,
-      "views": 1471282,
+      "views": 1793314,
       "kategori": "Gaming",
-      "contoh": "100 Hari Minecraft Anomali SIREN HEAD",
+      "contoh": "Me Convertí en DOCTOR DOOM para IMPRESIONAR a MIS AMIGOS en Minecraft",
       "streamer": true,
       "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Fanny Tjandra",
-      "channel_id": "UCM4m4jzE3UG1yQWJQH59gjA",
-      "jumlah": 1,
-      "views": 913781,
-      "kategori": "Gaming",
-      "contoh": "GA KUAT! Game Block Puzzle Paling Seram!",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
+      "bahasa": "es"
     },
     {
       "nama": "modinner",
       "channel_id": "UCecYCrt85AJiDSNT8sXOH7g",
       "jumlah": 1,
-      "views": 849255,
+      "views": 1402340,
       "kategori": "Gaming",
       "contoh": "KITA HARUS MENCARI BOCIL HILANG YANG DICULIK ANOMALI 😱 | ROBLOX HORROR STORIES THE HOB",
       "streamer": true,
@@ -60,7 +49,7 @@
       "nama": "WILJAYSAN 8",
       "channel_id": "UCFmhEOYq4HRvhX_Zl_vB1BA",
       "jumlah": 1,
-      "views": 724187,
+      "views": 1101063,
       "kategori": "Gaming",
       "contoh": "PRANK ORANG RANDOM BROOKHAVEN #PRANK #ROBLOX #BROOKHAVEN",
       "streamer": true,
@@ -71,18 +60,29 @@
       "nama": "R7 Tatsumaki",
       "channel_id": "UCTg0Ue7PAI8ep3_ITQMqQcA",
       "jumlah": 1,
-      "views": 693018,
+      "views": 693688,
       "kategori": "Gaming",
-      "contoh": "RESTREAM GRANDFINAL IESF MEN TIMNAS INDONESIA VS MYANMAR  !! #mlbbidcreator",
+      "contoh": "DETIK-DETIK INDONESIA JUARA !! KEVIN TAUNTING PANAS !! INDONESIA VS MYANMAR MATCH 4 - IESF MLBB 2026",
       "streamer": true,
       "ada_live": false,
       "bahasa": "zx"
     },
     {
+      "nama": "Minay",
+      "channel_id": "UCQKPAz3VuthCxKRQvoK9JpA",
+      "jumlah": 1,
+      "views": 688069,
+      "kategori": "Gaming",
+      "contoh": "Mabar Tower Yuk Gaes | ROBLOX",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
       "nama": "IESF - International Esports Federation",
       "channel_id": "UCseCqUUcJueSSEF37456gdw",
       "jumlah": 1,
-      "views": 597556,
+      "views": 631861,
       "kategori": "Gaming",
       "contoh": "MLBB | GRAND FINAL | WEC26 BANTEN | DAY 6",
       "streamer": true,
@@ -95,51 +95,18 @@
       "nama": "Tenderwick",
       "channel_id": "UCB6PjH3tWoodWDtTvp_iMPg",
       "jumlah": 2,
-      "views": 90952125,
+      "views": 95318498,
       "kategori": "Hiburan",
-      "contoh": "The TV went off and she started packing ✌️🧳 #parenting #relatable #siblings",
+      "contoh": "The TV went off and the suitcase came out ✌️🧳 #momlife #parenting #toddler",
       "streamer": false,
       "ada_live": false,
       "bahasa": "en"
-    },
-    {
-      "nama": "Ranvock",
-      "channel_id": "UCp04R25SOXZBQ4DDRMpDGLA",
-      "jumlah": 2,
-      "views": 71157512,
-      "kategori": "Hiburan",
-      "contoh": "Budi vs Mama! Tantangan Mencari 6 Kunci! 😱😱 #shorts #videolucu #comedy #funny #ngakak #ranvock",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "en"
-    },
-    {
-      "nama": "Abil Fatan Key",
-      "channel_id": "UC_ZOTUKElo6eYCGKFYZKvmA",
-      "jumlah": 2,
-      "views": 61491126,
-      "kategori": "Hiburan",
-      "contoh": "KETIKA KEYSHA BIKIN KACAU⁉️",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "عقارات دارسام صنعاء ",
-      "channel_id": "UCLPJRO5Kd9ExIxxxJHx6kug",
-      "jumlah": 2,
-      "views": 48619334,
-      "kategori": "Hiburan",
-      "contoh": "قربنا نوصل .🤩❤️😎",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "ar"
     },
     {
       "nama": "arkaa_s",
       "channel_id": "UCMIrlR1jStPAH-KVQbGUGRA",
       "jumlah": 2,
-      "views": 38920924,
+      "views": 38985514,
       "kategori": "Hiburan",
       "contoh": "Dikira mobil kecil | arkaa_s",
       "streamer": false,
@@ -150,7 +117,7 @@
       "nama": "Della Septiani",
       "channel_id": "UCXp6Lje3TSxwWM4syrH3fEQ",
       "jumlah": 2,
-      "views": 33538680,
+      "views": 34748392,
       "kategori": "Hiburan",
       "contoh": "Kacau bngttt #dellaseptt #comedy #dailyvlog # #funny #viral #viralvideo #trending #prank",
       "streamer": false,
@@ -161,7 +128,7 @@
       "nama": "Teguh Edc",
       "channel_id": "UCGeJXWXXgTl4YLt2hEjG3gA",
       "jumlah": 2,
-      "views": 30854386,
+      "views": 33210328,
       "kategori": "Hiburan",
       "contoh": "Prank Kakek ini jeniusnya bukan main🤣  #shortsviral",
       "streamer": false,
@@ -172,9 +139,42 @@
       "nama": "CeritaDeden",
       "channel_id": "UClwJmZ-WVcpwzPy-4ngLVqw",
       "jumlah": 2,
-      "views": 22337694,
+      "views": 24440976,
       "kategori": "Hiburan",
       "contoh": "Mamah deden baju macan #shorts @SahrulEndut",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Bolt TM Shorts",
+      "channel_id": "UCg7uPyhhqnxZNdzX3w2aieg",
+      "jumlah": 2,
+      "views": 21050698,
+      "kategori": "Hiburan",
+      "contoh": "Metode Belajar Ibu Ini Bikin Ngakak..😂",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Dhot Design",
+      "channel_id": "UCA_fIuIBkjjO5IfK50Iqs7w",
+      "jumlah": 2,
+      "views": 21029950,
+      "kategori": "Hiburan",
+      "contoh": "Terompet Tahun Lama PART 5 - Dhot Design",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Aduin Sini",
+      "channel_id": "UCuuxNmkyhsMfquxe2d0SwKA",
+      "jumlah": 2,
+      "views": 17553239,
+      "kategori": "Hiburan",
+      "contoh": "1000 Pocong vs 1000 Kuntilanak, 3 Ronde! Siapa Menang? 👻 #shorts #animasi",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -183,10 +183,10 @@
   "topik_gaming": [
     "roblox",
     "minecraft",
-    "iesf",
+    "prank",
     "mio",
-    "game",
-    "myanmar"
+    "buat",
+    "warung"
   ],
   "jumlah_video": 152,
   "teratas": [
@@ -198,17 +198,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 132033839
-    },
-    {
-      "id": "_UnuPIqcjfw",
-      "judul": "DON’T CHECK THE SOUND😭😭",
-      "channel": "Pepe Ranker",
-      "channel_id": "UCqFrYLNfuZ8a4ZwkxbxGgNg",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 95219019
+      "views": 166494084
     },
     {
       "id": "wWiybw8l2pc",
@@ -218,17 +208,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 89117896
-    },
-    {
-      "id": "xdhInOriq3U",
-      "judul": "This mama elephant and her baby are so smart! 🤭🤣 #funny #shorts",
-      "channel": "Laughter YMH",
-      "channel_id": "UCwEAR05IkSxap0O7kft1Kog",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 65323387
+      "views": 108264783
     },
     {
       "id": "oRaVfDdhLyw",
@@ -238,17 +218,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 63406962
-    },
-    {
-      "id": "bhXknPeGD7I",
-      "judul": "The TV went off and she started packing ✌️🧳 #parenting #relatable #siblings",
-      "channel": "Tenderwick",
-      "channel_id": "UCB6PjH3tWoodWDtTvp_iMPg",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 54255249
+      "views": 71810008
     },
     {
       "id": "a-IfQdLIESU",
@@ -258,7 +228,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "ar",
-      "views": 53701088
+      "views": 68474262
     },
     {
       "id": "pcKk-mR0Cr0",
@@ -268,27 +238,57 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 52450631
+      "views": 62246371
     },
     {
-      "id": "DSxAH2P2bGc",
-      "judul": "Which outfit sparkles the most? ✨#bybacademy #thanhhuyennguyen #daotaonguoimau #5g",
-      "channel": "BYB Academy",
-      "channel_id": "UC0DHkN8GvXGXRf3SA2PKKcg",
+      "id": "bhXknPeGD7I",
+      "judul": "The TV went off and the suitcase came out ✌️🧳 #momlife #parenting #toddler",
+      "channel": "Tenderwick",
+      "channel_id": "UCB6PjH3tWoodWDtTvp_iMPg",
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 44403133
+      "views": 54857002
     },
     {
       "id": "QAuQv2xu0vs",
-      "judul": "He thought he was being sneaky 💀 #funny #siblings",
+      "judul": "Careful peeker vs. paper ripper 🎁🤫 #bigbrother #christmas #family",
       "channel": "Tenderwick",
       "channel_id": "UCB6PjH3tWoodWDtTvp_iMPg",
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 36696876
+      "views": 40461496
+    },
+    {
+      "id": "NpKtfHwW4u0",
+      "judul": "Budi vs Mama! Tantangan Mencari 6 Kunci! 😱😱 #shorts #videolucu #comedy #funny #ngakak #ranvock",
+      "channel": "Ranvock",
+      "channel_id": "UCp04R25SOXZBQ4DDRMpDGLA",
+      "kategori": "Komedi",
+      "live": false,
+      "bahasa": "en",
+      "views": 38398841
+    },
+    {
+      "id": "xn_onAcoWdk",
+      "judul": "FAIL!🤣😭 - Jasmin and James #blooper #funny #couple #shorts",
+      "channel": "Jasmin and James",
+      "channel_id": "UC5OVPGQqCUm0CCyVzELGITQ",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "en",
+      "views": 35806483
+    },
+    {
+      "id": "xHuuJJHtJeA",
+      "judul": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuacion #historia",
+      "channel": "sjdfld",
+      "channel_id": "UCEILHpKnIBt-j6OIvafzMwA",
+      "kategori": "Komedi",
+      "live": false,
+      "bahasa": "en",
+      "views": 35569095
     }
   ]
 }
