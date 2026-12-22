@@ -390,6 +390,28 @@
       "status": "baru"
     },
     {
+      "id": "rFgVIvI9FWM",
+      "streamer": "Slebew Gaming",
+      "judul": "LIVE MUNJOR MUKA GENJOR",
+      "url": "https://www.youtube.com/watch?v=rFgVIvI9FWM",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-22T16:36:33+00:00",
+      "ditemukan": "2026-12-22T16:57:37Z",
+      "status": "baru"
+    },
+    {
+      "id": "GORZ1R2csxg",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=GORZ1R2csxg",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-22T16:46:36+00:00",
+      "ditemukan": "2026-12-22T16:57:38Z",
+      "status": "baru"
+    },
+    {
       "id": "wJVeWiqMJ-M",
       "streamer": "Windah Basudara",
       "judul": "AKU BUKA PORTAL RAHASIA DAN DAPAT BAJU TOMMY VERCETTI.... GTA 6 GAMEPLAY #10",
@@ -1094,8 +1116,6 @@
     }
   ],
   "terlihat": {
-    "pUvVaJJGNTU": "2026-12-15T22:28:55+00:00",
-    "GvxveSgvK3Q": "2026-12-15T23:08:53+00:00",
     "Ur_1jgWYaHI": "2026-12-15T23:11:00+00:00",
     "Au3530yYQ8g": "2026-12-15T23:12:12+00:00",
     "7KQPX_Wv3bI": "2026-12-16T00:00:29+00:00",
@@ -1493,6 +1513,8 @@
     "J26wZtwZMUI": "2026-12-22T13:30:36+00:00",
     "YLutPrY9fag": "2026-12-22T13:37:57+00:00",
     "NyW3eU391JU": "2026-12-22T14:10:02+00:00",
-    "Jb4LwOsN0JA": "2026-12-22T15:30:21+00:00"
+    "Jb4LwOsN0JA": "2026-12-22T15:30:21+00:00",
+    "rFgVIvI9FWM": "2026-12-22T16:36:33+00:00",
+    "GORZ1R2csxg": "2026-12-22T16:46:36+00:00"
   }
 }
