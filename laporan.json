@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-22T15:09:38Z"
+      "sampai": "2026-12-22T16:07:18Z"
     },
-    "ringkasan": "Cek 26 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-22T14:57:38Z",
+    "ringkasan": "1 VOD baru dari MiawAug.",
+    "diperbarui": "2026-12-22T15:55:18Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "53 VOD"
+        "nilai": "54 VOD"
       }
     ],
     "menunggu": [
-      "53 VOD menunggu: buka Colab → Kerjakan antrean"
+      "54 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
