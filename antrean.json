@@ -357,6 +357,28 @@
       "status": "baru"
     },
     {
+      "id": "YY_urMJ-v-Q",
+      "streamer": "Luthfi Halimawan",
+      "judul": "XXGANK CARI UANG BUAT LIBURAN - SHRED A BILLION",
+      "url": "https://www.youtube.com/watch?v=YY_urMJ-v-Q",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-22T12:55:49+00:00",
+      "ditemukan": "2026-12-22T14:09:34Z",
+      "status": "baru"
+    },
+    {
+      "id": "YLutPrY9fag",
+      "streamer": "Antarixa",
+      "judul": "GAME HOROR INI SERAM BANGET - HOROR STORIES",
+      "url": "https://www.youtube.com/watch?v=YLutPrY9fag",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-22T13:37:57+00:00",
+      "ditemukan": "2026-12-22T14:09:35Z",
+      "status": "baru"
+    },
+    {
       "id": "wJVeWiqMJ-M",
       "streamer": "Windah Basudara",
       "judul": "AKU BUKA PORTAL RAHASIA DAN DAPAT BAJU TOMMY VERCETTI.... GTA 6 GAMEPLAY #10",
@@ -1046,12 +1068,21 @@
       "ditemukan": "2026-12-22T09:55:54Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "J26wZtwZMUI",
+      "streamer": "Windah Basudara",
+      "judul": "AAQ",
+      "url": "https://www.youtube.com/watch?v=J26wZtwZMUI",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-22T13:30:36+00:00",
+      "ditemukan": "2026-12-22T14:09:33Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "YxmYwPWNlFs": "2026-12-15T19:55:11+00:00",
-    "qZqY-IYh8Co": "2026-12-15T20:30:25+00:00",
-    "aNbP4zPaQ3A": "2026-12-15T20:31:50+00:00",
     "eEVfs6EOJKQ": "2026-12-15T20:51:12+00:00",
     "1L1HBMn2nCo": "2026-12-15T21:00:23+00:00",
     "pUvVaJJGNTU": "2026-12-15T22:28:55+00:00",
@@ -1448,6 +1479,9 @@
     "21bZuq6SdQg": "2026-12-22T11:16:58+00:00",
     "4--Qdh4bDi8": "2026-12-22T11:42:27+00:00",
     "S_p0I5U7RvY": "2026-12-22T12:37:10+00:00",
-    "LP5C3xOcsYM": "2026-12-22T12:41:41+00:00"
+    "LP5C3xOcsYM": "2026-12-22T12:41:41+00:00",
+    "YY_urMJ-v-Q": "2026-12-22T12:55:49+00:00",
+    "J26wZtwZMUI": "2026-12-22T13:30:36+00:00",
+    "YLutPrY9fag": "2026-12-22T13:37:57+00:00"
   }
 }
