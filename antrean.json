@@ -313,6 +313,28 @@
       "status": "baru"
     },
     {
+      "id": "21bZuq6SdQg",
+      "streamer": "Nastasia Deline",
+      "judul": "SELAMAT MALAM SEMUANYA",
+      "url": "https://www.youtube.com/watch?v=21bZuq6SdQg",
+      "format": "face916",
+      "bahasa": null,
+      "terbit": "2026-12-22T11:16:58+00:00",
+      "ditemukan": "2026-12-22T11:51:11Z",
+      "status": "baru"
+    },
+    {
+      "id": "4--Qdh4bDi8",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=4--Qdh4bDi8",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-22T11:42:27+00:00",
+      "ditemukan": "2026-12-22T11:51:12Z",
+      "status": "baru"
+    },
+    {
       "id": "wJVeWiqMJ-M",
       "streamer": "Windah Basudara",
       "judul": "AKU BUKA PORTAL RAHASIA DAN DAPAT BAJU TOMMY VERCETTI.... GTA 6 GAMEPLAY #10",
@@ -1005,10 +1027,6 @@
     }
   ],
   "terlihat": {
-    "OWi9017ADd8": "2026-12-15T17:23:11+00:00",
-    "lwBp_joVVwY": "2026-12-15T17:33:35+00:00",
-    "Yp0Rhj_6JnI": "2026-12-15T17:49:51+00:00",
-    "49gERUJaDzc": "2026-12-15T19:00:08+00:00",
     "hGJkDdpsx7g": "2026-12-15T19:00:23+00:00",
     "h-k92HZpiJI": "2026-12-15T19:10:39+00:00",
     "_Q2fnVTG5Jo": "2026-12-15T19:30:43+00:00",
@@ -1053,6 +1071,7 @@
     "DnG3KhFJV60": "2026-12-16T11:38:43+00:00",
     "OCoklHcG7Zo": "2026-12-16T11:45:59+00:00",
     "-97sRyWUIM8": "2026-12-16T12:02:18+00:00",
+    "2VsjapH9yD4": "2026-12-16T12:04:34+00:00",
     "R6gu33DCdHs": "2026-12-16T12:35:27+00:00",
     "2-0Pbs4n5cU": "2026-12-16T12:59:27+00:00",
     "DkhSRXLBvcg": "2026-12-16T13:03:40+00:00",
@@ -1404,6 +1423,9 @@
     "BOkAGNDizMA": "2026-12-22T08:21:29+00:00",
     "_KGHKKBr_RY": "2026-12-22T09:21:02+00:00",
     "KZkFuuOjV7o": "2026-12-22T09:49:20+00:00",
-    "WQ8ou9Rsyj0": "2026-12-22T10:13:40+00:00"
+    "WQ8ou9Rsyj0": "2026-12-22T10:13:40+00:00",
+    "X6VUfl-GoFE": "2026-12-22T11:00:16+00:00",
+    "21bZuq6SdQg": "2026-12-22T11:16:58+00:00",
+    "4--Qdh4bDi8": "2026-12-22T11:42:27+00:00"
   }
 }
