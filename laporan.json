@@ -3,23 +3,23 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-23T05:10:41Z"
+      "sampai": "2026-12-23T06:07:40Z"
     },
-    "ringkasan": "2 VOD baru dari Ade Setiawan, Kai Cenat.",
-    "diperbarui": "2026-12-23T04:58:41Z",
+    "ringkasan": "1 VOD baru dari Kai Cenat.",
+    "diperbarui": "2026-12-23T05:55:40Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "68 VOD"
+        "nilai": "69 VOD"
       }
     ],
     "menunggu": [
-      "68 VOD menunggu: buka Colab → Kerjakan antrean"
+      "69 VOD menunggu: buka Colab → Kerjakan antrean"
     ],
     "mendesak": [
+      "Windah Basudara: HTTP Error 503: Service Unavailable",
       "IShowSpeed: HTTP Error 503: Service Unavailable",
-      "RayAsianBoy: HTTP Error 503: Service Unavailable",
-      "DeanKT: HTTP Error 503: Service Unavailable"
+      "RayAsianBoy: HTTP Error 503: Service Unavailable"
     ]
   },
   "klip": {
