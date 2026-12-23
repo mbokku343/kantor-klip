@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-23T13:17:45Z"
+      "sampai": "2026-12-23T14:19:31Z"
     },
-    "ringkasan": "5 VOD baru dari Ash Kramat, Dunia Hana Blox, FEBY KURNIAWAN, IShowSpeed.",
-    "diperbarui": "2026-12-23T13:05:45Z",
+    "ringkasan": "3 VOD baru dari Antarixa, DeanKT, Luthfi Halimawan.",
+    "diperbarui": "2026-12-23T14:07:31Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "90 VOD"
+        "nilai": "93 VOD"
       }
     ],
     "menunggu": [
-      "90 VOD menunggu: buka Colab → Kerjakan antrean"
+      "93 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
