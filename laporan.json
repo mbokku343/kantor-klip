@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-23T11:06:14Z"
+      "sampai": "2026-12-23T12:02:28Z"
     },
-    "ringkasan": "1 VOD baru dari Windah Basudara.",
-    "diperbarui": "2026-12-23T10:54:14Z",
+    "ringkasan": "3 VOD baru dari MiawAug, Slebew Gaming, Windah Basudara.",
+    "diperbarui": "2026-12-23T11:50:28Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "82 VOD"
+        "nilai": "85 VOD"
       }
     ],
     "menunggu": [
-      "82 VOD menunggu: buka Colab → Kerjakan antrean"
+      "85 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {

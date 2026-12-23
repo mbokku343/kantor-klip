@@ -676,6 +676,28 @@
       "status": "baru"
     },
     {
+      "id": "nj3kHnGMhgA",
+      "streamer": "Slebew Gaming",
+      "judul": "LIVE TELUSURIN SEMUA EASTER EGG GTA 6",
+      "url": "https://www.youtube.com/watch?v=nj3kHnGMhgA",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-23T11:08:23+00:00",
+      "ditemukan": "2026-12-23T11:50:24Z",
+      "status": "baru"
+    },
+    {
+      "id": "2WIoQw1fGlo",
+      "streamer": "MiawAug",
+      "judul": "Malam Sama Windah Roblox Bab 1 (Reupload)",
+      "url": "https://www.youtube.com/watch?v=2WIoQw1fGlo",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-23T11:15:37+00:00",
+      "ditemukan": "2026-12-23T11:50:26Z",
+      "status": "baru"
+    },
+    {
       "id": "wJVeWiqMJ-M",
       "streamer": "Windah Basudara",
       "judul": "AKU BUKA PORTAL RAHASIA DAN DAPAT BAJU TOMMY VERCETTI.... GTA 6 GAMEPLAY #10",
@@ -1401,12 +1423,21 @@
       "ditemukan": "2026-12-23T10:54:12Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "bJ33Vm0ozJQ",
+      "streamer": "Windah Basudara",
+      "judul": "game natal berkualitas sumpeh bahasa indo lagi",
+      "url": "https://www.youtube.com/watch?v=bJ33Vm0ozJQ",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-23T11:28:13+00:00",
+      "ditemukan": "2026-12-23T11:50:23Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "KrNrTgJbwJ0": "2026-12-16T19:14:29+00:00",
-    "PLvi9bD_zss": "2026-12-16T20:09:12+00:00",
-    "OCoklHcG7Zo": "2026-12-16T20:38:47+00:00",
     "WJbP98kHz4I": "2026-12-16T21:00:35+00:00",
     "UaYXd8EgI3E": "2026-12-16T21:01:24+00:00",
     "W_QtDI6cTtA": "2026-12-16T23:46:42+00:00",
@@ -1803,6 +1834,9 @@
     "IBJc3aMI8Kc": "2026-12-23T08:27:36+00:00",
     "pXiQ-fPZDbo": "2026-12-23T09:00:59+00:00",
     "VE33geajEqY": "2026-12-23T09:40:33+00:00",
-    "PSp1iH-I3xs": "2026-12-23T09:59:15+00:00"
+    "PSp1iH-I3xs": "2026-12-23T09:59:15+00:00",
+    "nj3kHnGMhgA": "2026-12-23T11:08:23+00:00",
+    "2WIoQw1fGlo": "2026-12-23T11:15:37+00:00",
+    "bJ33Vm0ozJQ": "2026-12-23T11:28:13+00:00"
   }
 }
