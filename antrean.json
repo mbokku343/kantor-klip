@@ -830,6 +830,17 @@
       "status": "baru"
     },
     {
+      "id": "LbTJuFxJ58A",
+      "streamer": "Agent 00",
+      "judul": "AMP CHRISTMAS PARTY",
+      "url": "https://www.youtube.com/watch?v=LbTJuFxJ58A",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-23T18:28:28+00:00",
+      "ditemukan": "2026-12-23T18:58:28Z",
+      "status": "baru"
+    },
+    {
       "id": "wJVeWiqMJ-M",
       "streamer": "Windah Basudara",
       "judul": "AKU BUKA PORTAL RAHASIA DAN DAPAT BAJU TOMMY VERCETTI.... GTA 6 GAMEPLAY #10",
@@ -1570,9 +1581,6 @@
     }
   ],
   "terlihat": {
-    "j3Tso8Ksjdg": "2026-12-17T09:16:59+00:00",
-    "TTpoOiDZ3IA": "2026-12-17T09:40:50+00:00",
-    "zYtVNFVC54c": "2026-12-17T11:00:09+00:00",
     "5-q9oBr2Cvo": "2026-12-17T11:00:22+00:00",
     "AAzpAwJziG0": "2026-12-17T11:12:01+00:00",
     "f1MwteDovzc": "2026-12-17T11:21:38+00:00",
@@ -1580,6 +1588,7 @@
     "n5eqTD6ca4U": "2026-12-17T11:46:59+00:00",
     "f1JT0njVXBU": "2026-12-17T11:47:24+00:00",
     "SgDYEobFBiE": "2026-12-17T11:50:26+00:00",
+    "kB1QRvc7Hkg": "2026-12-17T12:08:12+00:00",
     "PyrCQFKIc04": "2026-12-17T12:11:30+00:00",
     "qan1m0VF0fA": "2026-12-17T12:19:34+00:00",
     "XgBM3z0B_Dk": "2026-12-17T12:35:15+00:00",
@@ -1628,6 +1637,7 @@
     "ZNvD-7LDyg8": "2026-12-18T00:03:25+00:00",
     "B8r5nKdrReQ": "2026-12-18T00:32:45+00:00",
     "8djZXr3d66c": "2026-12-18T00:40:43+00:00",
+    "RDlt4Nij6ic": "2026-12-18T00:59:35+00:00",
     "A_O_ITZ-WlA": "2026-12-18T01:30:09+00:00",
     "k2vJ27_e4j0": "2026-12-18T02:30:02+00:00",
     "-MXU7NBk8s8": "2026-12-18T03:51:18+00:00",
@@ -1969,6 +1979,7 @@
     "sB_kl1EdnIE": "2026-12-23T17:34:01+00:00",
     "o1n64Y597tU": "2026-12-23T17:34:11+00:00",
     "y7wmql7YsA0": "2026-12-23T17:34:39+00:00",
-    "HPLRLuNPPXA": "2026-12-23T17:35:08+00:00"
+    "HPLRLuNPPXA": "2026-12-23T17:35:08+00:00",
+    "LbTJuFxJ58A": "2026-12-23T18:28:28+00:00"
   }
 }

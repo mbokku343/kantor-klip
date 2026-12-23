@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-23T18:05:07Z"
+      "sampai": "2026-12-23T19:10:30Z"
     },
-    "ringkasan": "1 VOD baru dari FEBY KURNIAWAN.",
-    "diperbarui": "2026-12-23T17:53:07Z",
+    "ringkasan": "1 VOD baru dari Agent 00.",
+    "diperbarui": "2026-12-23T18:58:30Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "97 VOD"
+        "nilai": "98 VOD"
       }
     ],
     "menunggu": [
-      "97 VOD menunggu: buka Colab → Kerjakan antrean"
+      "98 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
