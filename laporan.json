@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-23T21:59:07Z"
+      "sampai": "2026-12-23T22:59:32Z"
     },
-    "ringkasan": "1 VOD baru dari Fanum.",
-    "diperbarui": "2026-12-23T21:47:07Z",
+    "ringkasan": "1 VOD baru dari Ghifamus NFX.",
+    "diperbarui": "2026-12-23T22:47:32Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "99 VOD"
+        "nilai": "100 VOD"
       }
     ],
     "menunggu": [
-      "99 VOD menunggu: buka Colab → Kerjakan antrean"
+      "100 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
