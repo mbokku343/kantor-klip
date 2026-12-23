@@ -3,23 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-23T07:26:46Z"
+      "sampai": "2026-12-23T08:32:21Z"
     },
-    "ringkasan": "Cek 26 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-23T07:14:46Z",
+    "ringkasan": "9 VOD baru dari Ash Kramat, Dunia Hana Blox, Luthfi Halimawan, Rakai, RayAsianBoy, Tylil, Windah Basudara, Yurika Roblox.",
+    "diperbarui": "2026-12-23T08:20:21Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "69 VOD"
+        "nilai": "78 VOD"
       }
     ],
     "menunggu": [
-      "69 VOD menunggu: buka Colab → Kerjakan antrean"
-    ],
-    "mendesak": [
-      "Windah Basudara: HTTP Error 503: Service Unavailable",
-      "IShowSpeed: HTTP Error 503: Service Unavailable",
-      "Kai Cenat: HTTP Error 503: Service Unavailable"
+      "78 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
