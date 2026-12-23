@@ -566,6 +566,17 @@
       "status": "baru"
     },
     {
+      "id": "OZahxEpKnqE",
+      "streamer": "IShowSpeed",
+      "judul": "I JOINED BTS!",
+      "url": "https://www.youtube.com/watch?v=OZahxEpKnqE",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-23T05:33:40+00:00",
+      "ditemukan": "2026-12-23T13:05:25Z",
+      "status": "baru"
+    },
+    {
       "id": "aZrrdZzgrL0",
       "streamer": "Luthfi Halimawan",
       "judul": "Ngobrolin Twitch",
@@ -695,6 +706,50 @@
       "bahasa": "id",
       "terbit": "2026-12-23T11:15:37+00:00",
       "ditemukan": "2026-12-23T11:50:26Z",
+      "status": "baru"
+    },
+    {
+      "id": "ITfrky_iDgY",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=ITfrky_iDgY",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-23T11:57:17+00:00",
+      "ditemukan": "2026-12-23T13:05:39Z",
+      "status": "baru"
+    },
+    {
+      "id": "A9_aOWaeCt8",
+      "streamer": "IShowSpeed",
+      "judul": "irl stream in Asia",
+      "url": "https://www.youtube.com/watch?v=A9_aOWaeCt8",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-23T12:13:50+00:00",
+      "ditemukan": "2026-12-23T13:05:25Z",
+      "status": "baru"
+    },
+    {
+      "id": "tDflDFG4lec",
+      "streamer": "Dunia Hana Blox",
+      "judul": "🔴 LIVE Mabar Roblox malamIni! Yuk Join 🎮 | Dunia Hana Blox",
+      "url": "https://www.youtube.com/watch?v=tDflDFG4lec",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-23T12:14:53+00:00",
+      "ditemukan": "2026-12-23T13:05:43Z",
+      "status": "baru"
+    },
+    {
+      "id": "s1N_m2fUzK4",
+      "streamer": "Ash Kramat",
+      "judul": "🔴 [LIVE ROBLOX] Roblox Malam #roblox #robloxindonesia",
+      "url": "https://www.youtube.com/watch?v=s1N_m2fUzK4",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-23T12:59:13+00:00",
+      "ditemukan": "2026-12-23T13:05:45Z",
       "status": "baru"
     },
     {
@@ -1438,11 +1493,6 @@
     }
   ],
   "terlihat": {
-    "WJbP98kHz4I": "2026-12-16T21:00:35+00:00",
-    "UaYXd8EgI3E": "2026-12-16T21:01:24+00:00",
-    "W_QtDI6cTtA": "2026-12-16T23:46:42+00:00",
-    "iCNepqUaRlo": "2026-12-16T23:57:21+00:00",
-    "CByZUbZOE30": "2026-12-17T00:46:07+00:00",
     "HLjtxyMYn9w": "2026-12-17T01:14:16+00:00",
     "1TBv_vJXTDg": "2026-12-17T01:34:04+00:00",
     "M1vRpaa_Rvk": "2026-12-17T02:37:37+00:00",
@@ -1821,6 +1871,7 @@
     "48K17gkDYnM": "2026-12-23T04:59:16+00:00",
     "hGqnyhIom9k": "2026-12-23T05:00:06+00:00",
     "nHlYcxVrxuc": "2026-12-23T05:00:22+00:00",
+    "OZahxEpKnqE": "2026-12-23T05:33:40+00:00",
     "om0oodhxjfU": "2026-12-23T05:48:34+00:00",
     "aZrrdZzgrL0": "2026-12-23T05:55:24+00:00",
     "v6EDMu8UZ2I": "2026-12-23T06:08:33+00:00",
@@ -1837,6 +1888,10 @@
     "PSp1iH-I3xs": "2026-12-23T09:59:15+00:00",
     "nj3kHnGMhgA": "2026-12-23T11:08:23+00:00",
     "2WIoQw1fGlo": "2026-12-23T11:15:37+00:00",
-    "bJ33Vm0ozJQ": "2026-12-23T11:28:13+00:00"
+    "bJ33Vm0ozJQ": "2026-12-23T11:28:13+00:00",
+    "ITfrky_iDgY": "2026-12-23T11:57:17+00:00",
+    "A9_aOWaeCt8": "2026-12-23T12:13:50+00:00",
+    "tDflDFG4lec": "2026-12-23T12:14:53+00:00",
+    "s1N_m2fUzK4": "2026-12-23T12:59:13+00:00"
   }
 }
