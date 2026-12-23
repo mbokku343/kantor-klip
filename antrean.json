@@ -1389,11 +1389,21 @@
       "ditemukan": "2026-12-23T08:20:19Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "PSp1iH-I3xs",
+      "streamer": "Windah Basudara",
+      "judul": "Santa Tidak Mengetuk....",
+      "url": "https://www.youtube.com/watch?v=PSp1iH-I3xs",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-23T09:59:15+00:00",
+      "ditemukan": "2026-12-23T10:54:12Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "PmGLYnQ8FCo": "2026-12-16T18:29:06+00:00",
-    "aAWZwloTDOM": "2026-12-16T19:00:26+00:00",
     "KrNrTgJbwJ0": "2026-12-16T19:14:29+00:00",
     "PLvi9bD_zss": "2026-12-16T20:09:12+00:00",
     "OCoklHcG7Zo": "2026-12-16T20:38:47+00:00",
@@ -1447,6 +1457,7 @@
     "UfCvedVoAD8": "2026-12-17T14:47:03+00:00",
     "LpYSKesc1ns": "2026-12-17T15:00:16+00:00",
     "RlHkKGcdFAo": "2026-12-17T15:01:23+00:00",
+    "igIAkqvwNOs": "2026-12-17T15:15:49+00:00",
     "ithqqqFT0hY": "2026-12-17T15:20:44+00:00",
     "kVWcnURkO2M": "2026-12-17T15:28:16+00:00",
     "9owioZ_-1jw": "2026-12-17T15:42:39+00:00",
@@ -1791,6 +1802,7 @@
     "S9krHdi_gxc": "2026-12-23T08:14:35+00:00",
     "IBJc3aMI8Kc": "2026-12-23T08:27:36+00:00",
     "pXiQ-fPZDbo": "2026-12-23T09:00:59+00:00",
-    "VE33geajEqY": "2026-12-23T09:40:33+00:00"
+    "VE33geajEqY": "2026-12-23T09:40:33+00:00",
+    "PSp1iH-I3xs": "2026-12-23T09:59:15+00:00"
   }
 }

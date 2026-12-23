@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-23T10:08:27Z"
+      "sampai": "2026-12-23T11:06:14Z"
     },
-    "ringkasan": "3 VOD baru dari DeanKT, Luthfi Halimawan, Nastasia Deline.",
-    "diperbarui": "2026-12-23T09:56:27Z",
+    "ringkasan": "1 VOD baru dari Windah Basudara.",
+    "diperbarui": "2026-12-23T10:54:14Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "81 VOD"
+        "nilai": "82 VOD"
       }
     ],
     "menunggu": [
-      "81 VOD menunggu: buka Colab → Kerjakan antrean"
+      "82 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
