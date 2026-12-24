@@ -1105,6 +1105,28 @@
       "status": "baru"
     },
     {
+      "id": "ZFUGGFavG_o",
+      "streamer": "Agent 00",
+      "judul": "AMP CHRISTMAS FINALE",
+      "url": "https://www.youtube.com/watch?v=ZFUGGFavG_o",
+      "format": "face916",
+      "bahasa": "en",
+      "terbit": "2026-12-24T16:54:51+00:00",
+      "ditemukan": "2026-12-24T17:49:09Z",
+      "status": "baru"
+    },
+    {
+      "id": "4HG9js2HOyo",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=4HG9js2HOyo",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-24T17:00:28+00:00",
+      "ditemukan": "2026-12-24T17:49:12Z",
+      "status": "baru"
+    },
+    {
       "id": "wJVeWiqMJ-M",
       "streamer": "Windah Basudara",
       "judul": "AKU BUKA PORTAL RAHASIA DAN DAPAT BAJU TOMMY VERCETTI.... GTA 6 GAMEPLAY #10",
@@ -1881,8 +1903,6 @@
     }
   ],
   "terlihat": {
-    "3ubGUgPqP50": "2026-12-17T23:57:52+00:00",
-    "ZNvD-7LDyg8": "2026-12-18T00:03:25+00:00",
     "B8r5nKdrReQ": "2026-12-18T00:32:45+00:00",
     "8djZXr3d66c": "2026-12-18T00:40:43+00:00",
     "RDlt4Nij6ic": "2026-12-18T00:59:35+00:00",
@@ -2280,6 +2300,8 @@
     "fci3-JbpNkU": "2026-12-24T15:51:40+00:00",
     "kVgozBrquS4": "2026-12-24T16:00:10+00:00",
     "0KdS4w87VOM": "2026-12-24T16:22:20+00:00",
-    "hM6QKVvehsQ": "2026-12-24T16:30:23+00:00"
+    "hM6QKVvehsQ": "2026-12-24T16:30:23+00:00",
+    "ZFUGGFavG_o": "2026-12-24T16:54:51+00:00",
+    "4HG9js2HOyo": "2026-12-24T17:00:28+00:00"
   }
 }
