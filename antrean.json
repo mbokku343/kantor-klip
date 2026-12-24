@@ -1149,6 +1149,17 @@
       "status": "baru"
     },
     {
+      "id": "j01lkSnysZs",
+      "streamer": "Slebew Gaming",
+      "judul": "BANGUNIN ORANG TIDUR PAKE 1000 BOM - GTA 6",
+      "url": "https://www.youtube.com/watch?v=j01lkSnysZs",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-24T20:26:04+00:00",
+      "ditemukan": "2026-12-24T20:49:08Z",
+      "status": "baru"
+    },
+    {
       "id": "wJVeWiqMJ-M",
       "streamer": "Windah Basudara",
       "judul": "AKU BUKA PORTAL RAHASIA DAN DAPAT BAJU TOMMY VERCETTI.... GTA 6 GAMEPLAY #10",
@@ -1925,7 +1936,6 @@
     }
   ],
   "terlihat": {
-    "k2vJ27_e4j0": "2026-12-18T02:30:02+00:00",
     "-MXU7NBk8s8": "2026-12-18T03:51:18+00:00",
     "8g2w0KX2_ws": "2026-12-18T03:58:11+00:00",
     "8djZXr3d66c": "2026-12-18T04:24:07+00:00",
@@ -2324,6 +2334,7 @@
     "4HG9js2HOyo": "2026-12-24T17:00:28+00:00",
     "B2uIrbhtRqU": "2026-12-24T18:00:22+00:00",
     "NZFK2bYVLhA": "2026-12-24T18:03:15+00:00",
-    "g8WKysP2VGQ": "2026-12-24T19:00:20+00:00"
+    "g8WKysP2VGQ": "2026-12-24T19:00:20+00:00",
+    "j01lkSnysZs": "2026-12-24T20:26:04+00:00"
   }
 }
