@@ -3,10 +3,10 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-24T06:08:51Z"
+      "sampai": "2026-12-24T07:25:42Z"
     },
     "ringkasan": "Cek 26 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-24T05:56:51Z",
+    "diperbarui": "2026-12-24T07:13:42Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -17,9 +17,9 @@
       "103 VOD menunggu: buka Colab → Kerjakan antrean"
     ],
     "mendesak": [
+      "Windah Basudara: HTTP Error 503: Service Unavailable",
       "IShowSpeed: HTTP Error 503: Service Unavailable",
-      "Kai Cenat: HTTP Error 503: Service Unavailable",
-      "RayAsianBoy: HTTP Error 503: Service Unavailable"
+      "Kai Cenat: HTTP Error 503: Service Unavailable"
     ]
   },
   "klip": {
