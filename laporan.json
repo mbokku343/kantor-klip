@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-23T23:57:13Z"
+      "sampai": "2026-12-24T01:21:34Z"
     },
-    "ringkasan": "Cek 26 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-23T23:45:13Z",
+    "ringkasan": "3 VOD baru dari Ash Kramat, Rakai, TheBurntPeanut.",
+    "diperbarui": "2026-12-24T01:09:34Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "100 VOD"
+        "nilai": "103 VOD"
       }
     ],
     "menunggu": [
-      "100 VOD menunggu: buka Colab → Kerjakan antrean"
+      "103 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
