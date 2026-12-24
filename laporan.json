@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-24T10:08:42Z"
+      "sampai": "2026-12-24T11:10:02Z"
     },
-    "ringkasan": "Cek 26 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-24T09:56:42Z",
+    "ringkasan": "2 VOD baru dari Ash Kramat, Luthfi Halimawan.",
+    "diperbarui": "2026-12-24T10:58:02Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "112 VOD"
+        "nilai": "114 VOD"
       }
     ],
     "menunggu": [
-      "112 VOD menunggu: buka Colab → Kerjakan antrean"
+      "114 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
