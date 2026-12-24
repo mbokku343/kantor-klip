@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-24T13:16:45Z"
+      "sampai": "2026-12-24T14:18:41Z"
     },
-    "ringkasan": "4 VOD baru dari Ade Setiawan, Andra ST, FEBY KURNIAWAN, Ghifamus NFX.",
-    "diperbarui": "2026-12-24T13:04:45Z",
+    "ringkasan": "2 VOD baru dari Antarixa, Luthfi Halimawan.",
+    "diperbarui": "2026-12-24T14:06:41Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "118 VOD"
+        "nilai": "120 VOD"
       }
     ],
     "menunggu": [
-      "118 VOD menunggu: buka Colab → Kerjakan antrean"
+      "120 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
