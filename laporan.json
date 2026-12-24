@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-24T23:02:28Z"
+      "sampai": "2026-12-24T23:57:27Z"
     },
-    "ringkasan": "Cek 26 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-24T22:50:28Z",
+    "ringkasan": "1 VOD baru dari Dunia Hana Blox.",
+    "diperbarui": "2026-12-24T23:45:27Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "130 VOD"
+        "nilai": "131 VOD"
       }
     ],
     "menunggu": [
-      "130 VOD menunggu: buka Colab → Kerjakan antrean"
+      "131 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
