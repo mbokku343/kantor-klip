@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-24T18:01:13Z"
+      "sampai": "2026-12-24T19:07:27Z"
     },
-    "ringkasan": "2 VOD baru dari Agent 00, FEBY KURNIAWAN.",
-    "diperbarui": "2026-12-24T17:49:13Z",
+    "ringkasan": "2 VOD baru dari Nastasia Deline, TheBurntPeanut.",
+    "diperbarui": "2026-12-24T18:55:27Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "127 VOD"
+        "nilai": "129 VOD"
       }
     ],
     "menunggu": [
-      "127 VOD menunggu: buka Colab → Kerjakan antrean"
+      "129 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
