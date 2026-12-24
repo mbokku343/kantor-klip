@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-24T14:18:41Z"
+      "sampai": "2026-12-24T15:08:57Z"
     },
-    "ringkasan": "2 VOD baru dari Antarixa, Luthfi Halimawan.",
-    "diperbarui": "2026-12-24T14:06:41Z",
+    "ringkasan": "4 VOD baru dari DeanKT, MiawAug, Nastasia Deline, Slebew Gaming.",
+    "diperbarui": "2026-12-24T14:56:57Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "120 VOD"
+        "nilai": "124 VOD"
       }
     ],
     "menunggu": [
-      "120 VOD menunggu: buka Colab → Kerjakan antrean"
+      "124 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
