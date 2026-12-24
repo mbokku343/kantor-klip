@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-24T16:07:24Z"
+      "sampai": "2026-12-24T17:07:06Z"
     },
-    "ringkasan": "Cek 26 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-24T15:55:24Z",
+    "ringkasan": "1 VOD baru dari Luthfi Halimawan.",
+    "diperbarui": "2026-12-24T16:55:06Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "124 VOD"
+        "nilai": "125 VOD"
       }
     ],
     "menunggu": [
-      "124 VOD menunggu: buka Colab → Kerjakan antrean"
+      "125 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
