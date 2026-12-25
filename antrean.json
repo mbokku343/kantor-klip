@@ -1215,6 +1215,28 @@
       "status": "baru"
     },
     {
+      "id": "SL2WgwEWWW8",
+      "streamer": "Antarixa",
+      "judul": "ASSASIN FOR ANIMAL",
+      "url": "https://www.youtube.com/watch?v=SL2WgwEWWW8",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-25T02:15:09+00:00",
+      "ditemukan": "2026-12-25T07:14:46Z",
+      "status": "baru"
+    },
+    {
+      "id": "Cgoez9hSz0s",
+      "streamer": "Antarixa",
+      "judul": "MALAM SAMA AKAK",
+      "url": "https://www.youtube.com/watch?v=Cgoez9hSz0s",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-25T06:34:54+00:00",
+      "ditemukan": "2026-12-25T07:14:46Z",
+      "status": "baru"
+    },
+    {
       "id": "wJVeWiqMJ-M",
       "streamer": "Windah Basudara",
       "judul": "AKU BUKA PORTAL RAHASIA DAN DAPAT BAJU TOMMY VERCETTI.... GTA 6 GAMEPLAY #10",
@@ -1991,8 +2013,6 @@
     }
   ],
   "terlihat": {
-    "aSbxcvxFIII": "2026-12-18T10:05:54+00:00",
-    "X_JrwkqWKEs": "2026-12-18T10:18:48+00:00",
     "yPQgAKnqqDA": "2026-12-18T10:40:25+00:00",
     "UCvx9xzZuOk": "2026-12-18T10:49:44+00:00",
     "R8Ot5A_309Y": "2026-12-18T10:50:54+00:00",
@@ -2390,6 +2410,8 @@
     "WZiUJlCUEww": "2026-12-25T00:54:35+00:00",
     "kS7dofLi720": "2026-12-25T00:59:43+00:00",
     "CGhmTdJ7lTw": "2026-12-25T01:03:46+00:00",
-    "L9NqWS9zxW8": "2026-12-25T01:39:56+00:00"
+    "L9NqWS9zxW8": "2026-12-25T01:39:56+00:00",
+    "SL2WgwEWWW8": "2026-12-25T02:15:09+00:00",
+    "Cgoez9hSz0s": "2026-12-25T06:34:54+00:00"
   }
 }

@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-25T06:10:31Z"
+      "sampai": "2026-12-25T07:26:46Z"
     },
-    "ringkasan": "Cek 26 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-25T05:58:31Z",
+    "ringkasan": "2 VOD baru dari Antarixa.",
+    "diperbarui": "2026-12-25T07:14:46Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "135 VOD"
+        "nilai": "137 VOD"
       }
     ],
     "menunggu": [
-      "135 VOD menunggu: buka Colab → Kerjakan antrean"
+      "137 VOD menunggu: buka Colab → Kerjakan antrean"
     ],
     "mendesak": [
       "Windah Basudara: HTTP Error 503: Service Unavailable",
