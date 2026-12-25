@@ -3,18 +3,23 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-25T01:22:48Z"
+      "sampai": "2026-12-25T02:21:58Z"
     },
-    "ringkasan": "3 VOD baru dari Fanum, T2F JELLY95, TheBurntPeanut.",
-    "diperbarui": "2026-12-25T01:10:48Z",
+    "ringkasan": "1 VOD baru dari Kai Cenat.",
+    "diperbarui": "2026-12-25T02:09:58Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "134 VOD"
+        "nilai": "135 VOD"
       }
     ],
     "menunggu": [
-      "134 VOD menunggu: buka Colab → Kerjakan antrean"
+      "135 VOD menunggu: buka Colab → Kerjakan antrean"
+    ],
+    "mendesak": [
+      "Windah Basudara: HTTP Error 503: Service Unavailable",
+      "RayAsianBoy: HTTP Error 503: Service Unavailable",
+      "DeanKT: HTTP Error 503: Service Unavailable"
     ]
   },
   "klip": {
