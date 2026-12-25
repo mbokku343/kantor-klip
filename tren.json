@@ -1,24 +1,13 @@
 {
-  "diperbarui": "2026-12-24T22:58:14Z",
+  "diperbarui": "2026-12-25T22:52:04Z",
   "calon_streamer": [
     {
-      "nama": "Dagar",
-      "channel_id": "UCEs5MQjXJq27-X2vgdwtYDw",
+      "nama": "Sawel Gaming Live Streaming ",
+      "channel_id": "UCLUPARIgwSrylX9P-q3Wh5A",
       "jumlah": 1,
-      "views": 2098839,
+      "views": 4111584,
       "kategori": "Gaming",
-      "contoh": "Me Convertí en BEBÉ MEGALODÓN en UN CHUNK en Minecraft!",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "es"
-    },
-    {
-      "nama": "RineeLoyyy",
-      "channel_id": "UCZLwf6USyWJXkdMIEWnKVpw",
-      "jumlah": 1,
-      "views": 1717329,
-      "kategori": "Gaming",
-      "contoh": "#DAY7 - 1K STARS IN MALAYSIA LETSGOWWWW",
+      "contoh": "Game Puzzle Potong Sesuai Ukuran LAGI ?! #roblox",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
@@ -27,7 +16,7 @@
       "nama": "MILYHYA",
       "channel_id": "UC0ohl1eKTtlJNqbD-HWRQVg",
       "jumlah": 1,
-      "views": 809027,
+      "views": 2171296,
       "kategori": "Gaming",
       "contoh": "CS2 Indonesia - Tebak Daerah, Kuyang, Taming Adik",
       "streamer": true,
@@ -35,113 +24,80 @@
       "bahasa": "id"
     },
     {
-      "nama": "Breu Quadrado",
-      "channel_id": "UCWQyKgepYCd9n0h21jgAF5A",
+      "nama": "TIARA GAMING",
+      "channel_id": "UCIxC-chZGItaBBXlj9NOWzw",
       "jumlah": 1,
-      "views": 781453,
+      "views": 1851775,
       "kategori": "Gaming",
-      "contoh": "Todo Mundo Tem 1 PODER… e Eu Copio TODOS | Animação Roblox",
+      "contoh": "Live petualangan upin ipin bantu aku cari jejak nenek gayung #shorts #trending #viral #upinipin",
       "streamer": true,
-      "ada_live": false,
-      "bahasa": "pt"
+      "ada_live": true,
+      "bahasa": "id"
     },
     {
-      "nama": "Sawel Gaming Live Streaming ",
-      "channel_id": "UCLUPARIgwSrylX9P-q3Wh5A",
+      "nama": "Nacho",
+      "channel_id": "UC8EkcHOycB94lHDkbAPSnQA",
       "jumlah": 1,
-      "views": 684106,
+      "views": 1272597,
       "kategori": "Gaming",
-      "contoh": "Game Puzzle Potong Sesuai Ukuran Tapi Sadis Banget ?! #roblox",
+      "contoh": "Sobrevivimos como MILITARES en UN CHUNK en Minecraft!",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "es"
+    },
+    {
+      "nama": "Petualangan Diwa",
+      "channel_id": "UCNC60vOXNCmVX_N7W7bDhmQ",
+      "jumlah": 1,
+      "views": 1209481,
+      "kategori": "Gaming",
+      "contoh": "AKU AKAN MENCAPAI LEVEL TERTINGGI DI BLOCK PUZZLE TORTURE!!!",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
     },
     {
-      "nama": "Skylar",
-      "channel_id": "UCYYmyFEmfxsBdcm0M7IKdAg",
+      "nama": "Shado Roblox",
+      "channel_id": "UCcxuqPErMtJbqpP6ObGc0kA",
       "jumlah": 1,
-      "views": 561968,
+      "views": 1172182,
       "kategori": "Gaming",
-      "contoh": "LETSGO KOMPEKAN YUKS",
+      "contoh": "Ils Pensaient que j'étais Faible, jusqu'à ce que j'enlève ma Veste de 1 000 KG...",
       "streamer": true,
       "ada_live": false,
-      "bahasa": "id"
+      "bahasa": "fr"
     },
     {
-      "nama": "Dunia Budi Roblox",
-      "channel_id": "UCJ9v-fDARn2Vyl1TX9PfVyA",
+      "nama": "EL-SHANUM",
+      "channel_id": "UCdQYnjMF2xDGmUoCCM-2kmg",
       "jumlah": 1,
-      "views": 458601,
+      "views": 979597,
       "kategori": "Gaming",
-      "contoh": "Yuta Mio 24 Jam Kerja Jadi Tukang Parkir Di Depan Indomaret | ROBLOX",
+      "contoh": "Mang Udin Bagi-Bagi Kado! Kambingnya Kabur Terus | LIVE",
       "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
+      "ada_live": true,
+      "bahasa": "en"
     },
     {
-      "nama": "el prana",
-      "channel_id": "UCDP_apI00MkhojUlOFb7gGA",
+      "nama": "Friend",
+      "channel_id": "UC6AhuKHE0b2SdAnPUFpmFJQ",
       "jumlah": 1,
-      "views": 400948,
+      "views": 802676,
       "kategori": "Gaming",
-      "contoh": "ADA INSIDEN JUPITER 2011 VIRAL DI SUPER BEAR ADVENTURE",
+      "contoh": "You become MY Bodyguard",
       "streamer": true,
       "ada_live": false,
-      "bahasa": "id"
+      "bahasa": "en"
     }
   ],
   "kreator_hiburan_trending": [
     {
-      "nama": "Coach John XC ",
-      "channel_id": "UCaJwxNz0N2jXV1EZ-aGhUfw",
-      "jumlah": 2,
-      "views": 147977500,
-      "kategori": "Hiburan",
-      "contoh": "do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "en"
-    },
-    {
-      "nama": "Laughter YMH",
-      "channel_id": "UCwEAR05IkSxap0O7kft1Kog",
-      "jumlah": 2,
-      "views": 93508916,
-      "kategori": "Hiburan",
-      "contoh": "can't handle this baby elephant anymore! 😅🤣 #funny #shorts",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "en"
-    },
-    {
       "nama": "Bolt TM Shorts",
       "channel_id": "UCg7uPyhhqnxZNdzX3w2aieg",
       "jumlah": 2,
-      "views": 22595974,
+      "views": 25708488,
       "kategori": "Hiburan",
       "contoh": "Guru Ini Punya Cara Unik Menghadapi Murid yang ingin Bolos..😂",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Dhot Design",
-      "channel_id": "UCA_fIuIBkjjO5IfK50Iqs7w",
-      "jumlah": 2,
-      "views": 19887878,
-      "kategori": "Hiburan",
-      "contoh": "Terompet Tahun Lama PART 7 - Dhot Design",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Wita Marantika",
-      "channel_id": "UChOsgq2PDzYFc1BCHoh69WQ",
-      "jumlah": 2,
-      "views": 18474218,
-      "kategori": "Hiburan",
-      "contoh": "Mama buatin eskrim⁉️hiuchua",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -150,9 +106,31 @@
       "nama": "Jungkirama",
       "channel_id": "UC4ESj1KQc624TZ9-VTMIeNg",
       "jumlah": 2,
-      "views": 18246392,
+      "views": 19459310,
       "kategori": "Hiburan",
       "contoh": "Di Dunia Ini, Muka Kita Copot Kalau Kaget",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Lea family",
+      "channel_id": "UC0ZSwkOHyFGKUDhTZsP2cjQ",
+      "jumlah": 2,
+      "views": 18244334,
+      "kategori": "Hiburan",
+      "contoh": "Neneng ngambek #trendingshorts #youtubeshorts #drama #viral #fyp #dance",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Wita Marantika",
+      "channel_id": "UChOsgq2PDzYFc1BCHoh69WQ",
+      "jumlah": 2,
+      "views": 17358834,
+      "kategori": "Hiburan",
+      "contoh": "Bantu mama tapi bikin kesal terus‼️hiuchua",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -161,7 +139,7 @@
       "nama": "KARIS NATALIA",
       "channel_id": "UCfDjJnbm5UgXgKXEhi1QbWQ",
       "jumlah": 2,
-      "views": 16366642,
+      "views": 17114124,
       "kategori": "Hiburan",
       "contoh": "Selamat hari ibu sayang🥹 #knkarisnatalia #kiyukkiyuksemetun #funny #comedy #shorts",
       "streamer": false,
@@ -169,12 +147,34 @@
       "bahasa": "id"
     },
     {
-      "nama": "fd art",
-      "channel_id": "UCkJdutUuDrMIWlwLYQo5UxQ",
+      "nama": "3Seconds Animation",
+      "channel_id": "UC6CWi8WCqMrrRurGTfAX9_g",
       "jumlah": 2,
-      "views": 16066882,
+      "views": 16964064,
       "kategori": "Hiburan",
-      "contoh": "Kalian begini gak kalau di suruh nyanyi sama bapak guru di sekolah #comedy #ardikatamps #shortvideo",
+      "contoh": "Cara Melarikan Diri dari Cowo Buaya Darat",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Everysingle Step",
+      "channel_id": "UCHUNoWsf_XqVVArXbDg1Xsg",
+      "jumlah": 2,
+      "views": 14817736,
+      "kategori": "Hiburan",
+      "contoh": "Niat Ngumpet dari Razia di Angkringan, Bapak Ini Malah Jago Banget Akting di Depan Polisi… #shorts",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "nurrayni25",
+      "channel_id": "UCKV1tnE1MSeKxFz0aPcgzZg",
+      "jumlah": 2,
+      "views": 14222092,
+      "kategori": "Hiburan",
+      "contoh": "WIH NUR IKUTAN PERSIAPAN MALAM TAHUN BARU | NURRAYNI25",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -182,11 +182,11 @@
   ],
   "topik_gaming": [
     "roblox",
-    "yuta",
     "minecraft",
-    "paling",
-    "game",
-    "anomali"
+    "simulator",
+    "yuta",
+    "mio",
+    "bantu"
   ],
   "jumlah_video": 155,
   "teratas": [
@@ -198,7 +198,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 239123558
+      "views": 243919418
     },
     {
       "id": "6zlGd9E8fG4",
@@ -208,17 +208,17 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "ar",
-      "views": 117287737
+      "views": 138917932
     },
     {
-      "id": "a-IfQdLIESU",
-      "judul": "لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتعة للاطفال  #funny #shortvideo #shorts",
-      "channel": "Shorts kids 😍🌈",
-      "channel_id": "UCe_jBmPwp1kGkbxOo1_nCJw",
+      "id": "PlgCUgGKKb0",
+      "judul": "\"Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp",
+      "channel": "Doxwine EditZ",
+      "channel_id": "UCm35AHb2iCtveMj7DRA4LKQ",
       "kategori": "Hiburan",
       "live": false,
-      "bahasa": "ar",
-      "views": 92200708
+      "bahasa": "en",
+      "views": 131207837
     },
     {
       "id": "P3YSgdR23hc",
@@ -228,17 +228,17 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "en",
-      "views": 82525971
+      "views": 104015840
     },
     {
-      "id": "pcKk-mR0Cr0",
-      "judul": "do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports",
-      "channel": "Coach John XC ",
-      "channel_id": "UCaJwxNz0N2jXV1EZ-aGhUfw",
+      "id": "a-IfQdLIESU",
+      "judul": "لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتعة للاطفال  #funny #shortvideo #shorts",
+      "channel": "Shorts kids 😍🌈",
+      "channel_id": "UCe_jBmPwp1kGkbxOo1_nCJw",
       "kategori": "Hiburan",
       "live": false,
-      "bahasa": "en",
-      "views": 73988750
+      "bahasa": "ar",
+      "views": 98230697
     },
     {
       "id": "pcKk-mR0Cr0",
@@ -248,7 +248,7 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 73988750
+      "views": 77532006
     },
     {
       "id": "8m-EWbwUjjE",
@@ -258,17 +258,7 @@
       "kategori": "Hiburan",
       "live": false,
       "bahasa": "hi",
-      "views": 64103122
-    },
-    {
-      "id": "vXz-y_hNZVM",
-      "judul": "can't handle this baby elephant anymore! 😅🤣 #funny #shorts",
-      "channel": "Laughter YMH",
-      "channel_id": "UCwEAR05IkSxap0O7kft1Kog",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 46754458
+      "views": 73729314
     },
     {
       "id": "vXz-y_hNZVM",
@@ -278,7 +268,7 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 46754458
+      "views": 50690116
     },
     {
       "id": "y1JlMj4FRFY",
@@ -288,7 +278,17 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 42036877
+      "views": 44644577
+    },
+    {
+      "id": "T2jl3hfaKXc",
+      "judul": "apalagi ini... lemon jadi sulapan 🤔✨",
+      "channel": "Irene Suwandi",
+      "channel_id": "UCeerxx478VpJZiXbDSUCe6w",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "id",
+      "views": 31449163
     }
   ]
 }
