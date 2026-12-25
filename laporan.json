@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-24T23:57:27Z"
+      "sampai": "2026-12-25T01:22:48Z"
     },
-    "ringkasan": "1 VOD baru dari Dunia Hana Blox.",
-    "diperbarui": "2026-12-24T23:45:27Z",
+    "ringkasan": "3 VOD baru dari Fanum, T2F JELLY95, TheBurntPeanut.",
+    "diperbarui": "2026-12-25T01:10:48Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "131 VOD"
+        "nilai": "134 VOD"
       }
     ],
     "menunggu": [
-      "131 VOD menunggu: buka Colab → Kerjakan antrean"
+      "134 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
