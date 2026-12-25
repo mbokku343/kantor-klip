@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-25T10:06:19Z"
+      "sampai": "2026-12-25T11:04:05Z"
     },
-    "ringkasan": "1 VOD baru dari Antarixa.",
-    "diperbarui": "2026-12-25T09:54:19Z",
+    "ringkasan": "1 VOD baru dari Windah Basudara.",
+    "diperbarui": "2026-12-25T10:52:05Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "143 VOD"
+        "nilai": "144 VOD"
       }
     ],
     "menunggu": [
-      "143 VOD menunggu: buka Colab → Kerjakan antrean"
+      "144 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {

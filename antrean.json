@@ -2078,12 +2078,21 @@
       "ditemukan": "2026-12-25T08:19:07Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "c2HlOab5npE",
+      "streamer": "Windah Basudara",
+      "judul": "ngeri amat the hob",
+      "url": "https://www.youtube.com/watch?v=c2HlOab5npE",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-25T10:17:06+00:00",
+      "ditemukan": "2026-12-25T10:52:03Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "CoKp3RT9I50": "2026-12-18T13:33:50+00:00",
-    "wiOMLg7yAbo": "2026-12-18T13:38:44+00:00",
-    "zDaoufGUbOM": "2026-12-18T13:39:26+00:00",
     "7ILO3dxy9_M": "2026-12-18T13:39:34+00:00",
     "yD9BPhpsIxs": "2026-12-18T13:39:42+00:00",
     "B3m53wOGU_A": "2026-12-18T13:40:06+00:00",
@@ -2172,6 +2181,7 @@
     "8lncUCQP2Ts": "2026-12-19T14:53:25+00:00",
     "aj93zwiOUEc": "2026-12-19T15:04:03+00:00",
     "kisTuo9B5V4": "2026-12-19T15:09:56+00:00",
+    "ms1vlbujvZE": "2026-12-19T15:13:12+00:00",
     "98pEOPmDUIA": "2026-12-19T15:20:33+00:00",
     "BvE68kmGZsM": "2026-12-19T15:30:51+00:00",
     "auHFHHn8q6M": "2026-12-19T15:44:36+00:00",
@@ -2480,6 +2490,8 @@
     "j2flmX6-8wQ": "2026-12-25T06:50:04+00:00",
     "LnpzW6e5Koc": "2026-12-25T06:57:35+00:00",
     "Q2dHEbS4tsE": "2026-12-25T07:02:05+00:00",
-    "yyLyYsxHfNo": "2026-12-25T09:03:29+00:00"
+    "yyLyYsxHfNo": "2026-12-25T09:03:29+00:00",
+    "99sljcz-bYM": "2026-12-25T10:00:32+00:00",
+    "c2HlOab5npE": "2026-12-25T10:17:06+00:00"
   }
 }
