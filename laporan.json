@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-25T11:04:05Z"
+      "sampai": "2026-12-25T11:58:35Z"
     },
-    "ringkasan": "1 VOD baru dari Windah Basudara.",
-    "diperbarui": "2026-12-25T10:52:05Z",
+    "ringkasan": "2 VOD baru dari Dunia Hana Blox, Luthfi Halimawan.",
+    "diperbarui": "2026-12-25T11:46:35Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "144 VOD"
+        "nilai": "146 VOD"
       }
     ],
     "menunggu": [
-      "144 VOD menunggu: buka Colab → Kerjakan antrean"
+      "146 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
