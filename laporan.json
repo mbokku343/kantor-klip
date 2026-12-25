@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-25T20:56:57Z"
+      "sampai": "2026-12-25T21:55:51Z"
     },
-    "ringkasan": "Cek 26 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-25T20:44:57Z",
+    "ringkasan": "1 VOD baru dari Agent 00.",
+    "diperbarui": "2026-12-25T21:43:51Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "155 VOD"
+        "nilai": "156 VOD"
       }
     ],
     "menunggu": [
-      "155 VOD menunggu: buka Colab → Kerjakan antrean"
+      "156 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
