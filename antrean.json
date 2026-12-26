@@ -1567,6 +1567,50 @@
       "status": "baru"
     },
     {
+      "id": "GPHFYF2wcNY",
+      "streamer": "Ade Setiawan",
+      "judul": "Langsung aja cosplay detektif di Silver Palace!",
+      "url": "https://www.youtube.com/watch?v=GPHFYF2wcNY",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-26T11:30:07+00:00",
+      "ditemukan": "2026-12-26T12:55:14Z",
+      "status": "baru"
+    },
+    {
+      "id": "8rrVUcWKTPg",
+      "streamer": "Dunia Hana Blox",
+      "judul": "🔴 LIVE MALAM MINGGU MABAR ROBLOX! Yuk Main Bareng Hana 🎮 | Dunia Hana Blox",
+      "url": "https://www.youtube.com/watch?v=8rrVUcWKTPg",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-26T11:52:41+00:00",
+      "ditemukan": "2026-12-26T12:55:18Z",
+      "status": "baru"
+    },
+    {
+      "id": "rn5qk04hcPs",
+      "streamer": "FEBY KURNIAWAN",
+      "judul": "jalan - jalan di jalur extreme",
+      "url": "https://www.youtube.com/watch?v=rn5qk04hcPs",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-26T12:03:08+00:00",
+      "ditemukan": "2026-12-26T12:55:16Z",
+      "status": "baru"
+    },
+    {
+      "id": "h0sGf71MLv0",
+      "streamer": "Ghifamus NFX",
+      "judul": "🔴 LIVE | JANGAN PERNAH MAININ GAME ROBLOX INI...😱 #robloxindonesia #ghifamusnfx #shorts",
+      "url": "https://www.youtube.com/watch?v=h0sGf71MLv0",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-26T12:43:05+00:00",
+      "ditemukan": "2026-12-26T12:55:17Z",
+      "status": "baru"
+    },
+    {
       "id": "wJVeWiqMJ-M",
       "streamer": "Windah Basudara",
       "judul": "AKU BUKA PORTAL RAHASIA DAN DAPAT BAJU TOMMY VERCETTI.... GTA 6 GAMEPLAY #10",
@@ -2400,16 +2444,21 @@
       "ditemukan": "2026-12-26T08:50:34Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "XKZ8OVt92F8",
+      "streamer": "Windah Basudara",
+      "judul": "LEGENDA MENGERIKAN DI SEKOLAH.... Samping Sudut Mata: Mr. Gepeng",
+      "url": "https://www.youtube.com/watch?v=XKZ8OVt92F8",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-26T12:13:27+00:00",
+      "ditemukan": "2026-12-26T12:55:11Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "4bzIlNonMN0": "2026-12-19T04:50:42+00:00",
-    "EncCVF-L4yc": "2026-12-19T05:00:11+00:00",
-    "vxiYJO2Qc1M": "2026-12-19T05:00:54+00:00",
-    "X1mlfbJJNdw": "2026-12-19T05:10:44+00:00",
-    "68YcCfpMeBw": "2026-12-19T05:20:33+00:00",
-    "KvVt6uTmjLE": "2026-12-19T05:20:37+00:00",
-    "XnjeCMYTBwQ": "2026-12-19T05:22:36+00:00",
     "mqRVoEJYQu8": "2026-12-19T05:27:41+00:00",
     "j3Tso8Ksjdg": "2026-12-19T05:45:54+00:00",
     "PYf6yVuFtyo": "2026-12-19T05:46:16+00:00",
@@ -2802,6 +2851,13 @@
     "3pSgZ7aIyTM": "2026-12-26T07:39:41+00:00",
     "iMEs6gIdC4s": "2026-12-26T08:35:09+00:00",
     "rb-pYtH3NaQ": "2026-12-26T10:31:42+00:00",
-    "My6O5RIRaQM": "2026-12-26T11:01:55+00:00"
+    "My6O5RIRaQM": "2026-12-26T11:01:55+00:00",
+    "GPHFYF2wcNY": "2026-12-26T11:30:07+00:00",
+    "W21AIpSkpCM": "2026-12-26T11:45:52+00:00",
+    "8rrVUcWKTPg": "2026-12-26T11:52:41+00:00",
+    "rn5qk04hcPs": "2026-12-26T12:03:08+00:00",
+    "XKZ8OVt92F8": "2026-12-26T12:13:27+00:00",
+    "e79DIc2hM_0": "2026-12-26T12:39:42+00:00",
+    "h0sGf71MLv0": "2026-12-26T12:43:05+00:00"
   }
 }
