@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-26T01:19:39Z"
+      "sampai": "2026-12-26T02:13:49Z"
     },
-    "ringkasan": "1 VOD baru dari Windah Basudara.",
-    "diperbarui": "2026-12-26T01:07:39Z",
+    "ringkasan": "1 VOD baru dari Dunia Hana Blox.",
+    "diperbarui": "2026-12-26T02:01:49Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "162 VOD"
+        "nilai": "163 VOD"
       }
     ],
     "menunggu": [
-      "162 VOD menunggu: buka Colab → Kerjakan antrean"
+      "163 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
