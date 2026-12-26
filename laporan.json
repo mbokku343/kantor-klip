@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-26T19:55:00Z"
+      "sampai": "2026-12-26T20:55:21Z"
     },
-    "ringkasan": "Cek 27 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-26T19:43:00Z",
+    "ringkasan": "2 VOD baru dari EL-SHANUM.",
+    "diperbarui": "2026-12-26T20:43:21Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "188 VOD"
+        "nilai": "190 VOD"
       }
     ],
     "menunggu": [
-      "188 VOD menunggu: buka Colab → Kerjakan antrean"
+      "190 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
