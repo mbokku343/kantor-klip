@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-26T09:02:36Z"
+      "sampai": "2026-12-26T09:56:53Z"
     },
-    "ringkasan": "5 VOD baru dari EL-SHANUM, Luthfi Halimawan, T2F JELLY95, Windah Basudara.",
-    "diperbarui": "2026-12-26T08:50:36Z",
+    "ringkasan": "2 VOD baru dari Dunia Hana Blox, IShowSpeed.",
+    "diperbarui": "2026-12-26T09:44:53Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "168 VOD"
+        "nilai": "170 VOD"
       }
     ],
     "menunggu": [
-      "168 VOD menunggu: buka Colab → Kerjakan antrean"
+      "170 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
