@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-25T23:52:40Z"
+      "sampai": "2026-12-26T01:19:39Z"
     },
-    "ringkasan": "5 VOD baru dari EL-SHANUM.",
-    "diperbarui": "2026-12-25T23:40:40Z",
+    "ringkasan": "1 VOD baru dari Windah Basudara.",
+    "diperbarui": "2026-12-26T01:07:39Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "161 VOD"
+        "nilai": "162 VOD"
       }
     ],
     "menunggu": [
-      "161 VOD menunggu: buka Colab → Kerjakan antrean"
+      "162 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
