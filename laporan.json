@@ -3,23 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-26T08:11:13Z"
+      "sampai": "2026-12-26T09:02:36Z"
     },
-    "ringkasan": "Cek 27 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-26T07:59:13Z",
+    "ringkasan": "5 VOD baru dari EL-SHANUM, Luthfi Halimawan, T2F JELLY95, Windah Basudara.",
+    "diperbarui": "2026-12-26T08:50:36Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "163 VOD"
+        "nilai": "168 VOD"
       }
     ],
     "menunggu": [
-      "163 VOD menunggu: buka Colab → Kerjakan antrean"
-    ],
-    "mendesak": [
-      "Windah Basudara: HTTP Error 503: Service Unavailable",
-      "IShowSpeed: HTTP Error 503: Service Unavailable",
-      "Kai Cenat: HTTP Error 503: Service Unavailable"
+      "168 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {

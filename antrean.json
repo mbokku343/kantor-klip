@@ -1479,6 +1479,50 @@
       "status": "baru"
     },
     {
+      "id": "rIfwdYzEfkQ",
+      "streamer": "T2F JELLY95",
+      "judul": "PETUALANGAN UPIN IPIN - LIVE BANTU AKU MENCARI MISTERI NENEK GAYUNG #upinipin #shorts #horror #live",
+      "url": "https://www.youtube.com/watch?v=rIfwdYzEfkQ",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-26T04:25:38+00:00",
+      "ditemukan": "2026-12-26T08:50:36Z",
+      "status": "baru"
+    },
+    {
+      "id": "r7PvM0ZM4YI",
+      "streamer": "Luthfi Halimawan",
+      "judul": "HARI PALING JOSJIS 26.12 DI HONOR OF KINGS !!",
+      "url": "https://www.youtube.com/watch?v=r7PvM0ZM4YI",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-26T06:45:19+00:00",
+      "ditemukan": "2026-12-26T08:50:35Z",
+      "status": "baru"
+    },
+    {
+      "id": "3pSgZ7aIyTM",
+      "streamer": "Luthfi Halimawan",
+      "judul": "AKHIRNYA EPISODE EPIC! - ACE COMBAT 8 #5",
+      "url": "https://www.youtube.com/watch?v=3pSgZ7aIyTM",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-26T07:39:41+00:00",
+      "ditemukan": "2026-12-26T08:50:35Z",
+      "status": "baru"
+    },
+    {
+      "id": "iMEs6gIdC4s",
+      "streamer": "EL-SHANUM",
+      "judul": "Mang Udin Mancing Pakai Baju Santa! Jangan Diganggu | LIVE",
+      "url": "https://www.youtube.com/watch?v=iMEs6gIdC4s",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-26T08:35:09+00:00",
+      "ditemukan": "2026-12-26T08:50:36Z",
+      "status": "baru"
+    },
+    {
       "id": "wJVeWiqMJ-M",
       "streamer": "Windah Basudara",
       "judul": "AKU BUKA PORTAL RAHASIA DAN DAPAT BAJU TOMMY VERCETTI.... GTA 6 GAMEPLAY #10",
@@ -2300,18 +2344,21 @@
       "ditemukan": "2026-12-26T01:07:37Z",
       "status": "baru",
       "prioritas": true
+    },
+    {
+      "id": "j2jHSUUpbXs",
+      "streamer": "Windah Basudara",
+      "judul": "TANTE KAMU KENAPA.... Itu bukan tante",
+      "url": "https://www.youtube.com/watch?v=j2jHSUUpbXs",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-26T07:26:54+00:00",
+      "ditemukan": "2026-12-26T08:50:34Z",
+      "status": "baru",
+      "prioritas": true
     }
   ],
   "terlihat": {
-    "rNL9tthrCkY": "2026-12-19T00:38:03+00:00",
-    "lddjvTlnqns": "2026-12-19T01:03:50+00:00",
-    "HkKfiSc6eFY": "2026-12-19T01:26:56+00:00",
-    "PBW3LcXqLrE": "2026-12-19T01:55:20+00:00",
-    "TyuRq9LhaGo": "2026-12-19T02:05:58+00:00",
-    "9_pMyh1PgxI": "2026-12-19T02:07:16+00:00",
-    "blKCAkZcEHg": "2026-12-19T02:31:46+00:00",
-    "SvUy6AyCLIc": "2026-12-19T02:33:47+00:00",
-    "bLbUf0ziQBE": "2026-12-19T02:41:02+00:00",
     "3qjx3tkWlIQ": "2026-12-19T03:06:06+00:00",
     "ZGyCdRkW-50": "2026-12-19T03:31:34+00:00",
     "2kjQ2PhT1b4": "2026-12-19T03:31:47+00:00",
@@ -2702,6 +2749,15 @@
     "BmuVh8aeVqc": "2026-12-26T00:47:56+00:00",
     "aJ29STu2Kpo": "2026-12-26T00:54:15+00:00",
     "Y1JgMXrsDZU": "2026-12-26T01:30:20+00:00",
-    "UwJthcgtdKE": "2026-12-26T01:53:32+00:00"
+    "UwJthcgtdKE": "2026-12-26T01:53:32+00:00",
+    "rShpULmE1Gs": "2026-12-26T03:00:35+00:00",
+    "rIfwdYzEfkQ": "2026-12-26T04:25:38+00:00",
+    "bevRoinQ7a4": "2026-12-26T05:00:22+00:00",
+    "5o2tLgzVD1U": "2026-12-26T05:02:13+00:00",
+    "r7PvM0ZM4YI": "2026-12-26T06:45:19+00:00",
+    "6gQ58FbRvrY": "2026-12-26T07:16:41+00:00",
+    "j2jHSUUpbXs": "2026-12-26T07:26:54+00:00",
+    "3pSgZ7aIyTM": "2026-12-26T07:39:41+00:00",
+    "iMEs6gIdC4s": "2026-12-26T08:35:09+00:00"
   }
 }
