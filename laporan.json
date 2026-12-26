@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-26T10:53:23Z"
+      "sampai": "2026-12-26T11:52:23Z"
     },
-    "ringkasan": "1 VOD baru dari EL-SHANUM.",
-    "diperbarui": "2026-12-26T10:41:23Z",
+    "ringkasan": "1 VOD baru dari Luthfi Halimawan.",
+    "diperbarui": "2026-12-26T11:40:23Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "171 VOD"
+        "nilai": "172 VOD"
       }
     ],
     "menunggu": [
-      "171 VOD menunggu: buka Colab → Kerjakan antrean"
+      "172 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
