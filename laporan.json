@@ -3,10 +3,10 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-26T02:13:49Z"
+      "sampai": "2026-12-26T03:05:24Z"
     },
-    "ringkasan": "1 VOD baru dari Dunia Hana Blox.",
-    "diperbarui": "2026-12-26T02:01:49Z",
+    "ringkasan": "Cek 27 streamer, belum ada VOD baru.",
+    "diperbarui": "2026-12-26T02:53:24Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -15,6 +15,11 @@
     ],
     "menunggu": [
       "163 VOD menunggu: buka Colab → Kerjakan antrean"
+    ],
+    "mendesak": [
+      "IShowSpeed: HTTP Error 503: Service Unavailable",
+      "Slebew Gaming: HTTP Error 503: Service Unavailable",
+      "Brando Chill Games: HTTP Error 503: Service Unavailable"
     ]
   },
   "klip": {
