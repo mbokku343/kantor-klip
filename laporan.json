@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-27T22:55:40Z"
+      "sampai": "2026-12-27T23:52:14Z"
     },
-    "ringkasan": "1 VOD baru dari Fanum.",
-    "diperbarui": "2026-12-27T22:43:40Z",
+    "ringkasan": "9 VOD baru dari TheBurntPeanut, Yuli Yani.",
+    "diperbarui": "2026-12-27T23:40:14Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "210 VOD"
+        "nilai": "219 VOD"
       }
     ],
     "menunggu": [
-      "210 VOD menunggu: buka Colab → Kerjakan antrean"
+      "219 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
