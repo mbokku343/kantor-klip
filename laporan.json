@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-27T11:58:07Z"
+      "sampai": "2026-12-27T13:09:10Z"
     },
-    "ringkasan": "Cek 27 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-27T11:46:07Z",
+    "ringkasan": "3 VOD baru dari Andra ST, Antarixa, FEBY KURNIAWAN.",
+    "diperbarui": "2026-12-27T12:57:10Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "197 VOD"
+        "nilai": "200 VOD"
       }
     ],
     "menunggu": [
-      "197 VOD menunggu: buka Colab → Kerjakan antrean"
+      "200 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
