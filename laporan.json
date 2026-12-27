@@ -3,23 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-27T08:10:11Z"
+      "sampai": "2026-12-27T09:03:00Z"
     },
-    "ringkasan": "Cek 27 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-27T07:58:11Z",
+    "ringkasan": "4 VOD baru dari Antarixa, Luthfi Halimawan, Windah Basudara, Yurika Roblox.",
+    "diperbarui": "2026-12-27T08:51:00Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "192 VOD"
+        "nilai": "196 VOD"
       }
     ],
     "menunggu": [
-      "192 VOD menunggu: buka Colab → Kerjakan antrean"
-    ],
-    "mendesak": [
-      "Windah Basudara: HTTP Error 503: Service Unavailable",
-      "IShowSpeed: HTTP Error 503: Service Unavailable",
-      "RayAsianBoy: HTTP Error 503: Service Unavailable"
+      "196 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
