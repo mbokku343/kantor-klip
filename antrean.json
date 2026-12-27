@@ -1699,6 +1699,17 @@
       "status": "baru"
     },
     {
+      "id": "SwDBYFnAxuo",
+      "streamer": "Nastasia Deline",
+      "judul": "Live streaming of Nastasia Adeline",
+      "url": "https://www.youtube.com/watch?v=SwDBYFnAxuo",
+      "format": "face916",
+      "bahasa": null,
+      "terbit": "2026-12-26T17:00:33+00:00",
+      "ditemukan": "2026-12-27T13:51:27Z",
+      "status": "baru"
+    },
+    {
       "id": "KpV1_qh628Y",
       "streamer": "FEBY KURNIAWAN",
       "judul": "jalan - jalan di jalur extreme",
@@ -1850,6 +1861,17 @@
       "bahasa": "id",
       "terbit": "2026-12-27T12:44:27+00:00",
       "ditemukan": "2026-12-27T12:57:05Z",
+      "status": "baru"
+    },
+    {
+      "id": "IoRyBCeo9wU",
+      "streamer": "Luthfi Halimawan",
+      "judul": "JADI PROFESOR DI INGGRIS SAMA ISTRI!",
+      "url": "https://www.youtube.com/watch?v=IoRyBCeo9wU",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-27T12:58:15+00:00",
+      "ditemukan": "2026-12-27T13:51:27Z",
       "status": "baru"
     },
     {
@@ -2713,9 +2735,6 @@
     }
   ],
   "terlihat": {
-    "P1RKqZ-wwsg": "2026-12-19T19:45:55+00:00",
-    "_881t6diYTk": "2026-12-19T21:00:05+00:00",
-    "BvE68kmGZsM": "2026-12-19T21:14:52+00:00",
     "H_GPmyeYtVg": "2026-12-19T22:00:13+00:00",
     "tST3jt0fV44": "2026-12-19T23:00:10+00:00",
     "SW7ltYpoeso": "2026-12-20T00:01:26+00:00",
@@ -3085,6 +3104,7 @@
     "2hsVbdvZppY": "2026-12-26T13:42:13+00:00",
     "_aOwIddQ9NA": "2026-12-26T15:00:11+00:00",
     "th3Zpc5jsmY": "2026-12-26T15:52:11+00:00",
+    "SwDBYFnAxuo": "2026-12-26T17:00:33+00:00",
     "KpV1_qh628Y": "2026-12-26T17:01:40+00:00",
     "Hoao6O0wgok": "2026-12-26T17:22:30+00:00",
     "c0kAow8kR-E": "2026-12-26T17:29:49+00:00",
@@ -3112,6 +3132,8 @@
     "RCNruJlMqB8": "2026-12-27T10:16:43+00:00",
     "9F6U3fTGZ1s": "2026-12-27T11:59:43+00:00",
     "Eaht7zGpoqE": "2026-12-27T12:10:04+00:00",
-    "-6CnTkP-Jk4": "2026-12-27T12:44:27+00:00"
+    "-6CnTkP-Jk4": "2026-12-27T12:44:27+00:00",
+    "IoRyBCeo9wU": "2026-12-27T12:58:15+00:00",
+    "Ie624sQPDS8": "2026-12-27T13:00:21+00:00"
   }
 }
