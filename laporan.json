@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-27T21:52:20Z"
+      "sampai": "2026-12-27T22:55:40Z"
     },
-    "ringkasan": "Cek 27 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-27T21:40:20Z",
+    "ringkasan": "1 VOD baru dari Fanum.",
+    "diperbarui": "2026-12-27T22:43:40Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "209 VOD"
+        "nilai": "210 VOD"
       }
     ],
     "menunggu": [
-      "209 VOD menunggu: buka Colab → Kerjakan antrean"
+      "210 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
