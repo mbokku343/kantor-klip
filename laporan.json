@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-27T14:03:29Z"
+      "sampai": "2026-12-27T14:55:39Z"
     },
-    "ringkasan": "2 VOD baru dari Luthfi Halimawan, Nastasia Deline.",
-    "diperbarui": "2026-12-27T13:51:29Z",
+    "ringkasan": "2 VOD baru dari Luthfi Halimawan, MiawAug.",
+    "diperbarui": "2026-12-27T14:43:39Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "202 VOD"
+        "nilai": "204 VOD"
       }
     ],
     "menunggu": [
-      "202 VOD menunggu: buka Colab → Kerjakan antrean"
+      "204 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
