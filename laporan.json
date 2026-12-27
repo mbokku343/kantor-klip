@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-27T16:56:22Z"
+      "sampai": "2026-12-27T17:51:31Z"
     },
-    "ringkasan": "Cek 27 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-27T16:44:22Z",
+    "ringkasan": "1 VOD baru dari FEBY KURNIAWAN.",
+    "diperbarui": "2026-12-27T17:39:31Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "204 VOD"
+        "nilai": "205 VOD"
       }
     ],
     "menunggu": [
-      "204 VOD menunggu: buka Colab → Kerjakan antrean"
+      "205 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
