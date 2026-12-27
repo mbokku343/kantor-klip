@@ -1754,6 +1754,28 @@
       "status": "baru"
     },
     {
+      "id": "18sp6GOwjSk",
+      "streamer": "Slebew Gaming",
+      "judul": "GOOD MORNING EVERYBADEHH",
+      "url": "https://www.youtube.com/watch?v=18sp6GOwjSk",
+      "format": "gaming916",
+      "bahasa": null,
+      "terbit": "2026-12-27T00:41:15+00:00",
+      "ditemukan": "2026-12-27T01:07:57Z",
+      "status": "baru"
+    },
+    {
+      "id": "yffhIKNuqjA",
+      "streamer": "Antarixa",
+      "judul": "AYO MABAR TOWER #1",
+      "url": "https://www.youtube.com/watch?v=yffhIKNuqjA",
+      "format": "gaming916",
+      "bahasa": "id",
+      "terbit": "2026-12-27T00:54:11+00:00",
+      "ditemukan": "2026-12-27T01:07:58Z",
+      "status": "baru"
+    },
+    {
       "id": "wJVeWiqMJ-M",
       "streamer": "Windah Basudara",
       "judul": "AKU BUKA PORTAL RAHASIA DAN DAPAT BAJU TOMMY VERCETTI.... GTA 6 GAMEPLAY #10",
@@ -2602,8 +2624,6 @@
     }
   ],
   "terlihat": {
-    "Mo6pnTa13Bw": "2026-12-19T14:11:05+00:00",
-    "-zc7gUkmI1A": "2026-12-19T14:12:27+00:00",
     "3RK_pDNHn7M": "2026-12-19T14:19:52+00:00",
     "QncLHuGg134": "2026-12-19T14:28:11+00:00",
     "glI33A-Ngjw": "2026-12-19T14:47:54+00:00",
@@ -3001,6 +3021,8 @@
     "pHQyXCCQSgo": "2026-12-26T20:04:45+00:00",
     "iOEJai9joxQ": "2026-12-26T20:06:28+00:00",
     "5hgiQbzoZHo": "2026-12-26T21:00:36+00:00",
-    "HbJkzOurvgE": "2026-12-26T23:11:37+00:00"
+    "HbJkzOurvgE": "2026-12-26T23:11:37+00:00",
+    "18sp6GOwjSk": "2026-12-27T00:41:15+00:00",
+    "yffhIKNuqjA": "2026-12-27T00:54:11+00:00"
   }
 }

@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-26T23:51:18Z"
+      "sampai": "2026-12-27T01:19:59Z"
     },
-    "ringkasan": "Cek 27 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-26T23:39:18Z",
+    "ringkasan": "2 VOD baru dari Antarixa, Slebew Gaming.",
+    "diperbarui": "2026-12-27T01:07:59Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "190 VOD"
+        "nilai": "192 VOD"
       }
     ],
     "menunggu": [
-      "190 VOD menunggu: buka Colab → Kerjakan antrean"
+      "192 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
