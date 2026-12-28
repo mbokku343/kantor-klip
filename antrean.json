@@ -2381,6 +2381,17 @@
       "status": "baru"
     },
     {
+      "id": "XzYrHdYnEXU",
+      "streamer": "TheBurntPeanut",
+      "judul": "This Is Peak Peanut!",
+      "url": "https://www.youtube.com/watch?v=XzYrHdYnEXU",
+      "format": "gaming916",
+      "bahasa": "en",
+      "terbit": "2026-12-28T18:00:07+00:00",
+      "ditemukan": "2026-12-28T18:57:41Z",
+      "status": "baru"
+    },
+    {
       "id": "wJVeWiqMJ-M",
       "streamer": "Windah Basudara",
       "judul": "AKU BUKA PORTAL RAHASIA DAN DAPAT BAJU TOMMY VERCETTI.... GTA 6 GAMEPLAY #10",
@@ -3241,7 +3252,6 @@
     }
   ],
   "terlihat": {
-    "Ti_zFKRSqc4": "2026-12-20T23:54:29+00:00",
     "4bzIlNonMN0": "2026-12-21T00:05:51+00:00",
     "ZDMf--DOP74": "2026-12-21T00:34:24+00:00",
     "24ex4AM5D9Y": "2026-12-21T01:08:58+00:00",
@@ -3640,6 +3650,7 @@
     "gVdE9niYfqw": "2026-12-28T16:15:38+00:00",
     "g-XlkS9eJ0s": "2026-12-28T16:52:45+00:00",
     "MIBHGINqWiE": "2026-12-28T17:05:06+00:00",
-    "8mdxt1QLtL8": "2026-12-28T17:12:04+00:00"
+    "8mdxt1QLtL8": "2026-12-28T17:12:04+00:00",
+    "XzYrHdYnEXU": "2026-12-28T18:00:07+00:00"
   }
 }
