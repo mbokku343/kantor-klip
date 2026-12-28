@@ -3,23 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-28T07:50:04Z"
+      "sampai": "2026-12-28T09:23:06Z"
     },
-    "ringkasan": "2 VOD baru dari Ash Kramat.",
-    "diperbarui": "2026-12-28T07:38:04Z",
+    "ringkasan": "7 VOD baru dari Dunia Hana Blox, Ghifamus NFX, TheBurntPeanut, Yuli Yani.",
+    "diperbarui": "2026-12-28T09:11:06Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "222 VOD"
+        "nilai": "229 VOD"
       }
     ],
     "menunggu": [
-      "222 VOD menunggu: buka Colab → Kerjakan antrean"
-    ],
-    "mendesak": [
-      "Windah Basudara: HTTP Error 503: Service Unavailable",
-      "DeanKT: HTTP Error 503: Service Unavailable",
-      "Tota: HTTP Error 503: Service Unavailable"
+      "229 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
