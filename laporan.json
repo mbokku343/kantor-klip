@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-28T11:11:48Z"
+      "sampai": "2026-12-28T12:06:56Z"
     },
-    "ringkasan": "Cek 28 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-28T10:59:48Z",
+    "ringkasan": "1 VOD baru dari T2F JELLY95.",
+    "diperbarui": "2026-12-28T11:54:56Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "231 VOD"
+        "nilai": "232 VOD"
       }
     ],
     "menunggu": [
-      "231 VOD menunggu: buka Colab → Kerjakan antrean"
+      "232 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
