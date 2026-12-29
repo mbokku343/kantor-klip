@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-29T14:18:16Z"
+      "sampai": "2026-12-29T15:08:52Z"
     },
-    "ringkasan": "2 VOD baru dari Antarixa, Yuli Yani.",
-    "diperbarui": "2026-12-29T14:06:16Z",
+    "ringkasan": "1 VOD baru dari MiawAug.",
+    "diperbarui": "2026-12-29T14:56:52Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "266 VOD"
+        "nilai": "267 VOD"
       }
     ],
     "menunggu": [
-      "266 VOD menunggu: buka Colab → Kerjakan antrean"
+      "267 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
