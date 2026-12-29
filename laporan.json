@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-29T12:04:23Z"
+      "sampai": "2026-12-29T13:15:55Z"
     },
-    "ringkasan": "1 VOD baru dari T2F JELLY95.",
-    "diperbarui": "2026-12-29T11:52:23Z",
+    "ringkasan": "4 VOD baru dari Dunia Hana Blox, EL-SHANUM, FEBY KURNIAWAN, Ghifamus NFX.",
+    "diperbarui": "2026-12-29T13:03:55Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "260 VOD"
+        "nilai": "264 VOD"
       }
     ],
     "menunggu": [
-      "260 VOD menunggu: buka Colab → Kerjakan antrean"
+      "264 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
