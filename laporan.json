@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-29T13:15:55Z"
+      "sampai": "2026-12-29T14:18:16Z"
     },
-    "ringkasan": "4 VOD baru dari Dunia Hana Blox, EL-SHANUM, FEBY KURNIAWAN, Ghifamus NFX.",
-    "diperbarui": "2026-12-29T13:03:55Z",
+    "ringkasan": "2 VOD baru dari Antarixa, Yuli Yani.",
+    "diperbarui": "2026-12-29T14:06:16Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "264 VOD"
+        "nilai": "266 VOD"
       }
     ],
     "menunggu": [
-      "264 VOD menunggu: buka Colab → Kerjakan antrean"
+      "266 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
