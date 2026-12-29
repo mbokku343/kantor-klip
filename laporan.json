@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-29T09:13:59Z"
+      "sampai": "2026-12-29T10:10:00Z"
     },
-    "ringkasan": "4 VOD baru dari Dunia Hana Blox, IShowSpeed, Yuli Yani.",
-    "diperbarui": "2026-12-29T09:01:59Z",
+    "ringkasan": "4 VOD baru dari Ade Setiawan, MPL Indonesia, Yuli Yani.",
+    "diperbarui": "2026-12-29T09:58:00Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "255 VOD"
+        "nilai": "259 VOD"
       }
     ],
     "menunggu": [
-      "255 VOD menunggu: buka Colab → Kerjakan antrean"
+      "259 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
