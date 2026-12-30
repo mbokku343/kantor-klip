@@ -3,18 +3,23 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-29T22:54:41Z"
+      "sampai": "2026-12-30T03:42:36Z"
     },
-    "ringkasan": "2 VOD baru dari Agent 00, FEBY KURNIAWAN.",
-    "diperbarui": "2026-12-29T22:42:41Z",
+    "ringkasan": "1 VOD baru dari TheBurntPeanut.",
+    "diperbarui": "2026-12-30T03:30:36Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "270 VOD"
+        "nilai": "271 VOD"
       }
     ],
     "menunggu": [
-      "270 VOD menunggu: buka Colab → Kerjakan antrean"
+      "271 VOD menunggu: buka Colab → Kerjakan antrean"
+    ],
+    "mendesak": [
+      "Windah Basudara: HTTP Error 503: Service Unavailable",
+      "IShowSpeed: HTTP Error 503: Service Unavailable",
+      "Kai Cenat: HTTP Error 503: Service Unavailable"
     ]
   },
   "klip": {
