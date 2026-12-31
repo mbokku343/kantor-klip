@@ -3,23 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-31T08:08:34Z"
+      "sampai": "2026-12-31T16:35:31Z"
     },
-    "ringkasan": "Cek 30 streamer, belum ada VOD baru.",
-    "diperbarui": "2026-12-31T07:56:34Z",
+    "ringkasan": "36 VOD baru dari Agent 00, Antarixa, Ash Kramat, Dunia Hana Blox, FEBY KURNIAWAN, INVINCIBLExyt, MiawAug, Slebew Gaming, T2F JELLY95, TIARA GAMING, Yuli Yani.",
+    "diperbarui": "2026-12-31T16:23:31Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "301 VOD"
+        "nilai": "337 VOD"
       }
     ],
     "menunggu": [
-      "301 VOD menunggu: buka Colab → Kerjakan antrean"
-    ],
-    "mendesak": [
-      "Windah Basudara: HTTP Error 503: Service Unavailable",
-      "IShowSpeed: HTTP Error 503: Service Unavailable",
-      "Kai Cenat: HTTP Error 503: Service Unavailable"
+      "337 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
