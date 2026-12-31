@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-31T16:35:31Z"
+      "sampai": "2026-12-31T22:51:39Z"
     },
-    "ringkasan": "36 VOD baru dari Agent 00, Antarixa, Ash Kramat, Dunia Hana Blox, FEBY KURNIAWAN, INVINCIBLExyt, MiawAug, Slebew Gaming, T2F JELLY95, TIARA GAMING, Yuli Yani.",
-    "diperbarui": "2026-12-31T16:23:31Z",
+    "ringkasan": "4 VOD baru dari EL-SHANUM, FEBY KURNIAWAN, IShowSpeed, TheBurntPeanut.",
+    "diperbarui": "2026-12-31T22:39:39Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "337 VOD"
+        "nilai": "341 VOD"
       }
     ],
     "menunggu": [
-      "337 VOD menunggu: buka Colab → Kerjakan antrean"
+      "341 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
