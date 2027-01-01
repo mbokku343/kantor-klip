@@ -3,10 +3,10 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2026-12-31T22:51:39Z"
+      "sampai": "2027-01-01T03:59:08Z"
     },
-    "ringkasan": "4 VOD baru dari EL-SHANUM, FEBY KURNIAWAN, IShowSpeed, TheBurntPeanut.",
-    "diperbarui": "2026-12-31T22:39:39Z",
+    "ringkasan": "Cek 30 streamer, belum ada VOD baru.",
+    "diperbarui": "2027-01-01T03:47:08Z",
     "angka": [
       {
         "label": "Di antrean",
@@ -15,6 +15,11 @@
     ],
     "menunggu": [
       "341 VOD menunggu: buka Colab → Kerjakan antrean"
+    ],
+    "mendesak": [
+      "Windah Basudara: HTTP Error 503: Service Unavailable",
+      "Kai Cenat: HTTP Error 503: Service Unavailable",
+      "RayAsianBoy: HTTP Error 503: Service Unavailable"
     ]
   },
   "klip": {
