@@ -1,136 +1,103 @@
 {
-  "diperbarui": "2026-12-31T02:49:20Z",
+  "diperbarui": "2027-01-01T02:49:09Z",
   "calon_streamer": [
-    {
-      "nama": "THAM Gamer",
-      "channel_id": "UClAb_yMvWUt-1mT2b3imWAw",
-      "jumlah": 1,
-      "views": 18577455,
-      "kategori": "Gaming",
-      "contoh": "THE LAST ELEVATOR – JAPANESE HORROR GAME 👻",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "en"
-    },
-    {
-      "nama": "INVINCIBLExyt",
-      "channel_id": "UCxyssvovaSoCjWp7LMkGe-Q",
-      "jumlah": 1,
-      "views": 17305407,
-      "kategori": "Gaming",
-      "contoh": "😱 THE LAST ELEVATOR | Something Is Following Me! 👻 | SCARY HORROR GAME LIVE 🔴",
-      "streamer": true,
-      "ada_live": true,
-      "bahasa": "en"
-    },
-    {
-      "nama": "Hypo Room",
-      "channel_id": "UCG4Du2Vw0Tj-T8_Pt90qJwg",
-      "jumlah": 1,
-      "views": 5391272,
-      "kategori": "Gaming",
-      "contoh": "What If You Were Born as a Pawn?",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "en"
-    },
-    {
-      "nama": "WynnStrix",
-      "channel_id": "UCkfzm-J4Flxi-J7IkF2XKCw",
-      "jumlah": 1,
-      "views": 3136221,
-      "kategori": "Gaming",
-      "contoh": "The Last Elevator versi HD – JAPANESE HORROR GAMEPLAY",
-      "streamer": true,
-      "ada_live": false,
-      "bahasa": "id"
-    },
     {
       "nama": "Syam",
       "channel_id": "UCnXaEKX_WgBjgw61IYVYcCQ",
       "jumlah": 1,
-      "views": 2960475,
+      "views": 11935572,
       "kategori": "Gaming",
-      "contoh": "The Last Elevator That So Creepy",
+      "contoh": "🎉 THE LAST STREAMING HORROR 2026... Happy New Years 2027 🎉",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
     },
     {
-      "nama": "PaYuDan Creepypasta",
-      "channel_id": "UCqbO2qVJgT61hLGY1tT66EQ",
+      "nama": "MrBeast Gaming",
+      "channel_id": "UCIPPMRA040LQr5QPyJEbmXA",
       "jumlah": 1,
-      "views": 2404936,
+      "views": 6557485,
       "kategori": "Gaming",
-      "contoh": "MEMBURU ANOMALI OPAH DI MINECRAFT",
+      "contoh": "$10,000 Every Bank You Rob",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "en"
+    },
+    {
+      "nama": "Adinn Here",
+      "channel_id": "UC3af-cSQl2UboBbXozNZPhw",
+      "jumlah": 1,
+      "views": 3046654,
+      "kategori": "Gaming",
+      "contoh": "KAMIS HOROR - ROBLOX Part 27",
       "streamer": true,
       "ada_live": false,
       "bahasa": "id"
     },
     {
-      "nama": "TIARA GAMING",
-      "channel_id": "UCIxC-chZGItaBBXlj9NOWzw",
+      "nama": "Nacho",
+      "channel_id": "UC8EkcHOycB94lHDkbAPSnQA",
       "jumlah": 1,
-      "views": 2388443,
+      "views": 1659240,
       "kategori": "Gaming",
-      "contoh": "Live Day 1 The Last Elevator - bantu aku tamatin game nya guys #shorts #trending",
-      "streamer": true,
-      "ada_live": true,
-      "bahasa": "id"
-    },
-    {
-      "nama": "Dagar",
-      "channel_id": "UCEs5MQjXJq27-X2vgdwtYDw",
-      "jumlah": 1,
-      "views": 2234015,
-      "kategori": "Gaming",
-      "contoh": "Construí un AUTOBÚS contra ZOMBIES para SOBREVIVIR en Minecraft!",
+      "contoh": "¿Quién Puede LEVANTAR el MUNDO en Minecraft?",
       "streamer": true,
       "ada_live": false,
       "bahasa": "es"
+    },
+    {
+      "nama": "jackthequilla",
+      "channel_id": "UC0kAC_QuhZCRH5zrY3pokew",
+      "jumlah": 1,
+      "views": 1586924,
+      "kategori": "Gaming",
+      "contoh": "I Survived 100 Days as INDOMINUS REX in Minecraft!",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "en"
+    },
+    {
+      "nama": "RineeLoyyy",
+      "channel_id": "UCZLwf6USyWJXkdMIEWnKVpw",
+      "jumlah": 1,
+      "views": 1379873,
+      "kategori": "Gaming",
+      "contoh": "#DAY12  - 1K STARS IN MALAYSIA LETSGOWWWW",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "arled city",
+      "channel_id": "UCc7J32to6dDMI2jJcHYH2DA",
+      "jumlah": 1,
+      "views": 1081740,
+      "kategori": "Gaming",
+      "contoh": "lokasi tempat anomali dan cara cepat kaya di game onthel! ONTHEL LIFE STREET BIKE",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "en"
+    },
+    {
+      "nama": "Mimin Booyah",
+      "channel_id": "UCsPt4ZoqgP8B5RZZfGtcSsA",
+      "jumlah": 1,
+      "views": 903063,
+      "kategori": "Gaming",
+      "contoh": "CARA KLAIM & UPGRADE EVO GUN BIZON GRATIS DI FF!",
+      "streamer": true,
+      "ada_live": false,
+      "bahasa": "id"
     }
   ],
   "kreator_hiburan_trending": [
     {
-      "nama": "Susmita Das",
-      "channel_id": "UCttOTIkwb0zI7sBdGB5OggQ",
-      "jumlah": 2,
-      "views": 150823346,
-      "kategori": "Hiburan",
-      "contoh": "Wait 😍 #comedy #comedyforever #cutebaby #comedymove #funny #love #viralvideo #baby #prank #fun",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "en"
-    },
-    {
-      "nama": "HASI🦇",
-      "channel_id": "UCmZPfjZrpcYmZGB8Ezr5H5w",
-      "jumlah": 2,
-      "views": 116378982,
-      "kategori": "Hiburan",
-      "contoh": "Trust issue part.2 😹",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "en"
-    },
-    {
       "nama": "Desa Rawa Bisu",
       "channel_id": "UCJ2X_Kj-GM-fUVJx_B9dj8A",
       "jumlah": 2,
-      "views": 42869186,
+      "views": 43841670,
       "kategori": "Hiburan",
       "contoh": "Dituduh nyembunyiin cewek di kamar kos!? Padahal kamarnya kosong… #shorts",
-      "streamer": false,
-      "ada_live": false,
-      "bahasa": "id"
-    },
-    {
-      "nama": "omped_visual",
-      "channel_id": "UCVKlLRHMg7jOof8Nf5VZZcg",
-      "jumlah": 2,
-      "views": 37482228,
-      "kategori": "Hiburan",
-      "contoh": "Kalian tahun baru nanti jangan sampe ketiduran juga ya #shorts #lucu #kocak",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -139,7 +106,7 @@
       "nama": "Misha Levia Family",
       "channel_id": "UC5TuZ2jLMo6EwcTQ5SqpLIw",
       "jumlah": 2,
-      "views": 35084976,
+      "views": 40305526,
       "kategori": "Hiburan",
       "contoh": "penjual cilok 🍡 yang sombong #youtubeshorts #viralshort #animasilucu #motivasi",
       "streamer": false,
@@ -147,12 +114,12 @@
       "bahasa": "id"
     },
     {
-      "nama": "upikirin",
-      "channel_id": "UCh73fLB3099SxR--VFIFKJw",
+      "nama": "omped_visual",
+      "channel_id": "UCVKlLRHMg7jOof8Nf5VZZcg",
       "jumlah": 2,
-      "views": 30635998,
+      "views": 38246104,
       "kategori": "Hiburan",
-      "contoh": "Kenapa Sambal Mak Ijah Gratis? 🌶️ Bang Oji vs Mak Ijah",
+      "contoh": "Kalian tahun baru nanti jangan sampe ketiduran juga ya #shorts #lucu #kocak",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -161,9 +128,20 @@
       "nama": "Imeh Abang",
       "channel_id": "UCr0tCI6gK8ZbuBK6dBycHdA",
       "jumlah": 2,
-      "views": 26651722,
+      "views": 34995936,
       "kategori": "Hiburan",
       "contoh": "TAHUN BARUAN DI RUMAH NUR HAMPIR GAGAL, GARA GARA IMEH SALAH BAWA TAS? | ImehAbang",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "upikirin",
+      "channel_id": "UCh73fLB3099SxR--VFIFKJw",
+      "jumlah": 2,
+      "views": 32427596,
+      "kategori": "Hiburan",
+      "contoh": "Kenapa Sambal Mak Ijah Gratis? 🌶️ Bang Oji vs Mak Ijah",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -172,9 +150,31 @@
       "nama": "Adam Hidayat",
       "channel_id": "UCy9vIXQKi6VvvUWg4icClnA",
       "jumlah": 2,
-      "views": 23266590,
+      "views": 24374103,
       "kategori": "Hiburan",
-      "contoh": "FILTER RAMALAN 2027❗️GAK NYANGKA ADAM DAPET INI SYIFA DAN MOA AUTO SEDIH😱",
+      "contoh": "SYIFA M4R4HIN ADAM❗️MAU MALEM TAHUN BARUAN EH DIA MALAH BELUM MANDI😱",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Wita Marantika",
+      "channel_id": "UChOsgq2PDzYFc1BCHoh69WQ",
+      "jumlah": 2,
+      "views": 24125760,
+      "kategori": "Hiburan",
+      "contoh": "Beda difoto‼️Koreandramaproduction",
+      "streamer": false,
+      "ada_live": false,
+      "bahasa": "id"
+    },
+    {
+      "nama": "Mau Tau Prosesnya",
+      "channel_id": "UCwLdi-SfpMP0vf3pg7WXZfw",
+      "jumlah": 2,
+      "views": 23436242,
+      "kategori": "Hiburan",
+      "contoh": "Cara bikin bioskop di halaman rumah #short",
       "streamer": false,
       "ada_live": false,
       "bahasa": "id"
@@ -182,11 +182,11 @@
   ],
   "topik_gaming": [
     "roblox",
-    "last",
-    "elevator",
-    "horror",
-    "game",
-    "minecraft"
+    "tahun",
+    "2027",
+    "2026",
+    "minecraft",
+    "yuta"
   ],
   "jumlah_video": 160,
   "teratas": [
@@ -198,17 +198,7 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 189117847
-    },
-    {
-      "id": "Cpu37OcZkDs",
-      "judul": "Rock Paper Scissors Trapdoors",
-      "channel": "MrBeast",
-      "channel_id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 111440069
+      "views": 194535318
     },
     {
       "id": "uqs7iCA2Aho",
@@ -218,7 +208,7 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 100879171
+      "views": 102845016
     },
     {
       "id": "ZUmMU4XMf58",
@@ -228,17 +218,7 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "fa",
-      "views": 78200475
-    },
-    {
-      "id": "rrwG31rWzwA",
-      "judul": "Wait 😍 #comedy #comedyforever #cutebaby #comedymove #funny #love #viralvideo #baby #prank #fun",
-      "channel": "Susmita Das",
-      "channel_id": "UCttOTIkwb0zI7sBdGB5OggQ",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 75411673
+      "views": 81294517
     },
     {
       "id": "rrwG31rWzwA",
@@ -248,17 +228,7 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 75411673
-    },
-    {
-      "id": "nWdnaO28A9Y",
-      "judul": "Trust issue part.2 😹",
-      "channel": "HASI🦇",
-      "channel_id": "UCmZPfjZrpcYmZGB8Ezr5H5w",
-      "kategori": "Hiburan",
-      "live": false,
-      "bahasa": "en",
-      "views": 58189491
+      "views": 76544368
     },
     {
       "id": "nWdnaO28A9Y",
@@ -268,27 +238,57 @@
       "kategori": "Komedi",
       "live": false,
       "bahasa": "en",
-      "views": 58189491
+      "views": 59141811
     },
     {
-      "id": "YqojousugHo",
-      "judul": "The floor is GONE and my DOG has the buttons! 🐶😱 Which one would you press? 🎾🦴 #shorts",
-      "channel": "Ding Box",
-      "channel_id": "UCbho-kcqaSKk0EPsLGiqj8Q",
-      "kategori": "Hiburan",
+      "id": "gZ5w52qFB4Y",
+      "judul": "Di Dunia Ini, Satu Kota Jadi Kapal ⛵",
+      "channel": "Cerita Culun",
+      "channel_id": "UCyOXYrNqQW8NIYQQ3xpy-yg",
+      "kategori": "Komedi",
       "live": false,
-      "bahasa": "en",
-      "views": 41791629
+      "bahasa": "id",
+      "views": 22568038
     },
     {
-      "id": "do1lYQUyTEU",
-      "judul": "1 vs 1000 Chacoalhadas☕️ #shorts",
-      "channel": "Lucan Pevidor",
-      "channel_id": "UCuz_0MPcY5O0vsIfFPKFpGg",
+      "id": "nX1BukI4Nvc",
+      "judul": "Dituduh nyembunyiin cewek di kamar kos!? Padahal kamarnya kosong… #shorts",
+      "channel": "Desa Rawa Bisu",
+      "channel_id": "UCJ2X_Kj-GM-fUVJx_B9dj8A",
       "kategori": "Hiburan",
       "live": false,
-      "bahasa": "pt",
-      "views": 41614144
+      "bahasa": "id",
+      "views": 21920835
+    },
+    {
+      "id": "nX1BukI4Nvc",
+      "judul": "Dituduh nyembunyiin cewek di kamar kos!? Padahal kamarnya kosong… #shorts",
+      "channel": "Desa Rawa Bisu",
+      "channel_id": "UCJ2X_Kj-GM-fUVJx_B9dj8A",
+      "kategori": "Komedi",
+      "live": false,
+      "bahasa": "id",
+      "views": 21920835
+    },
+    {
+      "id": "gZahMh14FIA",
+      "judul": "Pulang sudah mau maghrib",
+      "channel": "ADA AZA",
+      "channel_id": "UCcOblAo5PWjibdiziR7cd7w",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "id",
+      "views": 20378851
+    },
+    {
+      "id": "IRIzyLyKptQ",
+      "judul": "penjual cilok 🍡 yang sombong #youtubeshorts #viralshort #animasilucu #motivasi",
+      "channel": "Misha Levia Family",
+      "channel_id": "UC5TuZ2jLMo6EwcTQ5SqpLIw",
+      "kategori": "Hiburan",
+      "live": false,
+      "bahasa": "id",
+      "views": 20152763
     }
   ]
 }
