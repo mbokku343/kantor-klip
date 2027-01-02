@@ -3,18 +3,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "cek VOD streamer…",
-      "sampai": "2027-01-01T21:04:13Z"
+      "sampai": "2027-01-02T02:10:26Z"
     },
-    "ringkasan": "10 VOD baru dari Ade Setiawan, Agent 00, FEBY KURNIAWAN, Ghifamus NFX, INVINCIBLExyt, Kai Cenat, MPL Indonesia, Slebew Gaming, TheBurntPeanut.",
-    "diperbarui": "2027-01-01T20:52:13Z",
+    "ringkasan": "5 VOD baru dari Agent 00, Antarixa, Ghifamus NFX, INVINCIBLExyt, TheBurntPeanut.",
+    "diperbarui": "2027-01-02T01:58:26Z",
     "angka": [
       {
         "label": "Di antrean",
-        "nilai": "362 VOD"
+        "nilai": "367 VOD"
       }
     ],
     "menunggu": [
-      "362 VOD menunggu: buka Colab → Kerjakan antrean"
+      "367 VOD menunggu: buka Colab → Kerjakan antrean"
     ]
   },
   "klip": {
