@@ -47,15 +47,18 @@
     "status": {
       "aktivitas": "kerja",
       "label": "scan trending YouTube…",
-      "sampai": "2027-01-01T03:01:09Z"
+      "sampai": "2027-01-02T02:55:41Z"
     },
-    "ringkasan": "Topik gaming trending: roblox, tahun, 2027, 2026.",
-    "diperbarui": "2027-01-01T02:49:09Z",
+    "ringkasan": "Topik gaming trending: roblox, tahun, 2027, minecraft. 1 streamer baru masuk pantauan.",
+    "diperbarui": "2027-01-02T02:43:41Z",
     "angka": [
       {
         "label": "Calon streamer",
         "nilai": "8 channel"
       }
+    ],
+    "menunggu": [
+      "Ditambahkan ke Bayu: TRP GAMERZ YT (cek klipnya di YouTube Studio)"
     ]
   }
 }
